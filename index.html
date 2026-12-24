@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b4232d"><meta name="description" content="Phòng luyện đề T2UH — TSA, HSA và Toán THPT.">
+  <title>Phòng luyện đề T2UH</title><link rel="icon" href="./Logo.png"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./refresh.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="T2UH, trang chủ"><img src="./Logo.png" alt=""><span>Phòng luyện đề <b>T2UH</b></span></a>
+      <div class="side-label">T2UH</div>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span> Tổng quan</button>
+        <button class="nav-item" data-view="library"><span class="nav-icon">▤</span> Ngân hàng đề <span class="nav-count" id="exam-count">0</span></button>
+        <button class="nav-item" data-view="history"><span class="nav-icon">◷</span> Lịch sử làm bài</button>
+      </nav>
+      <div class="side-label exam-label">KỲ THI <button id="clear-filter" class="text-button">Tất cả</button></div>
+      <nav class="exam-nav" id="exam-nav" aria-label="Lọc theo kỳ thi"></nav>
+      <div class="sidebar-bottom"><span>TSA · HSA · THPT</span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumbs"><span>T2UH</span><b>/</b><strong id="crumb-current">Tổng quan</strong></div><div class="top-actions"><span class="today" id="today"></span><div class="avatar">T2</div></div></header>
+      <div id="page-content" class="page-content" aria-live="polite"></div>
+      <footer class="footer"><span>Phòng luyện đề T2UH</span><span>TSA · HSA · THPT</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="./mathjax-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+  <script src="./cloud-config.js" defer></script>
+  <script src="./cloud.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./studio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,677 @@
+{
+ "id": "thptqg-toan-tich-phan-on-tap-50",
+ "title": "Ôn tập tích phân lớp 12 – 50 câu từ cơ bản đến nâng cao",
+ "exam": "THPTQG",
+ "mode": "practice",
+ "subject": "Toán",
+ "duration": 75,
+ "level": "Ôn tập",
+ "description": "Nguyên hàm, tích phân và ứng dụng (diện tích, thể tích, chuyển động) – 50 câu theo mức độ tăng dần",
+ "questions": [
+  {
+   "id": "q01",
+   "type": "single",
+   "prompt": "Tìm \\(\\int x^3\\,dx\\).",
+   "options": [
+    "\\(\\frac{x^4}{4}+C\\)",
+    "\\(3x^2+C\\)",
+    "\\(x^4+C\\)",
+    "\\(\\frac{x^4}{3}+C\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(\\int x^n dx=\\frac{x^{n+1}}{n+1}+C\\) nên \\(\\int x^3dx=\\frac{x^4}{4}+C\\)."
+  },
+  {
+   "id": "q02",
+   "type": "single",
+   "prompt": "Tìm \\(\\int (2x+1)\\,dx\\).",
+   "options": [
+    "\\(2x^2+x+C\\)",
+    "\\(x^2+x+C\\)",
+    "\\(x^2+1+C\\)",
+    "\\(2+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\int 2x\\,dx=x^2\\), \\(\\int 1\\,dx=x\\) nên kết quả là \\(x^2+x+C\\)."
+  },
+  {
+   "id": "q03",
+   "type": "single",
+   "prompt": "Tìm \\(\\int \\cos x\\,dx\\).",
+   "options": [
+    "\\(-\\sin x+C\\)",
+    "\\(\\sin x+C\\)",
+    "\\(\\cos x+C\\)",
+    "\\(-\\cos x+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "Vì \\((\\sin x)'=\\cos x\\)."
+  },
+  {
+   "id": "q04",
+   "type": "single",
+   "prompt": "Tìm \\(\\int e^{2x}\\,dx\\).",
+   "options": [
+    "\\(e^{2x}+C\\)",
+    "\\(2e^{2x}+C\\)",
+    "\\(\\frac12 e^{2x}+C\\)",
+    "\\(\\frac{e^{2x+1}}{2x+1}+C\\)"
+   ],
+   "answer": 2,
+   "explanation": "\\(\\int e^{ax}dx=\\frac1a e^{ax}+C\\) với \\(a=2\\)."
+  },
+  {
+   "id": "q05",
+   "type": "single",
+   "prompt": "Tìm \\(\\int \\frac{1}{x^2}\\,dx\\) trên khoảng \\((0;+\\infty)\\).",
+   "options": [
+    "\\(\\frac1x+C\\)",
+    "\\(-\\frac1x+C\\)",
+    "\\(\\ln x^2+C\\)",
+    "\\(-\\frac{2}{x^3}+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\frac1{x^2}=x^{-2}\\) nên nguyên hàm là \\(\\frac{x^{-1}}{-1}+C=-\\frac1x+C\\)."
+  },
+  {
+   "id": "q06",
+   "type": "single",
+   "prompt": "Tìm \\(\\int \\sin 3x\\,dx\\).",
+   "options": [
+    "\\(\\frac{\\cos 3x}{3}+C\\)",
+    "\\(-\\frac{\\cos 3x}{3}+C\\)",
+    "\\(-3\\cos 3x+C\\)",
+    "\\(3\\cos 3x+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\int \\sin(ax)dx=-\\frac1a\\cos(ax)+C\\)."
+  },
+  {
+   "id": "q07",
+   "type": "single",
+   "prompt": "Cho \\(f(x)=3x^2-2x+1\\). Gọi \\(F(x)\\) là nguyên hàm của \\(f(x)\\) thỏa \\(F(0)=2\\). Tính \\(F(1)\\).",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "\\(F(x)=x^3-x^2+x+C\\), \\(F(0)=2\\Rightarrow C=2\\). Vậy \\(F(1)=1-1+1+2=3\\)."
+  },
+  {
+   "id": "q08",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^1 (2x+3)\\,dx\\).",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "\\([x^2+3x]_0^1=1+3=4\\)."
+  },
+  {
+   "id": "q09",
+   "type": "single",
+   "prompt": "Tính \\(\\int_1^e \\frac{1}{x}\\,dx\\).",
+   "options": [
+    "0",
+    "1",
+    "\\(e\\)",
+    "\\(e-1\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\([\\ln x]_1^e=1-0=1\\)."
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^{\\pi}\\sin x\\,dx\\).",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "-2"
+   ],
+   "answer": 2,
+   "explanation": "\\([-\\cos x]_0^{\\pi}=1-(-1)=2\\)."
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "Cho \\(\\int_0^3 f(x)dx=5\\) và \\(\\int_0^3 g(x)dx=-2\\). Tính \\(\\int_0^3[2f(x)-3g(x)]dx\\).",
+   "options": [
+    "4",
+    "16",
+    "-4",
+    "19"
+   ],
+   "answer": 1,
+   "explanation": "\\(2\\cdot5-3\\cdot(-2)=16\\)."
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "Cho \\(\\int_1^2 f(x)dx=3\\) và \\(\\int_1^4 f(x)dx=7\\). Tính \\(\\int_2^4 f(x)dx\\).",
+   "options": [
+    "10",
+    "4",
+    "-4",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\int_2^4 f=\\int_1^4 f-\\int_1^2 f=7-3=4\\)."
+  },
+  {
+   "id": "q13",
+   "type": "single",
+   "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị \\(y=x^2\\), trục \\(Ox\\) và hai đường thẳng \\(x=0\\), \\(x=3\\) bằng",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "\\(S=\\int_0^3 x^2dx=\\left[\\frac{x^3}{3}\\right]_0^3=9\\)."
+  },
+  {
+   "id": "q14",
+   "type": "single",
+   "prompt": "Diện tích hình phẳng giới hạn bởi hai đồ thị \\(y=x^2\\) và \\(y=x\\) bằng",
+   "options": [
+    "\\(\\frac16\\)",
+    "\\(\\frac13\\)",
+    "\\(\\frac12\\)",
+    "\\(\\frac56\\)"
+   ],
+   "answer": 0,
+   "explanation": "Hai đồ thị cắt nhau tại \\(x=0,x=1\\); \\(S=\\int_0^1(x-x^2)dx=\\frac12-\\frac13=\\frac16\\)."
+  },
+  {
+   "id": "q15",
+   "type": "single",
+   "prompt": "Thể tích khối tròn xoay tạo thành khi quay quanh trục \\(Ox\\) hình phẳng giới hạn bởi \\(y=\\sqrt{x}\\), \\(y=0\\), \\(x=0\\), \\(x=4\\) bằng",
+   "options": [
+    "\\(4\\pi\\)",
+    "\\(8\\pi\\)",
+    "\\(16\\pi\\)",
+    "\\(2\\pi\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(V=\\pi\\int_0^4 x\\,dx=\\pi\\cdot\\frac{16}{2}=8\\pi\\)."
+  },
+  {
+   "id": "q16",
+   "type": "single",
+   "prompt": "Tìm \\(\\int x e^{x^2}\\,dx\\).",
+   "options": [
+    "\\(e^{x^2}+C\\)",
+    "\\(\\frac12 e^{x^2}+C\\)",
+    "\\(2e^{x^2}+C\\)",
+    "\\(x^2e^{x^2}+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "Đặt \\(u=x^2\\), \\(du=2x\\,dx\\): \\(\\int xe^{x^2}dx=\\frac12\\int e^udu=\\frac12e^{x^2}+C\\)."
+  },
+  {
+   "id": "q17",
+   "type": "single",
+   "prompt": "Tìm \\(\\int \\frac{2x}{x^2+1}\\,dx\\).",
+   "options": [
+    "\\(\\ln(x^2+1)+C\\)",
+    "\\(\\frac{1}{x^2+1}+C\\)",
+    "\\(\\ln|x|+C\\)",
+    "\\(2\\ln(x^2+1)+C\\)"
+   ],
+   "answer": 0,
+   "explanation": "Đặt \\(u=x^2+1\\): \\(\\int\\frac{du}{u}=\\ln(x^2+1)+C\\) (do \\(x^2+1>0\\))."
+  },
+  {
+   "id": "q18",
+   "type": "single",
+   "prompt": "Tìm \\(\\int (2x-1)^5\\,dx\\).",
+   "options": [
+    "\\(\\frac{(2x-1)^6}{6}+C\\)",
+    "\\(\\frac{(2x-1)^6}{12}+C\\)",
+    "\\(10(2x-1)^4+C\\)",
+    "\\((2x-1)^6+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\int (ax+b)^n dx=\\frac{(ax+b)^{n+1}}{a(n+1)}+C\\) với \\(a=2,n=5\\)."
+  },
+  {
+   "id": "q19",
+   "type": "single",
+   "prompt": "Tìm \\(\\int x\\cos x\\,dx\\).",
+   "options": [
+    "\\(x\\sin x-\\cos x+C\\)",
+    "\\(x\\sin x+\\cos x+C\\)",
+    "\\(-x\\sin x+\\cos x+C\\)",
+    "\\(\\sin x+x\\cos x+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "Tích phân từng phần \\(u=x,dv=\\cos x\\,dx\\): \\(x\\sin x-\\int\\sin x\\,dx=x\\sin x+\\cos x+C\\)."
+  },
+  {
+   "id": "q20",
+   "type": "single",
+   "prompt": "Tìm \\(\\int xe^{x}\\,dx\\).",
+   "options": [
+    "\\((x+1)e^x+C\\)",
+    "\\((x-1)e^x+C\\)",
+    "\\(xe^x+C\\)",
+    "\\(\\frac{x^2}{2}e^x+C\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(u=x,dv=e^xdx\\): \\(xe^x-\\int e^xdx=(x-1)e^x+C\\)."
+  },
+  {
+   "id": "q21",
+   "type": "single",
+   "prompt": "Tìm \\(\\int \\ln x\\,dx\\) trên khoảng \\((0;+\\infty)\\).",
+   "options": [
+    "\\(x\\ln x-x+C\\)",
+    "\\(\\frac1x+C\\)",
+    "\\(x\\ln x+x+C\\)",
+    "\\(x\\ln x+C\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(u=\\ln x,dv=dx\\): \\(x\\ln x-\\int dx=x\\ln x-x+C\\)."
+  },
+  {
+   "id": "q22",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^1 xe^x\\,dx\\).",
+   "options": [
+    "0",
+    "1",
+    "\\(e\\)",
+    "\\(e-1\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\([(x-1)e^x]_0^1=0-(-1)=1\\)."
+  },
+  {
+   "id": "q23",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^1 \\frac{x}{x^2+1}\\,dx\\).",
+   "options": [
+    "\\(\\ln 2\\)",
+    "\\(\\frac12\\ln 2\\)",
+    "\\(2\\ln 2\\)",
+    "\\(\\frac12\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\left[\\frac12\\ln(x^2+1)\\right]_0^1=\\frac12\\ln2\\)."
+  },
+  {
+   "id": "q24",
+   "type": "single",
+   "prompt": "Tính \\(\\int_1^2\\left(x+\\frac1x\\right)dx\\).",
+   "options": [
+    "\\(\\frac32+\\ln2\\)",
+    "\\(\\frac32-\\ln2\\)",
+    "\\(3+\\ln2\\)",
+    "\\(\\frac12+\\ln2\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(\\left[\\frac{x^2}{2}+\\ln x\\right]_1^2=\\left(2-\\frac12\\right)+\\ln2=\\frac32+\\ln2\\)."
+  },
+  {
+   "id": "q25",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^{\\pi/2}\\sin^2x\\,dx\\).",
+   "options": [
+    "\\(\\frac{\\pi}{2}\\)",
+    "\\(\\frac{\\pi}{4}\\)",
+    "\\(\\pi\\)",
+    "\\(\\frac{\\pi}{8}\\)"
+   ],
+   "answer": 1,
+   "explanation": "\\(\\sin^2x=\\frac{1-\\cos2x}{2}\\), nên tích phân \\(=\\left[\\frac x2-\\frac{\\sin2x}{4}\\right]_0^{\\pi/2}=\\frac\\pi4\\)."
+  },
+  {
+   "id": "q26",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^{\\pi/2}\\sin x\\cos^2x\\,dx\\).",
+   "options": [
+    "\\(\\frac13\\)",
+    "\\(\\frac23\\)",
+    "1",
+    "\\(\\frac12\\)"
+   ],
+   "answer": 0,
+   "explanation": "Đặt \\(t=\\cos x\\): \\(\\int_0^1t^2dt=\\frac13\\)."
+  },
+  {
+   "id": "q27",
+   "type": "single",
+   "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị \\(y=x^2-4x+3\\) và trục hoành bằng",
+   "options": [
+    "\\(\\frac43\\)",
+    "\\(\\frac83\\)",
+    "\\(\\frac23\\)",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Phương trình \\(x^2-4x+3=0\\) có nghiệm \\(1,3\\); \\(\\int_1^3(x^2-4x+3)dx=-\\frac43\\), diện tích là \\(\\frac43\\)."
+  },
+  {
+   "id": "q28",
+   "type": "single",
+   "prompt": "Diện tích hình phẳng giới hạn bởi \\(y=e^x\\), \\(y=1\\) và \\(x=1\\) bằng",
+   "options": [
+    "\\(e-1\\)",
+    "\\(e-2\\)",
+    "\\(e\\)",
+    "\\(e+1\\)"
+   ],
+   "answer": 1,
+   "explanation": "Cận \\(x\\) từ \\(0\\) đến \\(1\\): \\(\\int_0^1(e^x-1)dx=(e-1)-1=e-2\\)."
+  },
+  {
+   "id": "q29",
+   "type": "single",
+   "prompt": "Diện tích hình phẳng giới hạn bởi \\(y=x^3\\) và \\(y=x\\) bằng",
+   "options": [
+    "\\(\\frac12\\)",
+    "\\(\\frac14\\)",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Giao điểm \\(x=-1,0,1\\); do đối xứng \\(S=2\\int_0^1(x-x^3)dx=2\\left(\\frac12-\\frac14\\right)=\\frac12\\)."
+  },
+  {
+   "id": "q30",
+   "type": "single",
+   "prompt": "Thể tích khối tròn xoay tạo bởi khi quay quanh \\(Ox\\) hình phẳng giới hạn bởi \\(y=x^2\\), \\(y=0\\), \\(x=1\\) (và \\(x=0\\)) bằng",
+   "options": [
+    "\\(\\frac{\\pi}{5}\\)",
+    "\\(\\frac{\\pi}{3}\\)",
+    "\\(\\frac{2\\pi}{5}\\)",
+    "\\(\\frac{\\pi}{2}\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(V=\\pi\\int_0^1x^4dx=\\frac\\pi5\\)."
+  },
+  {
+   "id": "q31",
+   "type": "single",
+   "prompt": "Thể tích khối tròn xoay tạo bởi khi quay quanh \\(Ox\\) hình phẳng giới hạn bởi \\(y=x^2\\) và \\(y=x\\) bằng",
+   "options": [
+    "\\(\\frac{2\\pi}{15}\\)",
+    "\\(\\frac{\\pi}{15}\\)",
+    "\\(\\frac{8\\pi}{15}\\)",
+    "\\(\\frac{\\pi}{3}\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(V=\\pi\\int_0^1(x^2-x^4)dx=\\pi\\left(\\frac13-\\frac15\\right)=\\frac{2\\pi}{15}\\)."
+  },
+  {
+   "id": "q32",
+   "type": "single",
+   "prompt": "Một chất điểm chuyển động thẳng với vận tốc \\(v(t)=3t^2-6t\\) (m/s). Quãng đường chất điểm đi được từ thời điểm \\(t=0\\) đến \\(t=3\\) (s) bằng",
+   "options": [
+    "0",
+    "4",
+    "8",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "\\(v=0\\) tại \\(t=0,2\\); \\(v<0\\) trên \\((0;2)\\), \\(v>0\\) trên \\((2;3)\\). Với \\(G(t)=t^3-3t^2\\): \\(|G(2)-G(0)|+|G(3)-G(2)|=4+4=8\\) (độ dời bằng 0)."
+  },
+  {
+   "id": "q33",
+   "type": "truefalse",
+   "prompt": "Cho hàm số \\(f(x)=3x^2+2\\) xác định trên \\(\\mathbb{R}\\). Xét tính đúng sai của các mệnh đề sau.",
+   "statements": [
+    {
+     "text": "\\(\\int f(x)dx=x^3+2x+C\\).",
+     "answer": true
+    },
+    {
+     "text": "\\(F(x)=x^3+2x+1\\) là một nguyên hàm của \\(f(x)\\).",
+     "answer": true
+    },
+    {
+     "text": "\\(\\int_0^1 f(x)dx=4\\).",
+     "answer": false
+    },
+    {
+     "text": "Mọi nguyên hàm của \\(f(x)\\) đều đồng biến trên \\(\\mathbb{R}\\).",
+     "answer": true
+    }
+   ],
+   "explanation": "a) Đúng. b) Đúng vì đạo hàm bằng \\(3x^2+2\\). c) Sai: \\([x^3+2x]_0^1=3\\). d) Đúng vì \\(F'(x)=f(x)>0\\)."
+  },
+  {
+   "id": "q34",
+   "type": "truefalse",
+   "prompt": "Cho \\(I=\\int_0^1 xe^x\\,dx\\). Xét tính đúng sai của các mệnh đề sau.",
+   "statements": [
+    {
+     "text": "Đặt \\(u=x,dv=e^xdx\\) thì \\(I=[xe^x]_0^1-\\int_0^1e^xdx\\).",
+     "answer": true
+    },
+    {
+     "text": "\\(I=1\\).",
+     "answer": true
+    },
+    {
+     "text": "\\(\\int_0^1e^xdx=e\\).",
+     "answer": false
+    },
+    {
+     "text": "\\(I<\\frac12\\).",
+     "answer": false
+    }
+   ],
+   "explanation": "a) Đúng (công thức tích phân từng phần). b) Đúng: \\(e-(e-1)=1\\). c) Sai: \\(\\int_0^1e^xdx=e-1\\). d) Sai vì \\(I=1>\\frac12\\)."
+  },
+  {
+   "id": "q35",
+   "type": "truefalse",
+   "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi \\(y=\\sqrt{x}\\) và \\(y=x\\). Xét tính đúng sai của các mệnh đề sau.",
+   "statements": [
+    {
+     "text": "Hoành độ giao điểm của hai đồ thị là \\(x=0\\) và \\(x=1\\).",
+     "answer": true
+    },
+    {
+     "text": "Diện tích \\(S=\\int_0^1(\\sqrt x-x)dx\\).",
+     "answer": true
+    },
+    {
+     "text": "Diện tích của \\((H)\\) bằng \\(\\frac13\\).",
+     "answer": false
+    },
+    {
+     "text": "Thể tích khi quay \\((H)\\) quanh \\(Ox\\) bằng \\(\\frac{\\pi}{6}\\).",
+     "answer": true
+    }
+   ],
+   "explanation": "a),b) Đúng. c) Sai: \\(S=\\frac23-\\frac12=\\frac16\\). d) Đúng: \\(V=\\pi\\int_0^1(x-x^2)dx=\\pi\\left(\\frac12-\\frac13\\right)=\\frac\\pi6\\)."
+  },
+  {
+   "id": "q36",
+   "type": "truefalse",
+   "prompt": "Một vật chuyển động thẳng với vận tốc \\(v(t)=6-2t\\) (m/s), \\(t\\ge0\\). Xét tính đúng sai của các mệnh đề sau.",
+   "statements": [
+    {
+     "text": "Vật dừng lại tại thời điểm \\(t=3\\) s.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường vật đi được từ \\(t=0\\) đến \\(t=3\\) bằng 9 m.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường vật đi được từ \\(t=0\\) đến \\(t=5\\) bằng 5 m.",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường vật đi được từ \\(t=0\\) đến \\(t=5\\) bằng 13 m.",
+     "answer": true
+    }
+   ],
+   "explanation": "a) \\(6-2t=0\\Leftrightarrow t=3\\). b) \\(\\int_0^3(6-2t)dt=9\\). c),d) Vật đổi chiều tại \\(t=3\\): quãng đường \\(=9+\\left|\\int_3^5(6-2t)dt\\right|=9+4=13\\) (độ dời là 5 m)."
+  },
+  {
+   "id": "q37",
+   "type": "short",
+   "prompt": "Tính \\(\\int_0^2|x-1|\\,dx\\).",
+   "answer": "1",
+   "explanation": "\\(\\int_0^1(1-x)dx+\\int_1^2(x-1)dx=\\frac12+\\frac12=1\\)."
+  },
+  {
+   "id": "q38",
+   "type": "short",
+   "prompt": "Cho hàm số \\(f(x)\\) liên tục trên \\(\\mathbb{R}\\) và \\(\\int_0^4f(x)dx=8\\). Tính \\(\\int_0^2f(2x)dx\\).",
+   "answer": "4",
+   "explanation": "Đặt \\(t=2x\\): \\(\\int_0^2f(2x)dx=\\frac12\\int_0^4f(t)dt=4\\)."
+  },
+  {
+   "id": "q39",
+   "type": "short",
+   "prompt": "Biết \\(\\int_0^1(3x^2+ax)\\,dx=3\\) với \\(a\\) là số thực. Tìm \\(a\\).",
+   "answer": "4",
+   "explanation": "\\(\\int_0^1(3x^2+ax)dx=1+\\frac a2=3\\Rightarrow a=4\\)."
+  },
+  {
+   "id": "q40",
+   "type": "short",
+   "prompt": "Gọi \\(F(x)\\) là nguyên hàm của \\(f(x)=\\frac{1}{2x-1}\\) trên \\(\\left(\\frac12;+\\infty\\right)\\) thỏa \\(F(1)=2\\). Tính \\(F\\left(\\frac{e^2+1}{2}\\right)\\).",
+   "answer": "3",
+   "explanation": "\\(F(x)=\\frac12\\ln(2x-1)+C\\), \\(F(1)=C=2\\). Khi \\(2x-1=e^2\\): \\(F=\\frac12\\cdot2+2=3\\)."
+  },
+  {
+   "id": "q41",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^1x^2e^x\\,dx\\).",
+   "options": [
+    "\\(e-2\\)",
+    "\\(e-1\\)",
+    "\\(e+2\\)",
+    "\\(2e-2\\)"
+   ],
+   "answer": 0,
+   "explanation": "Nguyên hàm là \\((x^2-2x+2)e^x\\) (tích phân từng phần hai lần): \\(e-2\\)."
+  },
+  {
+   "id": "q42",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^{\\pi/2}x\\sin x\\,dx\\).",
+   "options": [
+    "1",
+    "\\(\\frac\\pi2\\)",
+    "\\(\\frac\\pi2-1\\)",
+    "\\(\\pi-1\\)"
+   ],
+   "answer": 0,
+   "explanation": "Nguyên hàm \\(-x\\cos x+\\sin x\\): giá trị tại \\(\\frac\\pi2\\) là \\(1\\), tại \\(0\\) là \\(0\\)."
+  },
+  {
+   "id": "q43",
+   "type": "single",
+   "prompt": "Tính \\(\\int_1^e\\frac{\\ln x}{x}\\,dx\\).",
+   "options": [
+    "\\(\\frac12\\)",
+    "1",
+    "\\(e\\)",
+    "\\(\\frac1e\\)"
+   ],
+   "answer": 0,
+   "explanation": "Đặt \\(t=\\ln x\\): \\(\\int_0^1t\\,dt=\\frac12\\)."
+  },
+  {
+   "id": "q44",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^1\\frac{1}{(x+1)(x+2)}\\,dx\\).",
+   "options": [
+    "\\(\\ln\\frac43\\)",
+    "\\(\\ln\\frac32\\)",
+    "\\(\\ln2\\)",
+    "\\(\\ln\\frac34\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(\\frac{1}{(x+1)(x+2)}=\\frac1{x+1}-\\frac1{x+2}\\); \\(\\left[\\ln\\frac{x+1}{x+2}\\right]_0^1=\\ln\\frac23-\\ln\\frac12=\\ln\\frac43\\)."
+  },
+  {
+   "id": "q45",
+   "type": "single",
+   "prompt": "Tính \\(\\int_{-2}^{2}(x^5+3x^2)\\,dx\\).",
+   "options": [
+    "0",
+    "16",
+    "32",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "\\(x^5\\) là hàm lẻ nên \\(\\int_{-2}^2x^5dx=0\\); \\(\\int_{-2}^23x^2dx=[x^3]_{-2}^2=16\\)."
+  },
+  {
+   "id": "q46",
+   "type": "single",
+   "prompt": "Cho hàm số \\(f(x)\\) có \\(f'(x)=3x^2-2x\\) và \\(f(1)=2\\). Tính \\(f(2)\\).",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "\\(f(2)-f(1)=\\int_1^2(3x^2-2x)dx=[x^3-x^2]_1^2=4\\), nên \\(f(2)=6\\)."
+  },
+  {
+   "id": "q47",
+   "type": "single",
+   "prompt": "Tính \\(\\int_0^{\\pi/2}\\frac{\\sin x}{1+\\cos x}\\,dx\\).",
+   "options": [
+    "\\(\\ln2\\)",
+    "\\(\\ln3\\)",
+    "1",
+    "\\(\\frac12\\ln2\\)"
+   ],
+   "answer": 0,
+   "explanation": "Đặt \\(t=1+\\cos x\\): \\(\\int_1^2\\frac{dt}{t}=\\ln2\\)."
+  },
+  {
+   "id": "q48",
+   "type": "short",
+   "prompt": "Tính diện tích hình phẳng giới hạn bởi \\(y=x^2\\) và \\(y=2x+3\\) (làm tròn đến hàng phần trăm).",
+   "answer": "10.67",
+   "tolerance": 0.01,
+   "explanation": "Giao điểm \\(x=-1,3\\); \\(S=\\int_{-1}^3(2x+3-x^2)dx=\\frac{32}{3}\\approx10{,}67\\)."
+  },
+  {
+   "id": "q49",
+   "type": "single",
+   "prompt": "Thể tích khối tròn xoay tạo bởi khi quay quanh \\(Ox\\) hình phẳng giới hạn bởi \\(y=\\sin x\\), \\(y=0\\), \\(x=0\\), \\(x=\\pi\\) bằng",
+   "options": [
+    "\\(\\frac{\\pi^2}{2}\\)",
+    "\\(\\frac{\\pi^2}{4}\\)",
+    "\\(\\pi^2\\)",
+    "\\(\\frac{\\pi}{2}\\)"
+   ],
+   "answer": 0,
+   "explanation": "\\(V=\\pi\\int_0^\\pi\\sin^2x\\,dx=\\pi\\cdot\\frac\\pi2=\\frac{\\pi^2}{2}\\)."
+  },
+  {
+   "id": "q50",
+   "type": "single",
+   "prompt": "Cho hàm số \\(f(x)\\) liên tục trên \\([0;1]\\) thỏa mãn \\(f(x)+f(1-x)=2\\) với mọi \\(x\\in[0;1]\\). Tính \\(\\int_0^1f(x)\\,dx\\).",
+   "options": [
+    "1",
+    "2",
+    "\\(\\frac12\\)",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "Đặt \\(I=\\int_0^1f(x)dx=\\int_0^1f(1-x)dx\\) (đổi biến \\(t=1-x\\)). Suy ra \\(2I=\\int_0^1[f(x)+f(1-x)]dx=2\\), nên \\(I=1\\)."
+  }
+ ]
+}

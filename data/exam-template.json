@@ -1,0 +1,63 @@
+{
+  "id": "tsa-toan-ten-de",
+  "title": "Tên đề luyện tập",
+  "exam": "TSA",
+  "mode": "section",
+  "subject": "Tư duy toán học",
+  "duration": 45,
+  "level": "Trung bình",
+  "description": "Mô tả ngắn nội dung và phạm vi của đề.",
+  "pdf": "/pdfs/tsa-ten-de.pdf",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "prompt": "Giải phương trình \\(2x + 1 = 7\\). Nghiệm của phương trình là?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explanation": "Trừ 1 hai vế được 2x = 6, suy ra x = 3."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Chọn tất cả số nguyên dương nhỏ hơn 4.",
+      "options": ["1", "2", "3", "4"],
+      "answer": [0, 1, 2],
+      "explanation": "Các số nguyên dương nhỏ hơn 4 là 1, 2 và 3."
+    },
+    {
+      "id": "q3",
+      "type": "truefalse",
+      "prompt": "Đánh giá từng nhận định.",
+      "statements": [
+        {"text": "2 là số nguyên tố.", "answer": true},
+        {"text": "9 là số nguyên tố.", "answer": false}
+      ],
+      "explanation": "2 chỉ có hai ước dương; 9 chia hết cho 3."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "prompt": "Sắp xếp các bước tính.",
+      "items": ["Cộng 2", "Nhân 3", "Trừ 1"],
+      "answer": [2, 0, 1],
+      "explanation": "Thực hiện theo thứ tự: trừ 1, cộng 2, rồi nhân 3."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "prompt": "Tính \\(6 \\times 7\\).",
+      "answer": "42",
+      "tolerance": 0,
+      "explanation": "6 nhân 7 bằng 42."
+    },
+    {
+      "id": "q6",
+      "type": "fill",
+      "prompt": "Điền vào chỗ trống: Một tuần có ___ ngày.",
+      "answer": "7",
+      "accept": ["7", "bảy"],
+      "explanation": "Một tuần có bảy ngày."
+    }
+  ]
+}

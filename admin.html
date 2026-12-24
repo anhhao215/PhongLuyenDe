@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý đề · T2UH</title>
+  <link rel="icon" href="./Logo.png">
+  <link rel="stylesheet" href="./studio.css">
+  <script src="./mathjax-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+  <script src="./cloud-config.js" defer></script>
+  <script src="./cloud.js" defer></script>
+  <script src="./admin.js" defer></script>
+  <script src="./editor-ui.js" defer></script>
+</head>
+<body>
+  <header class="studio-header">
+    <a class="studio-brand" href="./index.html"><img src="./Logo.png" alt=""><span>T2UH <small>Studio</small></span></a>
+    <a class="back-link" href="./index.html">← Phòng luyện đề</a>
+  </header>
+  <main class="studio-shell">
+    <div class="studio-title"><div><p class="eyebrow">T2UH STUDIO</p><h1>Quản lý đề thi</h1><p class="muted">Biên tập câu hỏi và xuất dữ liệu cho ngân hàng đề.</p></div><button id="new-exam" class="primary">+ Tạo đề</button></div>
+    <div class="studio-layout">
+      <aside class="panel list-panel">
+        <div class="panel-heading"><h2>Danh sách đề</h2><span id="total" class="badge"></span></div>
+        <label class="file-button">Nhập JSON<input id="import-file" type="file" accept=".json,application/json" hidden></label>
+        <div id="exam-list" class="exam-list"></div>
+      </aside>
+      <section class="panel editor-panel">
+        <div class="panel-heading"><h2>Biên tập đề</h2><span id="save-state" class="badge">Bản nháp</span></div>
+        <div id="editor"></div>
+      </section>
+    </div>
+    <p id="notice" role="status" class="notice"></p>
+  </main>
+</body>
+</html>

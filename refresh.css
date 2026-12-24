@@ -1,0 +1,20 @@
+/* T2UH visual refresh */
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#faf8f8}
+.sidebar{width:254px;padding:24px 18px;background:#fff}
+.main-area{margin-left:254px}
+.brand{gap:10px;font-family:'Be Vietnam Pro',system-ui,sans-serif}
+.brand img{width:44px;height:44px}
+.topbar{height:76px;background:#fff}
+.top-actions .studio-link{display:inline-flex;align-items:center;border:1px solid #ead9dc;border-radius:10px;padding:9px 12px;color:#a41e2c;font-size:12px;font-weight:600;text-decoration:none;background:#fff7f7}
+.top-actions .studio-link:hover{background:#fae9eb}
+.page-content{width:min(1200px,calc(100% - 80px));padding-top:30px}
+.hero{position:relative;overflow:hidden;min-height:175px;align-items:center;padding:30px 34px;border-radius:22px;background:linear-gradient(112deg,#8c1828,#bc263a 65%,#d44050);color:#fff;box-shadow:0 14px 34px #8c182826;margin:0 0 22px}
+.hero:after{content:'';position:absolute;right:-45px;top:-135px;width:340px;height:340px;border:42px solid #ffffff13;border-radius:50%;box-shadow:0 0 0 35px #ffffff0a,0 0 0 75px #ffffff08;pointer-events:none}
+.hero .eyebrow,.hero .subhead{color:#fff}.hero .eyebrow:before{background:#ffffffa0}
+.hero .page-title{font:700 clamp(27px,3.5vw,42px) 'Be Vietnam Pro',system-ui,sans-serif;letter-spacing:-1.8px;margin:13px 0 9px}
+.hero .subhead{opacity:.88;font-size:14px}.stats-grid{margin:0 0 25px}
+.stat-card,.exam-card,.structure-card{border-color:#eadfe1;background:#fff;box-shadow:0 5px 20px #57202a08}
+.exam-card{border-radius:17px}.exam-card .desc{line-height:1.6}.section-heading h2{font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:19px}
+@media(max-width:900px){.sidebar{width:205px}.main-area{margin-left:205px}.page-content{width:calc(100% - 40px)}.topbar{padding:0 20px}.today{display:none}}
+@media(max-width:700px){.sidebar{position:static;width:100%;height:auto;padding:10px 14px;display:block}.brand{margin-bottom:8px}.brand img{width:32px;height:32px}.main-nav{display:flex;gap:4px}.nav-item{width:auto;flex:1;padding:8px 5px;justify-content:center;font-size:11px;gap:4px}.nav-icon,.nav-count,.side-label,.exam-nav,.sidebar-bottom{display:none}.main-area{margin-left:0}.topbar{height:54px}.top-actions{gap:6px}.top-actions .studio-link{padding:6px;font-size:10px}.hero{padding:22px;min-height:140px}.hero:after{opacity:.5}.page-content{width:calc(100% - 28px)}}
+

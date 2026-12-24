@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tài khoản · T2UH</title><link rel="icon" href="./Logo.png"><link rel="stylesheet" href="./studio.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script><script src="./cloud-config.js" defer></script><script src="./cloud.js" defer></script><script src="./account.js" defer></script></head>
+<body><header class="studio-header"><a class="studio-brand" href="./index.html"><img src="./Logo.png" alt=""><span>T2UH</span></a><a class="back-link" href="./index.html">← Phòng luyện đề</a></header>
+<main class="studio-shell"><section class="panel account-panel"><p class="eyebrow">T2UH ACCOUNT</p><h1>Tài khoản</h1><p class="muted">Đăng nhập để đồng bộ lịch sử luyện tập.</p>
+<form id="account-form"><div class="fields"><label class="field wide">Email<input id="email" type="email" autocomplete="email" required></label><label class="field wide">Mật khẩu<input id="password" type="password" autocomplete="current-password" minlength="8" required></label></div><div class="actions"><button class="primary" type="submit">Đăng nhập</button><button class="secondary" id="signup" type="button">Đăng ký</button></div></form>
+<button class="secondary" id="reset-password" type="button">Quên mật khẩu</button>
+<div id="recovery" hidden><label class="field">Mật khẩu mới<input id="new-password" type="password" minlength="8" autocomplete="new-password"></label><button class="primary" id="update-password">Đổi mật khẩu</button></div>
+<div id="signed-in" hidden><p id="identity"></p><div class="actions"><a class="secondary" href="./index.html">Vào phòng luyện</a><a id="admin-link" class="secondary" href="./admin.html" hidden>Quản lý đề</a><button class="secondary" id="signout">Đăng xuất</button></div></div><p id="message" class="notice" role="status"></p></section></main></body></html>

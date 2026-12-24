@@ -1,0 +1,692 @@
+{
+  "id": "thptqg-toan-ung-dung-tich-phan-50",
+  "title": "Ứng dụng tích phân: diện tích hình phẳng và thể tích (50 câu)",
+  "exam": "THPTQG",
+  "mode": "practice",
+  "subject": "Toán",
+  "duration": 75,
+  "level": "Cơ bản đến nâng cao",
+  "description": "Chuyên đề ứng dụng tích phân tính diện tích hình phẳng và thể tích khối tròn xoay, vật thể có mặt cắt biết trước; tăng dần từ cơ bản đến vận dụng cao và bài toán thực tế.",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^2\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=3\\) bằng",
+      "options": [
+        "\\(3\\)",
+        "\\(9\\)",
+        "\\(18\\)",
+        "\\(27\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(S=\\int_0^3 x^2\\,dx=\\dfrac{x^3}{3}\\Big|_0^3=9\\)."
+    },
+    {
+      "id": "q02",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^3\\), trục hoành và hai đường thẳng \\(x=1\\), \\(x=2\\) bằng",
+      "options": [
+        "\\(\\dfrac{7}{4}\\)",
+        "\\(\\dfrac{15}{2}\\)",
+        "\\(\\dfrac{15}{4}\\)",
+        "\\(4\\)"
+      ],
+      "answer": 2,
+      "explanation": "\\(S=\\int_1^2 x^3\\,dx=\\dfrac{x^4}{4}\\Big|_1^2=\\dfrac{16-1}{4}=\\dfrac{15}{4}\\)."
+    },
+    {
+      "id": "q03",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=e^x\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=\\ln 3\\) bằng",
+      "options": [
+        "\\(\\ln 3\\)",
+        "\\(3\\)",
+        "\\(e-1\\)",
+        "\\(2\\)"
+      ],
+      "answer": 3,
+      "explanation": "\\(S=\\int_0^{\\ln 3} e^x\\,dx=e^{\\ln 3}-e^0=3-1=2\\)."
+    },
+    {
+      "id": "q04",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\cos x\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=\\pi\\) bằng",
+      "options": [
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(\\pi\\)"
+      ],
+      "answer": 2,
+      "explanation": "Vì \\(\\cos x\\ge 0\\) trên \\(\\left[0;\\frac{\\pi}{2}\\right]\\) và \\(\\cos x\\le 0\\) trên \\(\\left[\\frac{\\pi}{2};\\pi\\right]\\) nên \\(S=\\int_0^{\\pi}|\\cos x|\\,dx=\\int_0^{\\pi/2}\\cos x\\,dx-\\int_{\\pi/2}^{\\pi}\\cos x\\,dx=1+1=2\\). (Giá trị \\(\\int_0^{\\pi}\\cos x\\,dx=0\\) không phải diện tích.)"
+    },
+    {
+      "id": "q05",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\dfrac{1}{x}\\), trục hoành và hai đường thẳng \\(x=1\\), \\(x=e^2\\) bằng",
+      "options": [
+        "\\(e^2\\)",
+        "\\(2\\)",
+        "\\(1\\)",
+        "\\(e^2-1\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(S=\\int_1^{e^2}\\dfrac{1}{x}\\,dx=\\ln x\\Big|_1^{e^2}=2\\)."
+    },
+    {
+      "id": "q06",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi parabol \\(y=x^2-4\\) và trục hoành bằng",
+      "options": [
+        "\\(\\dfrac{16}{3}\\)",
+        "\\(\\dfrac{32}{3}\\)",
+        "\\(8\\)",
+        "\\(\\dfrac{64}{3}\\)"
+      ],
+      "answer": 1,
+      "explanation": "Hoành độ giao điểm: \\(x^2-4=0\\Leftrightarrow x=\\pm2\\). \\(S=\\int_{-2}^{2}|x^2-4|\\,dx=\\int_{-2}^{2}(4-x^2)\\,dx=\\left(4x-\\dfrac{x^3}{3}\\right)\\Big|_{-2}^{2}=\\dfrac{32}{3}\\)."
+    },
+    {
+      "id": "q07",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi hai đồ thị \\(y=x^2\\) và \\(y=x\\) bằng",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{1}{6}\\)",
+        "\\(\\dfrac{1}{12}\\)"
+      ],
+      "answer": 2,
+      "explanation": "Giao điểm \\(x=0,\\ x=1\\); trên \\([0;1]\\) có \\(x\\ge x^2\\). \\(S=\\int_0^1(x-x^2)\\,dx=\\dfrac12-\\dfrac13=\\dfrac16\\)."
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi parabol \\(y=x^2\\) và đường thẳng \\(y=2x\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Phương trình hoành độ giao điểm của hai đường có hai nghiệm \\(x=0\\) và \\(x=2\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_0^2(2x-x^2)\\,dx\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\dfrac{8}{3}\\).",
+          "answer": false
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\left|\\int_0^2(x^2-2x)\\,dx\\right|\\).",
+          "answer": true
+        }
+      ],
+      "explanation": "Giao điểm: \\(x^2=2x\\Leftrightarrow x=0\\) hoặc \\(x=2\\). Trên \\([0;2]\\) có \\(2x\\ge x^2\\) nên \\(S=\\int_0^2(2x-x^2)\\,dx=\\left(x^2-\\dfrac{x^3}{3}\\right)\\Big|_0^2=\\dfrac43\\). Vậy các ý a), b), d) đúng; ý c) sai."
+    },
+    {
+      "id": "q09",
+      "type": "short",
+      "prompt": "Diện tích hình phẳng giới hạn bởi hai đồ thị \\(y=x^3\\) và \\(y=x\\) bằng bao nhiêu? (Nhập kết quả dạng số thập phân.)",
+      "answer": "0.5",
+      "explanation": "Giao điểm \\(x=-1,\\ 0,\\ 1\\). Do tính đối xứng, \\(S=2\\int_0^1(x-x^3)\\,dx=2\\left(\\dfrac12-\\dfrac14\\right)=\\dfrac12=0.5\\)."
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\sqrt{x}\\), trục hoành và đường thẳng \\(x=4\\) bằng",
+      "options": [
+        "\\(4\\)",
+        "\\(8\\)",
+        "\\(\\dfrac{8}{3}\\)",
+        "\\(\\dfrac{16}{3}\\)"
+      ],
+      "answer": 3,
+      "explanation": "\\(S=\\int_0^4\\sqrt{x}\\,dx=\\dfrac23x^{\\frac32}\\Big|_0^4=\\dfrac{16}{3}\\)."
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\sqrt{x}\\), trục hoành và đường thẳng \\(x=4\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(8\\pi\\)",
+        "\\(4\\pi\\)",
+        "\\(16\\pi\\)",
+        "\\(\\dfrac{16\\pi}{3}\\)"
+      ],
+      "answer": 0,
+      "explanation": "\\(V=\\pi\\int_0^4(\\sqrt x)^2\\,dx=\\pi\\int_0^4 x\\,dx=\\pi\\cdot\\dfrac{x^2}{2}\\Big|_0^4=8\\pi\\)."
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^2\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=2\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{8\\pi}{3}\\)",
+        "\\(\\dfrac{16\\pi}{5}\\)",
+        "\\(4\\pi\\)",
+        "\\(\\dfrac{32\\pi}{5}\\)"
+      ],
+      "answer": 3,
+      "explanation": "\\(V=\\pi\\int_0^2 (x^2)^2\\,dx=\\pi\\int_0^2 x^4\\,dx=\\pi\\cdot\\dfrac{x^5}{5}\\Big|_0^2=\\dfrac{32\\pi}{5}\\)."
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi đồ thị hàm số \\(y=e^x\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=1\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\pi(e-1)\\)",
+        "\\(\\pi e^{2}\\)",
+        "\\(\\dfrac{\\pi(e^2-1)}{2}\\)",
+        "\\(\\pi(e^2-1)\\)"
+      ],
+      "answer": 2,
+      "explanation": "\\(V=\\pi\\int_0^1 e^{2x}\\,dx=\\pi\\cdot\\dfrac{e^{2x}}{2}\\Big|_0^1=\\dfrac{\\pi(e^2-1)}{2}\\)."
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\sin x\\) và trục hoành trên đoạn \\([0;\\pi]\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\pi^2\\)",
+        "\\(\\dfrac{\\pi^2}{2}\\)",
+        "\\(\\dfrac{\\pi}{2}\\)",
+        "\\(2\\pi\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(V=\\pi\\int_0^{\\pi}\\sin^2x\\,dx=\\pi\\int_0^{\\pi}\\dfrac{1-\\cos2x}{2}\\,dx=\\pi\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi^2}{2}\\)."
+    },
+    {
+      "id": "q15",
+      "type": "short",
+      "prompt": "Quay hình phẳng giới hạn bởi đường thẳng \\(y=2x\\), trục \\(Ox\\) và đường thẳng \\(x=3\\) quanh trục \\(Ox\\), ta được khối nón có thể tích \\(V=k\\pi\\). Tìm \\(k\\).",
+      "answer": "36",
+      "explanation": "\\(V=\\pi\\int_0^3(2x)^2\\,dx=4\\pi\\cdot\\dfrac{x^3}{3}\\Big|_0^3=36\\pi\\). Vậy \\(k=36\\)."
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^2-2x\\) và trục hoành bằng",
+      "options": [
+        "\\(-\\dfrac{4}{3}\\)",
+        "\\(\\dfrac{4}{3}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{8}{3}\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(x^2-2x=0\\Leftrightarrow x=0\\) hoặc \\(x=2\\). Trên \\([0;2]\\), \\(x^2-2x\\le0\\) nên \\(S=\\int_0^2(2x-x^2)\\,dx=\\dfrac43\\). (Giá trị \\(\\int_0^2(x^2-2x)\\,dx=-\\dfrac43\\) là số âm nên không phải diện tích.)"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^3-3x^2\\) và trục hoành bằng",
+      "options": [
+        "\\(\\dfrac{27}{4}\\)",
+        "\\(\\dfrac{81}{4}\\)",
+        "\\(-\\dfrac{27}{4}\\)",
+        "\\(\\dfrac{9}{4}\\)"
+      ],
+      "answer": 0,
+      "explanation": "\\(x^3-3x^2=x^2(x-3)=0\\Leftrightarrow x=0\\) hoặc \\(x=3\\); trên \\([0;3]\\) hàm số không dương. \\(S=\\int_0^3(3x^2-x^3)\\,dx=\\left(x^3-\\dfrac{x^4}{4}\\right)\\Big|_0^3=27-\\dfrac{81}{4}=\\dfrac{27}{4}\\)."
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=|x-1|\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=3\\) bằng",
+      "options": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(\\dfrac{5}{2}\\)",
+        "\\(\\dfrac{9}{2}\\)"
+      ],
+      "answer": 2,
+      "explanation": "\\(S=\\int_0^3|x-1|\\,dx=\\int_0^1(1-x)\\,dx+\\int_1^3(x-1)\\,dx=\\dfrac12+2=\\dfrac52\\)."
+    },
+    {
+      "id": "q19",
+      "type": "short",
+      "prompt": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=3x^2-12x+9\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=3\\).",
+      "answer": "8",
+      "explanation": "\\(3x^2-12x+9=0\\Leftrightarrow x=1\\) hoặc \\(x=3\\). \\(S=\\int_0^1(3x^2-12x+9)\\,dx-\\int_1^3(3x^2-12x+9)\\,dx=4+4=8\\)."
+    },
+    {
+      "id": "q20",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi hai parabol \\(y=x^2\\) và \\(y=2-x^2\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Hai parabol cắt nhau tại các điểm có hoành độ \\(x=-1\\) và \\(x=1\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_{-1}^{1}(2-2x^2)\\,dx\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\dfrac{4}{3}\\).",
+          "answer": false
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_{-1}^{1}(2x^2-2)\\,dx\\).",
+          "answer": false
+        }
+      ],
+      "explanation": "Giao điểm: \\(x^2=2-x^2\\Leftrightarrow x=\\pm1\\). Trên \\([-1;1]\\), \\(2-x^2\\ge x^2\\) nên \\(S=\\int_{-1}^{1}(2-2x^2)\\,dx=\\left(2x-\\dfrac{2x^3}{3}\\right)\\Big|_{-1}^{1}=\\dfrac83\\). Ý a), b) đúng; ý c) sai vì \\(S=\\dfrac83\\); ý d) sai vì tích phân đó bằng \\(-\\dfrac83\\)."
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi hai đồ thị \\(y=e^x\\), \\(y=e^{-x}\\) và đường thẳng \\(x=1\\) bằng",
+      "options": [
+        "\\(e+\\dfrac{1}{e}\\)",
+        "\\(e-\\dfrac{1}{e}\\)",
+        "\\(e-2\\)",
+        "\\(e+\\dfrac{1}{e}-2\\)"
+      ],
+      "answer": 3,
+      "explanation": "Hai đồ thị cắt nhau tại \\(x=0\\); trên \\([0;1]\\) có \\(e^x\\ge e^{-x}\\). \\(S=\\int_0^1(e^x-e^{-x})\\,dx=\\left(e^x+e^{-x}\\right)\\Big|_0^1=e+\\dfrac1e-2\\)."
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\ln x\\), trục hoành và hai đường thẳng \\(x=\\dfrac{1}{e}\\), \\(x=e\\) bằng",
+      "options": [
+        "\\(2-\\dfrac{2}{e}\\)",
+        "\\(2\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{2}{e}\\)"
+      ],
+      "answer": 0,
+      "explanation": "\\(\\ln x\\le0\\) trên \\(\\left[\\frac1e;1\\right]\\) và \\(\\ln x\\ge0\\) trên \\([1;e]\\). Dùng \\(\\int\\ln x\\,dx=x\\ln x-x\\): \\(\\int_{1/e}^{1}(-\\ln x)\\,dx=1-\\dfrac2e\\) và \\(\\int_1^e\\ln x\\,dx=1\\). Vậy \\(S=2-\\dfrac2e\\)."
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi hai đồ thị \\(y=\\sin x\\), \\(y=\\cos x\\) và hai đường thẳng \\(x=0\\), \\(x=\\dfrac{\\pi}{4}\\) bằng",
+      "options": [
+        "\\(\\sqrt2\\)",
+        "\\(1\\)",
+        "\\(\\sqrt2-1\\)",
+        "\\(2-\\sqrt2\\)"
+      ],
+      "answer": 2,
+      "explanation": "Trên \\(\\left[0;\\frac{\\pi}{4}\\right]\\) có \\(\\cos x\\ge\\sin x\\). \\(S=\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx=(\\sin x+\\cos x)\\Big|_0^{\\pi/4}=\\sqrt2-1\\)."
+    },
+    {
+      "id": "q24",
+      "type": "short",
+      "prompt": "Tính diện tích hình phẳng giới hạn bởi parabol \\(y=2x^2\\) và đường thẳng \\(y=6x\\).",
+      "answer": "9",
+      "explanation": "\\(2x^2=6x\\Leftrightarrow x=0\\) hoặc \\(x=3\\). \\(S=\\int_0^3(6x-2x^2)\\,dx=\\left(3x^2-\\dfrac{2x^3}{3}\\right)\\Big|_0^3=27-18=9\\)."
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi parabol \\(y=x^2\\) và đường thẳng \\(y=x+2\\) bằng",
+      "options": [
+        "\\(\\dfrac{13}{2}\\)",
+        "\\(\\dfrac{9}{2}\\)",
+        "\\(\\dfrac{7}{2}\\)",
+        "\\(9\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(x^2=x+2\\Leftrightarrow x=-1\\) hoặc \\(x=2\\). \\(S=\\int_{-1}^{2}(x+2-x^2)\\,dx=\\left(\\dfrac{x^2}{2}+2x-\\dfrac{x^3}{3}\\right)\\Big|_{-1}^{2}=\\dfrac92\\)."
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi hai đồ thị \\(y=x\\) và \\(y=x^2\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{\\pi}{6}\\)",
+        "\\(\\dfrac{2\\pi}{15}\\)",
+        "\\(\\dfrac{\\pi}{30}\\)",
+        "\\(\\dfrac{\\pi}{3}\\)"
+      ],
+      "answer": 1,
+      "explanation": "Giao điểm \\(x=0,\\ x=1\\); trên \\([0;1]\\), \\(x\\ge x^2\\ge0\\). \\(V=\\pi\\int_0^1(x^2-x^4)\\,dx=\\pi\\left(\\dfrac13-\\dfrac15\\right)=\\dfrac{2\\pi}{15}\\)."
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi nửa đường tròn \\(y=\\sqrt{4-x^2}\\) và trục hoành quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{16\\pi}{3}\\)",
+        "\\(8\\pi\\)",
+        "\\(\\dfrac{32\\pi}{3}\\)",
+        "\\(\\dfrac{64\\pi}{3}\\)"
+      ],
+      "answer": 2,
+      "explanation": "Khối tròn xoay là khối cầu bán kính 2. \\(V=\\pi\\int_{-2}^{2}(4-x^2)\\,dx=\\pi\\left(4x-\\dfrac{x^3}{3}\\right)\\Big|_{-2}^{2}=\\dfrac{32\\pi}{3}\\)."
+    },
+    {
+      "id": "q28",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi đồ thị hàm số \\(y=\\sqrt{\\sin x}\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=\\pi\\). Gọi \\(V\\) là thể tích khối tròn xoay tạo thành khi quay \\((H)\\) quanh trục \\(Ox\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "\\(V=\\pi\\int_0^{\\pi}\\sin x\\,dx\\).",
+          "answer": true
+        },
+        {
+          "text": "\\(V=2\\pi\\).",
+          "answer": true
+        },
+        {
+          "text": "\\(V=\\pi\\int_0^{\\pi}\\sqrt{\\sin x}\\,dx\\).",
+          "answer": false
+        },
+        {
+          "text": "\\(V=\\pi^2\\).",
+          "answer": false
+        }
+      ],
+      "explanation": "\\(V=\\pi\\int_0^{\\pi}\\left(\\sqrt{\\sin x}\\right)^2dx=\\pi\\int_0^{\\pi}\\sin x\\,dx=2\\pi\\). Do đó a), b) đúng. Ý c) sai vì quên bình phương hàm số; ý d) sai vì \\(V=2\\pi\\ne\\pi^2\\)."
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi đồ thị hàm số \\(y=\\dfrac{1}{x}\\), trục hoành và hai đường thẳng \\(x=1\\), \\(x=2\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\pi\\ln2\\)",
+        "\\(\\dfrac{\\pi}{2}\\)",
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(V=\\pi\\int_1^2\\dfrac{1}{x^2}\\,dx=\\pi\\left(-\\dfrac1x\\right)\\Big|_1^2=\\dfrac{\\pi}{2}\\)."
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi parabol \\(y=x^2\\) và đường thẳng \\(y=2x\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{32\\pi}{3}\\)",
+        "\\(\\dfrac{32\\pi}{5}\\)",
+        "\\(\\dfrac{8\\pi}{15}\\)",
+        "\\(\\dfrac{64\\pi}{15}\\)"
+      ],
+      "answer": 3,
+      "explanation": "Giao điểm \\(x=0,\\ x=2\\); trên \\([0;2]\\), \\(2x\\ge x^2\\ge0\\). \\(V=\\pi\\int_0^2(4x^2-x^4)\\,dx=\\pi\\left(\\dfrac{32}{3}-\\dfrac{32}{5}\\right)=\\dfrac{64\\pi}{15}\\). (Cần lấy hiệu hai bình phương, không lấy riêng từng thể tích.)"
+    },
+    {
+      "id": "q31",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi parabol \\(y=x^2\\) và đường thẳng \\(y=4\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\dfrac{32}{3}\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_0^4\\sqrt{y}\\,dy\\).",
+          "answer": false
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(2\\int_0^4\\sqrt{y}\\,dy\\).",
+          "answer": true
+        },
+        {
+          "text": "Thể tích khối tròn xoay khi quay \\((H)\\) quanh trục \\(Ox\\) bằng \\(\\dfrac{128\\pi}{5}\\).",
+          "answer": false
+        }
+      ],
+      "explanation": "\\(S=\\int_{-2}^{2}(4-x^2)\\,dx=\\dfrac{32}{3}\\). Tính theo biến \\(y\\): \\(x=\\pm\\sqrt y\\) nên \\(S=2\\int_0^4\\sqrt y\\,dy=2\\cdot\\dfrac{16}{3}=\\dfrac{32}{3}\\), còn \\(\\int_0^4\\sqrt y\\,dy=\\dfrac{16}{3}\\) chỉ là một nửa. Thể tích: \\(V=\\pi\\int_{-2}^{2}(16-x^4)\\,dx=\\dfrac{256\\pi}{5}\\ne\\dfrac{128\\pi}{5}\\). Vậy a), c) đúng; b), d) sai."
+    },
+    {
+      "id": "q32",
+      "type": "short",
+      "prompt": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x^3-4x\\) và trục hoành.",
+      "answer": "8",
+      "explanation": "\\(x^3-4x=x(x-2)(x+2)=0\\Leftrightarrow x\\in\\{-2;0;2\\}\\). Hàm số lẻ nên \\(S=2\\int_0^2(4x-x^3)\\,dx=2\\left(2x^2-\\dfrac{x^4}{4}\\right)\\Big|_0^2=2\\cdot4=8\\)."
+    },
+    {
+      "id": "q33",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=|x^2-1|\\) và đường thẳng \\(y=2\\) bằng",
+      "options": [
+        "\\(2\\sqrt3-\\dfrac{4}{3}\\)",
+        "\\(4\\sqrt3\\)",
+        "\\(4\\sqrt3-\\dfrac{8}{3}\\)",
+        "\\(\\dfrac{8\\sqrt3}{3}\\)"
+      ],
+      "answer": 2,
+      "explanation": "\\(|x^2-1|=2\\Leftrightarrow x=\\pm\\sqrt3\\). Trên \\([-\\sqrt3;\\sqrt3]\\) đường \\(y=2\\) nằm phía trên đồ thị \\(y=|x^2-1|\\). Hàm chẵn nên \\(S=2\\left[\\int_0^1\\big(2-(1-x^2)\\big)dx+\\int_1^{\\sqrt3}\\big(2-(x^2-1)\\big)dx\\right]=2\\left[\\dfrac43+2\\sqrt3-\\dfrac83\\right]=4\\sqrt3-\\dfrac83\\)."
+    },
+    {
+      "id": "q34",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi đường thẳng \\(y=x\\) và nhánh nằm phía trên trục hoành \\(y=\\sqrt{2x}\\) của parabol \\(y^2=2x\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Hai đường cắt nhau tại các điểm có hoành độ \\(x=0\\) và \\(x=2\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_0^2\\left(\\sqrt{2x}-x\\right)dx\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\int_0^2\\left(x-\\sqrt{2x}\\right)dx\\).",
+          "answer": false
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\dfrac{2}{3}\\).",
+          "answer": true
+        }
+      ],
+      "explanation": "Giao điểm: \\(\\sqrt{2x}=x\\Leftrightarrow x=0\\) hoặc \\(x=2\\). Trên \\([0;2]\\) có \\(\\sqrt{2x}\\ge x\\) nên \\(S=\\int_0^2(\\sqrt{2x}-x)\\,dx=\\dfrac83-2=\\dfrac23\\). Ý a), b), d) đúng; ý c) sai vì tích phân đó mang dấu âm."
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi parabol \\(x=y^2\\) và đường thẳng \\(x=y+6\\) bằng",
+      "options": [
+        "\\(\\dfrac{25}{6}\\)",
+        "\\(\\dfrac{125}{3}\\)",
+        "\\(\\dfrac{125}{6}\\)",
+        "\\(\\dfrac{65}{6}\\)"
+      ],
+      "answer": 2,
+      "explanation": "Tích phân theo biến \\(y\\). \\(y^2=y+6\\Leftrightarrow y=-2\\) hoặc \\(y=3\\); trên \\([-2;3]\\) có \\(y+6\\ge y^2\\). \\(S=\\int_{-2}^{3}(y+6-y^2)\\,dy=\\left(\\dfrac{y^2}{2}+6y-\\dfrac{y^3}{3}\\right)\\Big|_{-2}^{3}=\\dfrac{125}{6}\\)."
+    },
+    {
+      "id": "q36",
+      "type": "truefalse",
+      "prompt": "Cho elip \\((E)\\): \\(\\dfrac{x^2}{4}+y^2=1\\) và \\((H)\\) là hình phẳng giới hạn bởi \\((E)\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Nửa elip nằm phía trên trục hoành có phương trình \\(y=\\sqrt{1-\\dfrac{x^2}{4}}\\), \\(x\\in[-2;2]\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(4\\int_0^2\\sqrt{1-\\dfrac{x^2}{4}}\\,dx\\).",
+          "answer": true
+        },
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(4\\pi\\).",
+          "answer": false
+        },
+        {
+          "text": "Thể tích khối tròn xoay khi quay \\((H)\\) quanh trục \\(Ox\\) bằng \\(\\dfrac{8\\pi}{3}\\).",
+          "answer": true
+        }
+      ],
+      "explanation": "Diện tích: \\(S=4\\int_0^2\\sqrt{1-\\frac{x^2}{4}}\\,dx\\); tích phân này là diện tích một phần tư elip, bằng \\(\\frac{\\pi\\cdot2\\cdot1}{4}=\\frac{\\pi}{2}\\), nên \\(S=2\\pi\\) (đúng với công thức \\(\\pi ab\\)). Thể tích: \\(V=\\pi\\int_{-2}^{2}\\left(1-\\dfrac{x^2}{4}\\right)dx=\\pi\\left(4-\\dfrac43\\right)=\\dfrac{8\\pi}{3}\\). Vậy a), b), d) đúng; c) sai."
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi nửa đường tròn \\(y=\\sqrt{4-x^2}\\) và đường thẳng \\(y=|x|\\) bằng",
+      "options": [
+        "\\(2\\pi\\)",
+        "\\(\\pi\\)",
+        "\\(\\dfrac{\\pi}{2}\\)",
+        "\\(4\\pi\\)"
+      ],
+      "answer": 1,
+      "explanation": "Hai đường cắt nhau tại \\((\\pm\\sqrt2;\\sqrt2)\\). \\(S=\\int_{-\\sqrt2}^{\\sqrt2}\\left(\\sqrt{4-x^2}-|x|\\right)dx\\). Hình cần tính là hình quạt bán kính 2, góc ở tâm \\(\\dfrac{\\pi}{2}\\) nên \\(S=\\dfrac12\\cdot2^2\\cdot\\dfrac{\\pi}{2}=\\pi\\)."
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=xe^x\\), trục hoành và hai đường thẳng \\(x=0\\), \\(x=1\\) bằng",
+      "options": [
+        "\\(e-1\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(e\\)",
+        "\\(1\\)"
+      ],
+      "answer": 3,
+      "explanation": "Tích phân từng phần với \\(u=x,\\ dv=e^xdx\\): \\(\\int xe^x\\,dx=(x-1)e^x+C\\). \\(S=\\int_0^1xe^x\\,dx=(x-1)e^x\\Big|_0^1=0-(-1)=1\\)."
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số \\(y=x\\ln x\\), trục hoành và hai đường thẳng \\(x=1\\), \\(x=e\\) bằng",
+      "options": [
+        "\\(\\dfrac{e^2-1}{4}\\)",
+        "\\(\\dfrac{e^2+1}{4}\\)",
+        "\\(\\dfrac{e^2-1}{2}\\)",
+        "\\(\\dfrac{e^2}{4}\\)"
+      ],
+      "answer": 1,
+      "explanation": "Tích phân từng phần với \\(u=\\ln x,\\ dv=x\\,dx\\): \\(\\int x\\ln x\\,dx=\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}+C\\). Trên \\([1;e]\\), \\(x\\ln x\\ge0\\) nên \\(S=\\left(\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}\\right)\\Big|_1^e=\\dfrac{e^2}{4}+\\dfrac14=\\dfrac{e^2+1}{4}\\)."
+    },
+    {
+      "id": "q40",
+      "type": "short",
+      "prompt": "Một vật thể nằm giữa hai mặt phẳng vuông góc với trục \\(Ox\\) tại \\(x=0\\) và \\(x=\\pi\\). Mặt cắt của vật thể bởi mặt phẳng vuông góc với \\(Ox\\) tại điểm có hoành độ \\(x\\) (\\(0\\le x\\le\\pi\\)) là một hình vuông có cạnh \\(2\\sqrt{\\sin x}\\). Tính thể tích của vật thể.",
+      "answer": "8",
+      "explanation": "Diện tích mặt cắt \\(S(x)=\\left(2\\sqrt{\\sin x}\\right)^2=4\\sin x\\). \\(V=\\int_0^{\\pi}4\\sin x\\,dx=4\\cdot2=8\\)."
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi hai parabol \\(y=x^2\\) và \\(y=2-x^2\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(4\\pi\\)",
+        "\\(\\dfrac{8\\pi}{3}\\)",
+        "\\(\\dfrac{32\\pi}{5}\\)",
+        "\\(\\dfrac{16\\pi}{3}\\)"
+      ],
+      "answer": 3,
+      "explanation": "Giao điểm: \\(x^2=2-x^2\\Leftrightarrow x=\\pm1\\). Trên \\([-1;1]\\), \\(2-x^2\\ge x^2\\ge0\\) nên \\(V=\\pi\\int_{-1}^{1}\\left[(2-x^2)^2-x^4\\right]dx=\\pi\\int_{-1}^{1}(4-4x^2)\\,dx=\\pi\\left(8-\\dfrac83\\right)=\\dfrac{16\\pi}{3}\\)."
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi hai đồ thị \\(y=\\dfrac{1}{x}\\), \\(y=x\\) và đường thẳng \\(x=2\\) quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{11\\pi}{6}\\)",
+        "\\(\\dfrac{17\\pi}{6}\\)",
+        "\\(\\dfrac{7\\pi}{3}\\)",
+        "\\(\\dfrac{13\\pi}{6}\\)"
+      ],
+      "answer": 0,
+      "explanation": "Giao điểm: \\(x=\\dfrac1x\\Leftrightarrow x=1\\). Trên \\([1;2]\\), \\(x\\ge\\dfrac1x>0\\) nên \\(V=\\pi\\int_1^2\\left(x^2-\\dfrac1{x^2}\\right)dx=\\pi\\left[\\dfrac{x^3}{3}+\\dfrac1x\\right]_1^2=\\pi\\left[\\left(\\dfrac83+\\dfrac12\\right)-\\left(\\dfrac13+1\\right)\\right]=\\dfrac{11\\pi}{6}\\)."
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi parabol \\(y=2x-x^2\\) và trục hoành quanh trục \\(Ox\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{4\\pi}{3}\\)",
+        "\\(\\dfrac{8\\pi}{15}\\)",
+        "\\(\\dfrac{16\\pi}{15}\\)",
+        "\\(\\dfrac{32\\pi}{15}\\)"
+      ],
+      "answer": 2,
+      "explanation": "\\(2x-x^2\\ge0\\) trên \\([0;2]\\). \\(V=\\pi\\int_0^2(2x-x^2)^2\\,dx=\\pi\\int_0^2(4x^2-4x^3+x^4)\\,dx=\\pi\\left(\\dfrac{32}{3}-16+\\dfrac{32}{5}\\right)=\\dfrac{16\\pi}{15}\\)."
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "prompt": "Quay hình phẳng giới hạn bởi parabol \\(y=x^2\\) và đường thẳng \\(y=2x\\) quanh trục \\(Oy\\), ta được khối tròn xoay có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{8\\pi}{3}\\)",
+        "\\(\\dfrac{64\\pi}{15}\\)",
+        "\\(\\dfrac{16\\pi}{3}\\)",
+        "\\(\\dfrac{4\\pi}{3}\\)"
+      ],
+      "answer": 0,
+      "explanation": "Quay quanh \\(Oy\\) nên biểu diễn theo \\(y\\in[0;4]\\): \\(x=\\sqrt y\\) (từ \\(y=x^2\\), \\(x\\ge0\\)) và \\(x=\\dfrac y2\\) (từ \\(y=2x\\)), với \\(\\sqrt y\\ge\\dfrac y2\\). \\(V=\\pi\\int_0^4\\left(y-\\dfrac{y^2}{4}\\right)dy=\\pi\\left(8-\\dfrac{16}{3}\\right)=\\dfrac{8\\pi}{3}\\). (\\(\\dfrac{64\\pi}{15}\\) là thể tích khi quay quanh \\(Ox\\).)"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "prompt": "Quay hình tròn \\((C)\\): \\(x^2+(y-3)^2=1\\) quanh trục \\(Ox\\), ta được khối tròn xoay (hình xuyến) có thể tích bằng",
+      "options": [
+        "\\(12\\pi^2\\)",
+        "\\(3\\pi^2\\)",
+        "\\(2\\pi^2\\)",
+        "\\(6\\pi^2\\)"
+      ],
+      "answer": 3,
+      "explanation": "Hình tròn gồm nửa trên \\(y=3+\\sqrt{1-x^2}\\) và nửa dưới \\(y=3-\\sqrt{1-x^2}\\) (đều nằm phía trên \\(Ox\\)). \\(V=\\pi\\int_{-1}^{1}\\left[(3+\\sqrt{1-x^2})^2-(3-\\sqrt{1-x^2})^2\\right]dx=12\\pi\\int_{-1}^{1}\\sqrt{1-x^2}\\,dx=12\\pi\\cdot\\dfrac{\\pi}{2}=6\\pi^2\\)."
+    },
+    {
+      "id": "q46",
+      "type": "single",
+      "prompt": "Quay phần cung tròn \\(y=\\sqrt{9-x^2}\\) với \\(1\\le x\\le3\\) cùng trục hoành quanh trục \\(Ox\\) (hình phẳng giới hạn bởi cung tròn đó, trục \\(Ox\\) và đường thẳng \\(x=1\\)), ta được một chỏm cầu có thể tích bằng",
+      "options": [
+        "\\(\\dfrac{26\\pi}{3}\\)",
+        "\\(\\dfrac{28\\pi}{3}\\)",
+        "\\(8\\pi\\)",
+        "\\(\\dfrac{32\\pi}{3}\\)"
+      ],
+      "answer": 1,
+      "explanation": "\\(V=\\pi\\int_1^3(9-x^2)\\,dx=\\pi\\left(9x-\\dfrac{x^3}{3}\\right)\\Big|_1^3=\\pi\\left(18-\\dfrac{26}{3}\\right)=\\dfrac{28\\pi}{3}\\)."
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "prompt": "Một cổng chào có dạng parabol, hai chân cổng cách nhau \\(4\\) m và đỉnh cổng cách mặt đất \\(3\\) m. Diện tích phần mặt phẳng giới hạn bởi cổng và mặt đất (tính bằng \\(\\mathrm{m}^2\\)) bằng",
+      "options": [
+        "\\(12\\)",
+        "\\(9\\)",
+        "\\(8\\)",
+        "\\(6\\)"
+      ],
+      "answer": 2,
+      "explanation": "Chọn hệ trục \\(Oxy\\) với \\(Ox\\) là mặt đất, \\(O\\) là trung điểm hai chân cổng. Parabol có đỉnh \\((0;3)\\) và đi qua \\((\\pm2;0)\\) nên \\(y=3-\\dfrac34x^2\\). \\(S=\\int_{-2}^{2}\\left(3-\\dfrac34x^2\\right)dx=12-4=8\\) (\\(\\mathrm{m}^2\\))."
+    },
+    {
+      "id": "q48",
+      "type": "short",
+      "prompt": "Một mảnh vườn (đơn vị trên hệ trục là mét) có dạng hình phẳng giới hạn bởi parabol \\(y=3x^2\\) và đường thẳng \\(y=6x\\). Chủ vườn trồng cỏ với giá \\(150\\,000\\) đồng/\\(\\mathrm{m}^2\\). Tính chi phí trồng cỏ (đơn vị: đồng, nhập số nguyên, không có dấu cách hay dấu chấm ngăn cách).",
+      "answer": "600000",
+      "explanation": "Hoành độ giao điểm: \\(3x^2=6x\\Leftrightarrow x=0\\) hoặc \\(x=2\\). Diện tích \\(S=\\int_0^2(6x-3x^2)\\,dx=(3x^2-x^3)\\Big|_0^2=12-8=4\\) (\\(\\mathrm{m}^2\\)). Chi phí \\(=4\\times150\\,000=600\\,000\\) đồng."
+    },
+    {
+      "id": "q49",
+      "type": "short",
+      "prompt": "Một chiếc bình có dạng khối tròn xoay, sinh bởi hình phẳng giới hạn bởi parabol \\(y=x^2\\) (\\(x\\ge0\\)), trục \\(Oy\\) và đường thẳng \\(y=4\\) khi quay quanh trục \\(Oy\\) (đơn vị trên hệ trục là dm). Biết \\(1\\ \\mathrm{dm}^3=1\\) lít. Tính dung tích của bình theo đơn vị lít, làm tròn đến hàng phần trăm (nhập số thập phân dùng dấu chấm).",
+      "answer": "25.13",
+      "explanation": "Từ \\(y=x^2\\) suy ra \\(x^2=y\\). \\(V=\\pi\\int_0^4x^2\\,dy=\\pi\\int_0^4y\\,dy=\\pi\\cdot\\dfrac{y^2}{2}\\Big|_0^4=8\\pi\\approx25.13\\ \\mathrm{dm}^3\\), tức khoảng \\(25.13\\) lít.",
+      "tolerance": 0.01
+    },
+    {
+      "id": "q50",
+      "type": "truefalse",
+      "prompt": "Cho hình phẳng \\((H)\\) giới hạn bởi hai đồ thị \\(y=x^2\\) và \\(y=\\sqrt{x}\\). Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "text": "Diện tích \\((H)\\) bằng \\(\\dfrac{1}{3}\\).",
+          "answer": true
+        },
+        {
+          "text": "Thể tích khối tròn xoay khi quay \\((H)\\) quanh trục \\(Ox\\) bằng \\(\\pi\\int_0^1\\left(\\sqrt{x}-x^2\\right)^2dx\\).",
+          "answer": false
+        },
+        {
+          "text": "Thể tích khối tròn xoay khi quay \\((H)\\) quanh trục \\(Ox\\) bằng \\(\\dfrac{3\\pi}{10}\\).",
+          "answer": true
+        },
+        {
+          "text": "Thể tích khối tròn xoay khi quay \\((H)\\) quanh trục \\(Oy\\) bằng \\(\\dfrac{\\pi}{2}\\).",
+          "answer": false
+        }
+      ],
+      "explanation": "Giao điểm \\(x=0,\\ x=1\\); trên \\([0;1]\\) có \\(\\sqrt x\\ge x^2\\). \\(S=\\int_0^1(\\sqrt x-x^2)\\,dx=\\dfrac23-\\dfrac13=\\dfrac13\\). Quanh \\(Ox\\): \\(V=\\pi\\int_0^1\\left(x-x^4\\right)dx=\\dfrac{3\\pi}{10}\\) (lấy hiệu hai bình phương, không phải bình phương của hiệu; \\(\\pi\\int_0^1(\\sqrt x-x^2)^2dx=\\dfrac{9\\pi}{70}\\)). Quanh \\(Oy\\): \\(x=y^2\\) và \\(x=\\sqrt y\\), \\(V=\\pi\\int_0^1\\left(y-y^4\\right)dy=\\dfrac{3\\pi}{10}\\ne\\dfrac{\\pi}{2}\\). Vậy a), c) đúng; b), d) sai."
+    }
+  ]
+}
