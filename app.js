@@ -1,7 +1,19 @@
 const BANK_URL='./data/exams.json';
+const REFERENCE_EXAMS=[
+  ['Sở GD&ĐT Huế · 2026','https://toanmath.com/2026/04/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-hue.html'],
+  ['Sở GD&ĐT Quảng Ninh · 2026','https://toanmath.com/2026/04/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-quang-ninh.html'],
+  ['Sở GD&ĐT Lạng Sơn · 2026','https://toanmath.com/2026/03/de-thi-thu-tot-nghiep-thpt-nam-2026-lan-1-mon-toan-so-gddt-lang-son.html'],
+  ['Sở GD&ĐT Sơn La · 2026','https://toanmath.com/2026/03/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-lan-1-so-gddt-son-la.html'],
+  ['THPT Phan Huy Chú · 2026','https://toanmath.com/2026/06/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-truong-thpt-phan-huy-chu-ha-noi.html'],
+  ['THPT Nguyễn Trung Trực · 2026','https://toanmath.com/2026/05/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-truong-thpt-nguyen-trung-truc-tp-hcm.html'],
+  ['THPT chuyên Khoa học Huế · 2025','https://toanmath.com/2025/06/de-thi-thu-tot-nghiep-thpt-2025-mon-toan-truong-thpt-chuyen-khoa-hoc-hue.html']
+];
+function referenceCards(){
+  return `<section class="reference-section"><div class="section-heading"><div><h2>Đề tham khảo bên ngoài</h2><p class="subhead">Toán THPT · Mở trên ToanMath</p></div></div><div class="exam-grid">${REFERENCE_EXAMS.map(([title,url])=>`<article class="exam-card"><div class="card-top"><span class="badge thpt">THPT</span><span class="card-type">ToanMath</span></div><h3>${title}</h3><div class="card-footer"><span class="level">Liên kết ngoài</span><a class="start-link" href="${url}" target="_blank" rel="noopener noreferrer">Xem đề ↗</a></div></article>`).join('')}</div></section>`;
+}
 const EXAMS=[
   {id:'TSA',name:'TSA',full:'Đánh giá tư duy · ĐHBK Hà Nội',color:'tsa',subjects:['Tư duy toán học','Tư duy đọc hiểu','Tư duy khoa học'],structure:[['Tư duy toán học','40 câu','60 phút'],['Tư duy đọc hiểu','20 câu','30 phút'],['Tư duy khoa học','40 câu','60 phút']]},
-  {id:'HSA',name:'HSA',full:'Đánh giá năng lực · ĐHQG Hà Nội',color:'hsa',subjects:['Định lượng','Định tính','Khoa học / Tiếng Anh'],structure:[['Định lượng','50 câu','75 phút'],['Định tính','50 câu','60 phút'],['Khoa học hoặc Tiếng Anh','50 câu','60 phút']]},
+  {id:'HSA',name:'HSA',full:'Đánh giá năng lực · ĐHQG Hà Nội',color:'hsa',subjects:['Định lượng','Định tính','Khoa học / Tiếng Anh','Tiếng Anh'],structure:[['Định lượng','50 câu','75 phút'],['Định tính','50 câu','60 phút'],['Khoa học hoặc Tiếng Anh','50 câu','60 phút']]},
   {id:'THPTQG',name:'THPT',full:'Tốt nghiệp THPT · Bộ GD&ĐT',color:'thpt',subjects:['Toán'],structure:[['Toán','34 lệnh hỏi','90 phút'],['Dạng câu hỏi','Chọn đáp án · Đúng/Sai','Trả lời ngắn']]}
 ];
 const TYPE_NAMES={single:'Trắc nghiệm',multiple:'Chọn nhiều đáp án',order:'Kéo thả sắp xếp',truefalse:'Đúng / Sai',short:'Trả lời ngắn',fill:'Điền từ',multipart:'Nhiều ý trả lời ngắn'};

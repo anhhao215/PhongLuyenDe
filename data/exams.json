@@ -4,7 +4,17 @@
     "./data/tsa-toan-hoc-so-05.json",
     "./data/thptqg-toan-nguyen-ham-50.json",
     "./data/thptqg-toan-tich-phan-50.json",
-    "./data/thptqg-toan-ung-dung-tich-phan-50.json"
+    "./data/thptqg-toan-ung-dung-tich-phan-50.json",
+    "./data/tsa/full/tsa-t2uh-mo-phong-01.json",
+    "./data/tsa/full/tsa-t2uh-mo-phong-02.json",
+    "./data/tsa/full/tsa-t2uh-mo-phong-03.json",
+    "./data/tsa/full/tsa-t2uh-mo-phong-04.json",
+    "./data/tsa/full/tsa-t2uh-mo-phong-05.json",
+    "./data/hsa/full/hsa-t2uh-mo-phong-01.json",
+    "./data/hsa/full/hsa-t2uh-mo-phong-02.json",
+    "./data/hsa/full/hsa-t2uh-mo-phong-03.json",
+    "./data/hsa/full/hsa-t2uh-mo-phong-04.json",
+    "./data/hsa/full/hsa-t2uh-mo-phong-05.json"
   ],
   "exams": [
     {
@@ -19,12 +29,87 @@
       "description": "Làm quen với suy luận định lượng và đọc dữ kiện.",
       "pdf": "",
       "questions": [
-        {"id":"t1","type":"single","prompt":"Một cửa hàng giảm giá 20% cho chiếc balô giá 500.000 đồng. Giá sau khi giảm là bao nhiêu?","options":["380.000 đồng","400.000 đồng","420.000 đồng","450.000 đồng"],"answer":1,"explanation":"20% của 500.000 là 100.000 đồng. Giá mới là 500.000 − 100.000 = 400.000 đồng."},
-        {"id":"t2","type":"multiple","prompt":"Chọn tất cả giá trị thỏa mãn bất đẳng thức 2x + 1 < 8.","options":["x = 0","x = 2","x = 3","x = 4"],"answer":[0,1,2],"explanation":"2x < 7 nên x < 3,5. Các giá trị phù hợp là 0, 2 và 3."},
-        {"id":"t3","type":"truefalse","prompt":"Cho hàm số y = 2x + 1. Đánh dấu đúng hoặc sai cho từng nhận định.","statements":[{"text":"Đồ thị cắt trục tung tại điểm (0; 1).","answer":true},{"text":"Hàm số đồng biến trên ℝ.","answer":true},{"text":"Khi x = 3 thì y = 6.","answer":false}],"explanation":"Thay x = 0 được y = 1; hệ số góc 2 dương nên hàm đồng biến; tại x = 3 thì y = 7."},
-        {"id":"t4","type":"short","prompt":"Một hình chữ nhật có chiều dài 12 cm, chiều rộng 5 cm. Tính diện tích (đơn vị cm²).","answer":"60","tolerance":0,"explanation":"Diện tích = dài × rộng = 12 × 5 = 60 cm²."},
-        {"id":"t5","type":"fill","prompt":"Điền từ còn thiếu: Tổng số đo ba góc trong một tam giác bằng ___ độ.","answer":"180","explanation":"Tổng số đo ba góc trong một tam giác luôn bằng 180°."},
-        {"id":"t6","type":"order","prompt":"Sắp xếp các bước giải phương trình 2x + 4 = 10 theo thứ tự hợp lý.","items":["Chia hai vế cho 2","Trừ 4 ở hai vế","Thu được x = 3"],"answer":[1,0,2],"explanation":"Trừ 4 trước để được 2x = 6, rồi chia hai vế cho 2 để tìm x = 3."}
+        {
+          "id": "t1",
+          "type": "single",
+          "prompt": "Một cửa hàng giảm giá 20% cho chiếc balô giá 500.000 đồng. Giá sau khi giảm là bao nhiêu?",
+          "options": [
+            "380.000 đồng",
+            "400.000 đồng",
+            "420.000 đồng",
+            "450.000 đồng"
+          ],
+          "answer": 1,
+          "explanation": "20% của 500.000 là 100.000 đồng. Giá mới là 500.000 − 100.000 = 400.000 đồng."
+        },
+        {
+          "id": "t2",
+          "type": "multiple",
+          "prompt": "Chọn tất cả giá trị thỏa mãn bất đẳng thức 2x + 1 < 8.",
+          "options": [
+            "x = 0",
+            "x = 2",
+            "x = 3",
+            "x = 4"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "2x < 7 nên x < 3,5. Các giá trị phù hợp là 0, 2 và 3."
+        },
+        {
+          "id": "t3",
+          "type": "truefalse",
+          "prompt": "Cho hàm số y = 2x + 1. Đánh dấu đúng hoặc sai cho từng nhận định.",
+          "statements": [
+            {
+              "text": "Đồ thị cắt trục tung tại điểm (0; 1).",
+              "answer": true
+            },
+            {
+              "text": "Hàm số đồng biến trên ℝ.",
+              "answer": true
+            },
+            {
+              "text": "Khi x = 3 thì y = 6.",
+              "answer": false
+            }
+          ],
+          "explanation": "Thay x = 0 được y = 1; hệ số góc 2 dương nên hàm đồng biến; tại x = 3 thì y = 7."
+        },
+        {
+          "id": "t4",
+          "type": "short",
+          "prompt": "Một hình chữ nhật có chiều dài 12 cm, chiều rộng 5 cm. Tính diện tích (đơn vị cm²).",
+          "answer": "60",
+          "tolerance": 0,
+          "explanation": "Diện tích = dài × rộng = 12 × 5 = 60 cm²."
+        },
+        {
+          "id": "t5",
+          "type": "fill",
+          "prompt": "Điền từ còn thiếu: Tổng số đo ba góc trong một tam giác bằng ___ độ.",
+          "answer": "180",
+          "explanation": "Tổng số đo ba góc trong một tam giác luôn bằng 180°."
+        },
+        {
+          "id": "t6",
+          "type": "order",
+          "prompt": "Sắp xếp các bước giải phương trình 2x + 4 = 10 theo thứ tự hợp lý.",
+          "items": [
+            "Chia hai vế cho 2",
+            "Trừ 4 ở hai vế",
+            "Thu được x = 3"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "explanation": "Trừ 4 trước để được 2x = 6, rồi chia hai vế cho 2 để tìm x = 3."
+        }
       ]
     },
     {
@@ -39,10 +124,59 @@
       "description": "Đọc đoạn thông tin và chọn kết luận được hỗ trợ.",
       "passage": "Một thư viện cộng đồng mở cửa miễn phí vào các ngày trong tuần. Trong tháng vừa qua, thư viện ghi nhận số lượt bạn đọc tăng 15% so với tháng trước. Thư viện cho biết họ đã mở thêm một câu lạc bộ đọc sách, nhưng chưa đủ dữ liệu để kết luận đây là nguyên nhân duy nhất của mức tăng.",
       "questions": [
-        {"id":"h1","type":"single","prompt":"Thông tin nào được nêu trực tiếp trong đoạn văn?","options":["Thư viện thu phí vào cuối tuần.","Lượt bạn đọc tháng vừa qua tăng 15%.","Câu lạc bộ đọc sách là nguyên nhân duy nhất.","Thư viện mở cửa tất cả các ngày."],"answer":1,"explanation":"Đoạn văn nói rõ lượt bạn đọc tăng 15%; các lựa chọn khác trái hoặc vượt quá thông tin được nêu."},
-        {"id":"h2","type":"multiple","prompt":"Có thể rút ra kết luận nào từ đoạn văn? Chọn tất cả phương án phù hợp.","options":["Thư viện chưa xác định được nguyên nhân duy nhất của mức tăng.","Câu lạc bộ đọc sách mới được mở thêm.","Mức tăng chắc chắn đến từ quảng cáo.","Lượt bạn đọc tháng này thấp hơn tháng trước."],"answer":[0,1],"explanation":"Hai thông tin đầu được nêu trực tiếp. Đoạn văn không nhắc quảng cáo và cho biết lượt đọc đã tăng."},
-        {"id":"h3","type":"short","prompt":"Nếu tháng trước có 200 lượt bạn đọc, tháng vừa qua có bao nhiêu lượt theo mức tăng được nêu?","answer":"230","tolerance":0,"explanation":"200 × 1,15 = 230 lượt."},
-        {"id":"h4","type":"truefalse","prompt":"Đánh giá các nhận định theo đúng nội dung đoạn văn.","statements":[{"text":"Thư viện cộng đồng mở cửa miễn phí vào các ngày trong tuần.","answer":true},{"text":"Thư viện khẳng định câu lạc bộ đọc sách là nguyên nhân duy nhất.","answer":false}],"explanation":"Đoạn văn nêu thư viện mở miễn phí trong tuần và chưa đủ dữ liệu để khẳng định nguyên nhân duy nhất."}
+        {
+          "id": "h1",
+          "type": "single",
+          "prompt": "Thông tin nào được nêu trực tiếp trong đoạn văn?",
+          "options": [
+            "Thư viện thu phí vào cuối tuần.",
+            "Lượt bạn đọc tháng vừa qua tăng 15%.",
+            "Câu lạc bộ đọc sách là nguyên nhân duy nhất.",
+            "Thư viện mở cửa tất cả các ngày."
+          ],
+          "answer": 1,
+          "explanation": "Đoạn văn nói rõ lượt bạn đọc tăng 15%; các lựa chọn khác trái hoặc vượt quá thông tin được nêu."
+        },
+        {
+          "id": "h2",
+          "type": "multiple",
+          "prompt": "Có thể rút ra kết luận nào từ đoạn văn? Chọn tất cả phương án phù hợp.",
+          "options": [
+            "Thư viện chưa xác định được nguyên nhân duy nhất của mức tăng.",
+            "Câu lạc bộ đọc sách mới được mở thêm.",
+            "Mức tăng chắc chắn đến từ quảng cáo.",
+            "Lượt bạn đọc tháng này thấp hơn tháng trước."
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation": "Hai thông tin đầu được nêu trực tiếp. Đoạn văn không nhắc quảng cáo và cho biết lượt đọc đã tăng."
+        },
+        {
+          "id": "h3",
+          "type": "short",
+          "prompt": "Nếu tháng trước có 200 lượt bạn đọc, tháng vừa qua có bao nhiêu lượt theo mức tăng được nêu?",
+          "answer": "230",
+          "tolerance": 0,
+          "explanation": "200 × 1,15 = 230 lượt."
+        },
+        {
+          "id": "h4",
+          "type": "truefalse",
+          "prompt": "Đánh giá các nhận định theo đúng nội dung đoạn văn.",
+          "statements": [
+            {
+              "text": "Thư viện cộng đồng mở cửa miễn phí vào các ngày trong tuần.",
+              "answer": true
+            },
+            {
+              "text": "Thư viện khẳng định câu lạc bộ đọc sách là nguyên nhân duy nhất.",
+              "answer": false
+            }
+          ],
+          "explanation": "Đoạn văn nêu thư viện mở miễn phí trong tuần và chưa đủ dữ liệu để khẳng định nguyên nhân duy nhất."
+        }
       ]
     },
     {
@@ -56,9 +190,51 @@
       "level": "Đề ngắn",
       "description": "Bộ câu hỏi ngắn làm quen trắc nghiệm, đúng/sai và trả lời ngắn.",
       "questions": [
-        {"id":"m1","type":"single","prompt":"Cho hàm số \\(f(x)=x^2-4x+3\\). Giá trị \\(f(2)\\) bằng","options":["−1","0","1","3"],"answer":0,"explanation":"\\(f(2)=2^2-4\\cdot2+3=-1\\)."},
-        {"id":"m2","type":"truefalse","prompt":"Xét hàm số \\(y=x^2\\) trên tập số thực.","statements":[{"text":"Đồ thị hàm số đi qua gốc tọa độ.","answer":true},{"text":"Hàm số đồng biến trên toàn bộ ℝ.","answer":false},{"text":"Giá trị nhỏ nhất của hàm số là 0.","answer":true},{"text":"Phương trình \\(x^2=4\\) có hai nghiệm thực.","answer":true}],"explanation":"Parabol có đỉnh (0;0), giảm trên (−∞;0) và tăng trên (0;+∞); phương trình có hai nghiệm ±2."},
-        {"id":"m3","type":"short","prompt":"Tính đạo hàm của \\(f(x)=x^3-2x\\) tại \\(x=1\\).","answer":"1","tolerance":0,"explanation":"\\(f'(x)=3x^2-2\\), do đó \\(f'(1)=1\\)."}
+        {
+          "id": "m1",
+          "type": "single",
+          "prompt": "Cho hàm số \\(f(x)=x^2-4x+3\\). Giá trị \\(f(2)\\) bằng",
+          "options": [
+            "−1",
+            "0",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "explanation": "\\(f(2)=2^2-4\\cdot2+3=-1\\)."
+        },
+        {
+          "id": "m2",
+          "type": "truefalse",
+          "prompt": "Xét hàm số \\(y=x^2\\) trên tập số thực.",
+          "statements": [
+            {
+              "text": "Đồ thị hàm số đi qua gốc tọa độ.",
+              "answer": true
+            },
+            {
+              "text": "Hàm số đồng biến trên toàn bộ ℝ.",
+              "answer": false
+            },
+            {
+              "text": "Giá trị nhỏ nhất của hàm số là 0.",
+              "answer": true
+            },
+            {
+              "text": "Phương trình \\(x^2=4\\) có hai nghiệm thực.",
+              "answer": true
+            }
+          ],
+          "explanation": "Parabol có đỉnh (0;0), giảm trên (−∞;0) và tăng trên (0;+∞); phương trình có hai nghiệm ±2."
+        },
+        {
+          "id": "m3",
+          "type": "short",
+          "prompt": "Tính đạo hàm của \\(f(x)=x^3-2x\\) tại \\(x=1\\).",
+          "answer": "1",
+          "tolerance": 0,
+          "explanation": "\\(f'(x)=3x^2-2\\), do đó \\(f'(1)=1\\)."
+        }
       ]
     }
   ]

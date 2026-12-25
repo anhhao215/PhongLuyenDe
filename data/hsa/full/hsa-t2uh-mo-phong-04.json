@@ -1,0 +1,2031 @@
+{
+  "id": "hsa-t2uh-mo-phong-04",
+  "title": "HSA · Mô phỏng T2UH số 04",
+  "exam": "HSA",
+  "mode": "full",
+  "duration": 195,
+  "level": "Mô phỏng",
+  "description": "Đề tự biên soạn, gồm ba phần. Có đáp án và giải thích; chưa được thẩm định độ khó chính thức.",
+  "sections": [
+    {
+      "id": "luong",
+      "subject": "Định lượng",
+      "duration": 75,
+      "questions": [
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q1",
+          "type": "short",
+          "prompt": "Cho dãy u_n = \\(4n^2-4n\\). Tính tổng từ n = 1 đến n = 9.",
+          "answer": "960",
+          "tolerance": 0.001,
+          "explanation": "Dùng tổng n² trừ tổng n, nhân 4, được 960."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q2",
+          "type": "single",
+          "prompt": "Một bảng số liệu có định thức \\(\\begin{vmatrix}5&3\\\\3&3\\end{vmatrix}\\). Giá trị định thức bằng",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "24"
+          ],
+          "answer": 1,
+          "explanation": "Định thức bằng 5 × 3 − 3² = 6."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q3",
+          "type": "short",
+          "prompt": "Hai vòi riêng rẽ làm đầy bể trong 6 giờ và 6 giờ. Mở đồng thời hai vòi trong 1 giờ. Tính lượng nước theo phần bể, làm tròn 4 chữ số thập phân.",
+          "answer": "0.3333",
+          "tolerance": 0.001,
+          "explanation": "Mỗi giờ được 1/6 + 1/6 bể, bằng khoảng 0,3333 bể."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q4",
+          "type": "short",
+          "prompt": "Một mô hình dự báo y = \\(7x+6\\). Nếu x tăng từ 0 lên 9, y cuối bằng bao nhiêu?",
+          "answer": "69",
+          "tolerance": 0.001,
+          "explanation": "Thay x = 9 vào mô hình được 69."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q5",
+          "type": "single",
+          "prompt": "Một đại lượng có hai thành phần vuông góc độ lớn 8 và 3. Bình phương độ lớn hợp thành bằng",
+          "options": [
+            "73",
+            "74",
+            "121",
+            "72"
+          ],
+          "answer": 0,
+          "explanation": "Theo định lý Pythagore, kết quả là 8² + 3² = 73."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q6",
+          "type": "short",
+          "prompt": "Một quần thể ban đầu có 2 nghìn cá thể, tăng 6% mỗi năm theo mô hình lũy thừa. Sau 2 năm có bao nhiêu nghìn cá thể? Làm tròn 4 chữ số thập phân.",
+          "answer": "2.2472",
+          "tolerance": 0.001,
+          "explanation": "Nhân hai lần với 1,06, được 2,2472."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q7",
+          "type": "short",
+          "prompt": "Một hệ thống có 9 tầng, tầng thứ j có \\(3(j-1)\\) đơn vị. Tổng số đơn vị của tất cả các tầng bằng bao nhiêu?",
+          "answer": "108",
+          "tolerance": 0.001,
+          "explanation": "Cộng cấp số cộng từ 0 đến 24, có 9 số hạng, được 108."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q8",
+          "type": "short",
+          "prompt": "Một lô gồm 4 mẫu loại I, 3 loại II, 5 loại III. Chọn ngẫu nhiên một mẫu. Nếu được 3 điểm cho mỗi mẫu loại I và 0 điểm cho loại khác, kỳ vọng điểm bằng bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "1",
+          "tolerance": 0.001,
+          "explanation": "Kỳ vọng bằng 4/12 × 3 = 1."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q9",
+          "type": "single",
+          "prompt": "Một đại lượng tuân theo \\(f(t)=(t-5)^2+3\\). Tại t = 11, giá trị là",
+          "options": [
+            "39",
+            "40",
+            "9",
+            "38"
+          ],
+          "answer": 0,
+          "explanation": "Thay t vào, bình phương phần trong ngoặc là 36, cộng 3 được 39."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q10",
+          "type": "short",
+          "prompt": "Một thùng hình hộp có kích thước 6, 9, 8 dm. Mỗi phút tháo 6 lít nước từ thùng đầy. Thời gian tháo hết nước là bao nhiêu phút?",
+          "answer": "72",
+          "tolerance": 0.001,
+          "explanation": "Thể tích 432 dm³ bằng 432 lít. Chia cho 6 được 72 phút."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q11",
+          "type": "short",
+          "prompt": "Cho dãy u_n = \\(7n^2-7n\\). Tính tổng từ n = 1 đến n = 3.",
+          "answer": "56",
+          "tolerance": 0.001,
+          "explanation": "Dùng tổng n² trừ tổng n, nhân 7, được 56."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q12",
+          "type": "single",
+          "prompt": "Một bảng số liệu có định thức \\(\\begin{vmatrix}8&4\\\\4&6\\end{vmatrix}\\). Giá trị định thức bằng",
+          "options": [
+            "64",
+            "31",
+            "32",
+            "33"
+          ],
+          "answer": 2,
+          "explanation": "Định thức bằng 8 × 6 − 4² = 32."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q13",
+          "type": "short",
+          "prompt": "Hai vòi riêng rẽ làm đầy bể trong 2 giờ và 9 giờ. Mở đồng thời hai vòi trong 1 giờ. Tính lượng nước theo phần bể, làm tròn 4 chữ số thập phân.",
+          "answer": "0.6111",
+          "tolerance": 0.001,
+          "explanation": "Mỗi giờ được 1/2 + 1/9 bể, bằng khoảng 0,6111 bể."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q14",
+          "type": "short",
+          "prompt": "Một mô hình dự báo y = \\(3x+7\\). Nếu x tăng từ 0 lên 3, y cuối bằng bao nhiêu?",
+          "answer": "16",
+          "tolerance": 0.001,
+          "explanation": "Thay x = 3 vào mô hình được 16."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q15",
+          "type": "single",
+          "prompt": "Một đại lượng có hai thành phần vuông góc độ lớn 4 và 6. Bình phương độ lớn hợp thành bằng",
+          "options": [
+            "51",
+            "52",
+            "53",
+            "100"
+          ],
+          "answer": 1,
+          "explanation": "Theo định lý Pythagore, kết quả là 4² + 6² = 52."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q16",
+          "type": "short",
+          "prompt": "Một quần thể ban đầu có 5 nghìn cá thể, tăng 9% mỗi năm theo mô hình lũy thừa. Sau 2 năm có bao nhiêu nghìn cá thể? Làm tròn 4 chữ số thập phân.",
+          "answer": "5.9405",
+          "tolerance": 0.001,
+          "explanation": "Nhân hai lần với 1,09, được 5,9405."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q17",
+          "type": "short",
+          "prompt": "Một hệ thống có 3 tầng, tầng thứ j có \\(6(j-1)\\) đơn vị. Tổng số đơn vị của tất cả các tầng bằng bao nhiêu?",
+          "answer": "18",
+          "tolerance": 0.001,
+          "explanation": "Cộng cấp số cộng từ 0 đến 12, có 3 số hạng, được 18."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q18",
+          "type": "short",
+          "prompt": "Một lô gồm 7 mẫu loại I, 6 loại II, 6 loại III. Chọn ngẫu nhiên một mẫu. Nếu được 6 điểm cho mỗi mẫu loại I và 0 điểm cho loại khác, kỳ vọng điểm bằng bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "2.2105",
+          "tolerance": 0.001,
+          "explanation": "Kỳ vọng bằng 7/19 × 6 = 2,2105."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q19",
+          "type": "single",
+          "prompt": "Một đại lượng tuân theo \\(f(t)=(t-8)^2+4\\). Tại t = 17, giá trị là",
+          "options": [
+            "84",
+            "85",
+            "86",
+            "13"
+          ],
+          "answer": 1,
+          "explanation": "Thay t vào, bình phương phần trong ngoặc là 81, cộng 4 được 85."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q20",
+          "type": "short",
+          "prompt": "Một thùng hình hộp có kích thước 2, 3, 2 dm. Mỗi phút tháo 2 lít nước từ thùng đầy. Thời gian tháo hết nước là bao nhiêu phút?",
+          "answer": "6",
+          "tolerance": 0.001,
+          "explanation": "Thể tích 12 dm³ bằng 12 lít. Chia cho 2 được 6 phút."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q21",
+          "type": "short",
+          "prompt": "Cho dãy u_n = \\(3n^2-3n\\). Tính tổng từ n = 1 đến n = 6.",
+          "answer": "210",
+          "tolerance": 0.001,
+          "explanation": "Dùng tổng n² trừ tổng n, nhân 3, được 210."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q22",
+          "type": "single",
+          "prompt": "Một bảng số liệu có định thức \\(\\begin{vmatrix}4&5\\\\5&9\\end{vmatrix}\\). Giá trị định thức bằng",
+          "options": [
+            "12",
+            "61",
+            "10",
+            "11"
+          ],
+          "answer": 3,
+          "explanation": "Định thức bằng 4 × 9 − 5² = 11."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q23",
+          "type": "short",
+          "prompt": "Hai vòi riêng rẽ làm đầy bể trong 5 giờ và 3 giờ. Mở đồng thời hai vòi trong 1 giờ. Tính lượng nước theo phần bể, làm tròn 4 chữ số thập phân.",
+          "answer": "0.5333",
+          "tolerance": 0.001,
+          "explanation": "Mỗi giờ được 1/5 + 1/3 bể, bằng khoảng 0,5333 bể."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q24",
+          "type": "short",
+          "prompt": "Một mô hình dự báo y = \\(6x+8\\). Nếu x tăng từ 0 lên 6, y cuối bằng bao nhiêu?",
+          "answer": "44",
+          "tolerance": 0.001,
+          "explanation": "Thay x = 6 vào mô hình được 44."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q25",
+          "type": "single",
+          "prompt": "Một đại lượng có hai thành phần vuông góc độ lớn 7 và 9. Bình phương độ lớn hợp thành bằng",
+          "options": [
+            "256",
+            "129",
+            "130",
+            "131"
+          ],
+          "answer": 2,
+          "explanation": "Theo định lý Pythagore, kết quả là 7² + 9² = 130."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q26",
+          "type": "short",
+          "prompt": "Một quần thể ban đầu có 8 nghìn cá thể, tăng 3% mỗi năm theo mô hình lũy thừa. Sau 2 năm có bao nhiêu nghìn cá thể? Làm tròn 4 chữ số thập phân.",
+          "answer": "8.4872",
+          "tolerance": 0.001,
+          "explanation": "Nhân hai lần với 1,03, được 8,4872."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q27",
+          "type": "short",
+          "prompt": "Một hệ thống có 6 tầng, tầng thứ j có \\(2(j-1)\\) đơn vị. Tổng số đơn vị của tất cả các tầng bằng bao nhiêu?",
+          "answer": "30",
+          "tolerance": 0.001,
+          "explanation": "Cộng cấp số cộng từ 0 đến 10, có 6 số hạng, được 30."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q28",
+          "type": "short",
+          "prompt": "Một lô gồm 3 mẫu loại I, 9 loại II, 7 loại III. Chọn ngẫu nhiên một mẫu. Nếu được 9 điểm cho mỗi mẫu loại I và 0 điểm cho loại khác, kỳ vọng điểm bằng bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "1.4211",
+          "tolerance": 0.001,
+          "explanation": "Kỳ vọng bằng 3/19 × 9 = 1,4211."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q29",
+          "type": "single",
+          "prompt": "Một đại lượng tuân theo \\(f(t)=(t-4)^2+5\\). Tại t = 7, giá trị là",
+          "options": [
+            "8",
+            "13",
+            "14",
+            "15"
+          ],
+          "answer": 2,
+          "explanation": "Thay t vào, bình phương phần trong ngoặc là 9, cộng 5 được 14."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q30",
+          "type": "short",
+          "prompt": "Một thùng hình hộp có kích thước 5, 6, 3 dm. Mỗi phút tháo 5 lít nước từ thùng đầy. Thời gian tháo hết nước là bao nhiêu phút?",
+          "answer": "18",
+          "tolerance": 0.001,
+          "explanation": "Thể tích 90 dm³ bằng 90 lít. Chia cho 5 được 18 phút."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q31",
+          "type": "short",
+          "prompt": "Cho dãy u_n = \\(6n^2-6n\\). Tính tổng từ n = 1 đến n = 9.",
+          "answer": "1440",
+          "tolerance": 0.001,
+          "explanation": "Dùng tổng n² trừ tổng n, nhân 6, được 1440."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q32",
+          "type": "single",
+          "prompt": "Một bảng số liệu có định thức \\(\\begin{vmatrix}7&6\\\\6&3\\end{vmatrix}\\). Giá trị định thức bằng",
+          "options": [
+            "-15",
+            "-14",
+            "57",
+            "-16"
+          ],
+          "answer": 0,
+          "explanation": "Định thức bằng 7 × 3 − 6² = -15."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q33",
+          "type": "short",
+          "prompt": "Hai vòi riêng rẽ làm đầy bể trong 8 giờ và 6 giờ. Mở đồng thời hai vòi trong 1 giờ. Tính lượng nước theo phần bể, làm tròn 4 chữ số thập phân.",
+          "answer": "0.2917",
+          "tolerance": 0.001,
+          "explanation": "Mỗi giờ được 1/8 + 1/6 bể, bằng khoảng 0,2917 bể."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q34",
+          "type": "short",
+          "prompt": "Một mô hình dự báo y = \\(2x+2\\). Nếu x tăng từ 0 lên 9, y cuối bằng bao nhiêu?",
+          "answer": "20",
+          "tolerance": 0.001,
+          "explanation": "Thay x = 9 vào mô hình được 20."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q35",
+          "type": "single",
+          "prompt": "Một đại lượng có hai thành phần vuông góc độ lớn 3 và 3. Bình phương độ lớn hợp thành bằng",
+          "options": [
+            "19",
+            "36",
+            "17",
+            "18"
+          ],
+          "answer": 3,
+          "explanation": "Theo định lý Pythagore, kết quả là 3² + 3² = 18."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q36",
+          "type": "short",
+          "prompt": "Một quần thể ban đầu có 4 nghìn cá thể, tăng 6% mỗi năm theo mô hình lũy thừa. Sau 2 năm có bao nhiêu nghìn cá thể? Làm tròn 4 chữ số thập phân.",
+          "answer": "4.4944",
+          "tolerance": 0.001,
+          "explanation": "Nhân hai lần với 1,06, được 4,4944."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q37",
+          "type": "short",
+          "prompt": "Một hệ thống có 9 tầng, tầng thứ j có \\(5(j-1)\\) đơn vị. Tổng số đơn vị của tất cả các tầng bằng bao nhiêu?",
+          "answer": "180",
+          "tolerance": 0.001,
+          "explanation": "Cộng cấp số cộng từ 0 đến 40, có 9 số hạng, được 180."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q38",
+          "type": "short",
+          "prompt": "Một lô gồm 6 mẫu loại I, 3 loại II, 8 loại III. Chọn ngẫu nhiên một mẫu. Nếu được 3 điểm cho mỗi mẫu loại I và 0 điểm cho loại khác, kỳ vọng điểm bằng bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "1.0588",
+          "tolerance": 0.001,
+          "explanation": "Kỳ vọng bằng 6/17 × 3 = 1,0588."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q39",
+          "type": "single",
+          "prompt": "Một đại lượng tuân theo \\(f(t)=(t-7)^2+6\\). Tại t = 13, giá trị là",
+          "options": [
+            "43",
+            "12",
+            "41",
+            "42"
+          ],
+          "answer": 3,
+          "explanation": "Thay t vào, bình phương phần trong ngoặc là 36, cộng 6 được 42."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q40",
+          "type": "short",
+          "prompt": "Một thùng hình hộp có kích thước 8, 9, 4 dm. Mỗi phút tháo 8 lít nước từ thùng đầy. Thời gian tháo hết nước là bao nhiêu phút?",
+          "answer": "36",
+          "tolerance": 0.001,
+          "explanation": "Thể tích 288 dm³ bằng 288 lít. Chia cho 8 được 36 phút."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q41",
+          "type": "short",
+          "prompt": "Cho dãy u_n = \\(2n^2-2n\\). Tính tổng từ n = 1 đến n = 3.",
+          "answer": "16",
+          "tolerance": 0.001,
+          "explanation": "Dùng tổng n² trừ tổng n, nhân 2, được 16."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q42",
+          "type": "single",
+          "prompt": "Một bảng số liệu có định thức \\(\\begin{vmatrix}3&7\\\\7&6\\end{vmatrix}\\). Giá trị định thức bằng",
+          "options": [
+            "-32",
+            "-31",
+            "-30",
+            "67"
+          ],
+          "answer": 1,
+          "explanation": "Định thức bằng 3 × 6 − 7² = -31."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q43",
+          "type": "short",
+          "prompt": "Hai vòi riêng rẽ làm đầy bể trong 4 giờ và 9 giờ. Mở đồng thời hai vòi trong 1 giờ. Tính lượng nước theo phần bể, làm tròn 4 chữ số thập phân.",
+          "answer": "0.3611",
+          "tolerance": 0.001,
+          "explanation": "Mỗi giờ được 1/4 + 1/9 bể, bằng khoảng 0,3611 bể."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q44",
+          "type": "short",
+          "prompt": "Một mô hình dự báo y = \\(5x+3\\). Nếu x tăng từ 0 lên 3, y cuối bằng bao nhiêu?",
+          "answer": "18",
+          "tolerance": 0.001,
+          "explanation": "Thay x = 3 vào mô hình được 18."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q45",
+          "type": "single",
+          "prompt": "Một đại lượng có hai thành phần vuông góc độ lớn 6 và 6. Bình phương độ lớn hợp thành bằng",
+          "options": [
+            "72",
+            "73",
+            "144",
+            "71"
+          ],
+          "answer": 0,
+          "explanation": "Theo định lý Pythagore, kết quả là 6² + 6² = 72."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q46",
+          "type": "short",
+          "prompt": "Một quần thể ban đầu có 7 nghìn cá thể, tăng 9% mỗi năm theo mô hình lũy thừa. Sau 2 năm có bao nhiêu nghìn cá thể? Làm tròn 4 chữ số thập phân.",
+          "answer": "8.3167",
+          "tolerance": 0.001,
+          "explanation": "Nhân hai lần với 1,09, được 8,3167."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q47",
+          "type": "short",
+          "prompt": "Một hệ thống có 3 tầng, tầng thứ j có \\(8(j-1)\\) đơn vị. Tổng số đơn vị của tất cả các tầng bằng bao nhiêu?",
+          "answer": "24",
+          "tolerance": 0.001,
+          "explanation": "Cộng cấp số cộng từ 0 đến 16, có 3 số hạng, được 24."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q48",
+          "type": "short",
+          "prompt": "Một lô gồm 2 mẫu loại I, 6 loại II, 2 loại III. Chọn ngẫu nhiên một mẫu. Nếu được 6 điểm cho mỗi mẫu loại I và 0 điểm cho loại khác, kỳ vọng điểm bằng bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "1.2",
+          "tolerance": 0.001,
+          "explanation": "Kỳ vọng bằng 2/10 × 6 = 1,2."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q49",
+          "type": "single",
+          "prompt": "Một đại lượng tuân theo \\(f(t)=(t-3)^2+7\\). Tại t = 12, giá trị là",
+          "options": [
+            "88",
+            "89",
+            "16",
+            "87"
+          ],
+          "answer": 0,
+          "explanation": "Thay t vào, bình phương phần trong ngoặc là 81, cộng 7 được 88."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-luong-q50",
+          "type": "short",
+          "prompt": "Một thùng hình hộp có kích thước 4, 3, 5 dm. Mỗi phút tháo 4 lít nước từ thùng đầy. Thời gian tháo hết nước là bao nhiêu phút?",
+          "answer": "15",
+          "tolerance": 0.001,
+          "explanation": "Thể tích 60 dm³ bằng 60 lít. Chia cho 4 được 15 phút."
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "tinh",
+      "subject": "Định tính",
+      "duration": 60,
+      "questions": [
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q1",
+          "type": "single",
+          "prompt": "Vì sao số tài khoản chưa phản ánh hiệu quả kết nối?",
+          "options": [
+            "Số cặp luôn bằng số lượt mượn.",
+            "Ứng dụng không có người dùng.",
+            "Khả năng kết nối chưa bảo đảm có lượt mượn thực tế.",
+            "Tài khoản không thể đếm được."
+          ],
+          "answer": 2,
+          "explanation": "Khoảng cách và độ tin cậy ảnh hưởng giao dịch.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q2",
+          "type": "single",
+          "prompt": "Chỉ số nào được nhóm chọn?",
+          "options": [
+            "Màu giao diện.",
+            "Số chữ trong tên ứng dụng.",
+            "Số lượt mở trang đăng ký.",
+            "Tỷ lệ yêu cầu được chấp nhận."
+          ],
+          "answer": 3,
+          "explanation": "Đo tỷ lệ chấp nhận phản ánh kết quả kết nối.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q3",
+          "type": "single",
+          "prompt": "Số cặp tiềm năng tăng có bảo đảm số lượt mượn tăng tương ứng không?",
+          "options": [
+            "Không, còn phụ thuộc khoảng cách và độ tin cậy.",
+            "Có, hai số luôn bằng nhau.",
+            "Có, vì vị trí không quan trọng.",
+            "Không, vì không có người dùng."
+          ],
+          "answer": 0,
+          "explanation": "Kết nối tiềm năng khác với giao dịch thực tế.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q4",
+          "type": "single",
+          "prompt": "Tính năng mới nhắm trực tiếp vào yếu tố nào?",
+          "options": [
+            "Màu nền trang đăng nhập.",
+            "Khoảng cách giữa người dùng và sách.",
+            "Số chữ trong tên ứng dụng.",
+            "Giá giấy in sách."
+          ],
+          "answer": 1,
+          "explanation": "Tìm theo vị trí giúp xét khoảng cách.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q5",
+          "type": "single",
+          "prompt": "Nếu số tài khoản tăng nhưng tỷ lệ chấp nhận giảm, kết luận nào thận trọng?",
+          "options": [
+            "Mọi yêu cầu đều bị từ chối.",
+            "Số tài khoản thực tế giảm.",
+            "Tăng tài khoản chưa đủ chứng minh hiệu quả kết nối tăng.",
+            "Tính năng chắc chắn thành công."
+          ],
+          "answer": 2,
+          "explanation": "Hai chỉ số có thể biến động khác chiều.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q6",
+          "type": "single",
+          "prompt": "Tiêu chí nào được đề xuất?",
+          "options": [
+            "Chỉ chọn khu vực lớn nhất.",
+            "Chỉ chọn phương án rẻ nhất.",
+            "Chỉ xét số phòng hiện có.",
+            "Mức sử dụng và chi phí trên lượt hưởng lợi."
+          ],
+          "answer": 3,
+          "explanation": "Hội đồng nêu hai tiêu chí so sánh.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q7",
+          "type": "single",
+          "prompt": "Vì sao chi phí thấp chưa đủ để lựa chọn?",
+          "options": [
+            "Phương án có thể không đạt yêu cầu an toàn tối thiểu.",
+            "Ngân sách không giới hạn.",
+            "Chi phí không thể tính.",
+            "Mọi phương án đều không an toàn."
+          ],
+          "answer": 0,
+          "explanation": "Yêu cầu an toàn là điều kiện cần xem xét.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q8",
+          "type": "single",
+          "prompt": "Vì sao phương án rẻ nhất có thể bị loại?",
+          "options": [
+            "Không thể so sánh chi phí.",
+            "Có thể không đạt ngưỡng an toàn tối thiểu.",
+            "Chi phí thấp luôn gây hại.",
+            "Ngân sách là vô hạn."
+          ],
+          "answer": 1,
+          "explanation": "An toàn tối thiểu là điều kiện cần.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q9",
+          "type": "single",
+          "prompt": "Nếu hai phương án đều an toàn, chỉ số nào hỗ trợ so sánh theo đề xuất?",
+          "options": [
+            "Tên người lập dự toán.",
+            "Chỉ tổng diện tích trường.",
+            "Chi phí trên mỗi lượt hưởng lợi.",
+            "Số chữ trong hồ sơ."
+          ],
+          "answer": 2,
+          "explanation": "Hội đồng đề xuất xét chi phí trên lượt hưởng lợi.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q10",
+          "type": "single",
+          "prompt": "Phương án nào phù hợp nhất với cách phân bổ được nêu?",
+          "options": [
+            "Chỉ cải tạo thư viện vào buổi sáng.",
+            "Bỏ qua lượng người sử dụng.",
+            "Xét riêng nhu cầu theo thời điểm của từng khu vực.",
+            "Chia đều bất kể nhu cầu."
+          ],
+          "answer": 2,
+          "explanation": "Nhu cầu phòng học và thư viện khác nhau theo thời gian.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q11",
+          "type": "single",
+          "prompt": "Luận điểm chính là gì?",
+          "options": [
+            "Phòng đọc mở luôn làm giảm hiệu quả.",
+            "Số lượt mượn phản ánh mọi nhu cầu.",
+            "Giờ mở cửa không ảnh hưởng đến lượt ghé.",
+            "Cần nhiều chỉ số và phép so sánh để đánh giá thay đổi của thư viện."
+          ],
+          "answer": 3,
+          "explanation": "Đoạn văn nêu giới hạn của từng chỉ số và đề xuất cách đánh giá.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q12",
+          "type": "single",
+          "prompt": "Vì sao lượt ghé tăng chưa chứng minh phòng đọc mở là nguyên nhân?",
+          "options": [
+            "Giờ mở cửa cũng thay đổi.",
+            "Số lượt ghé không tăng.",
+            "Thư viện không có phòng đọc.",
+            "Số sách mượn tăng mạnh."
+          ],
+          "answer": 0,
+          "explanation": "Hai thay đổi cùng xảy ra nên chưa tách được tác động.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q13",
+          "type": "single",
+          "prompt": "Số sách mượn giảm nhẹ có phủ định việc lượt ghé tăng không?",
+          "options": [
+            "Không, vì số lượt ghé cũng giảm.",
+            "Không, hai chỉ số đo hai hoạt động khác nhau.",
+            "Có, hai chỉ số luôn bằng nhau.",
+            "Có, vì giờ mở cửa không đổi."
+          ],
+          "answer": 1,
+          "explanation": "Lượt ghé và lượt mượn tại nhà đo hai hành vi khác nhau.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q14",
+          "type": "single",
+          "prompt": "So sánh các khung giờ tương đương giúp làm gì?",
+          "options": [
+            "Loại bỏ nhu cầu ghi dữ liệu.",
+            "Đo trực tiếp số sách chưa đọc.",
+            "Giảm ảnh hưởng của việc kéo dài giờ mở cửa.",
+            "Chứng minh mọi lượt ghé đều để mượn sách."
+          ],
+          "answer": 2,
+          "explanation": "So sánh cùng khung giờ giúp hạn chế khác biệt về thời gian mở cửa.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q15",
+          "type": "single",
+          "prompt": "Thông tin nào sẽ làm lập luận của người quản lý mạnh hơn?",
+          "options": [
+            "Mọi người ghé đều mượn sách.",
+            "Số bàn chưa từng được sử dụng.",
+            "Thư viện ngừng cho đọc tại chỗ.",
+            "Nhiều người ghé để dùng bàn mà không mượn sách."
+          ],
+          "answer": 3,
+          "explanation": "Người dùng bàn không mượn sách cho thấy chỉ đếm lượt mượn sẽ bỏ sót nhu cầu.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q16",
+          "type": "single",
+          "prompt": "Kết quả hiện tại cho phép nói điều gì?",
+          "options": [
+            "Có mối liên hệ giữa tán cây và nhiệt độ đo được.",
+            "Tán cây chắc chắn là nguyên nhân duy nhất.",
+            "Giao thông không ảnh hưởng nhiệt độ.",
+            "Mọi điểm có cây đều mát hơn vào ban đêm."
+          ],
+          "answer": 0,
+          "explanation": "Quan sát cho thấy liên hệ, chưa đủ chứng minh nhân quả.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q17",
+          "type": "single",
+          "prompt": "Vì sao cần ghép cặp theo mật độ giao thông?",
+          "options": [
+            "Để chứng minh cảm biến luôn đúng.",
+            "Để giảm ảnh hưởng của một yếu tố gây nhiễu.",
+            "Để tăng số cây ngay lập tức.",
+            "Để thay thế mọi phép đo nhiệt độ."
+          ],
+          "answer": 1,
+          "explanation": "Ghép cặp giúp so sánh trong điều kiện giao thông tương tự.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q18",
+          "type": "single",
+          "prompt": "Biến nào có thể gây nhiễu trong phép so sánh?",
+          "options": [
+            "Màu vỏ cảm biến.",
+            "Thứ tự viết báo cáo.",
+            "Mật độ giao thông.",
+            "Tên tuyến phố."
+          ],
+          "answer": 2,
+          "explanation": "Các điểm có cây cũng ít xe hơn.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q19",
+          "type": "single",
+          "prompt": "Thiết kế nào phù hợp nhất để kiểm tra giả thuyết về bóng cây?",
+          "options": [
+            "Chỉ đo một điểm dưới cây.",
+            "Chỉ đo vào các ngày khác nhau tùy điểm.",
+            "Chọn điểm nóng nhất rồi kết luận.",
+            "So sánh nhiều cặp điểm có giao thông tương đương nhưng độ che phủ khác nhau."
+          ],
+          "answer": 3,
+          "explanation": "Ghép cặp và lặp phép đo giúp giảm tác động của yếu tố khác.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q20",
+          "type": "single",
+          "prompt": "Phạm vi kết luận hiện tại nên giới hạn ở đâu?",
+          "options": [
+            "Mọi thành phố trong mọi mùa.",
+            "Mọi giờ trong ngày.",
+            "Mọi tuyến đường không có cây.",
+            "Các điểm và thời gian đã đo."
+          ],
+          "answer": 3,
+          "explanation": "Dữ liệu chỉ đến từ các điểm và thời gian cụ thể.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q21",
+          "type": "single",
+          "prompt": "Điều gì chưa thể kết luận chỉ từ niên đại?",
+          "options": [
+            "Phần kết của A chắc chắn cổ hơn phần kết của B.",
+            "A được chép trước B.",
+            "Hai bản có phần kết khác nhau.",
+            "Hai bản có nhiều đoạn giống nhau."
+          ],
+          "answer": 0,
+          "explanation": "Bản chép muộn có thể giữ chi tiết từ nguồn cũ.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q22",
+          "type": "single",
+          "prompt": "Vai trò của trích dẫn độc lập là gì?",
+          "options": [
+            "Xác định màu mực của A.",
+            "Cung cấp thêm căn cứ đối chiếu lịch sử văn bản.",
+            "Chứng minh mọi bản chép đều sai.",
+            "Thay thế hoàn toàn việc đọc bản chép."
+          ],
+          "answer": 1,
+          "explanation": "Nguồn độc lập có thể giúp xác định chi tiết đã xuất hiện khi nào.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q23",
+          "type": "single",
+          "prompt": "Giả thuyết nào phù hợp với việc bản B chép muộn?",
+          "options": [
+            "B không thể chứa chi tiết cổ.",
+            "B và A phải có cùng phần kết.",
+            "B có thể sao từ một nguồn cổ hơn đã mất.",
+            "B chắc chắn được viết sau A ở mọi chi tiết."
+          ],
+          "answer": 2,
+          "explanation": "Niên đại bản chép và nguồn gốc chi tiết có thể khác nhau.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q24",
+          "type": "single",
+          "prompt": "Dấu vết nào có thể giúp xác định lớp ngôn ngữ cổ hơn?",
+          "options": [
+            "Kích thước bàn nghiên cứu.",
+            "Số trang của báo cáo mới.",
+            "Nơi đặt máy tính.",
+            "Cách dùng từ và cấu trúc câu."
+          ],
+          "answer": 3,
+          "explanation": "Nhóm dự định đối chiếu dấu vết ngôn ngữ.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q25",
+          "type": "single",
+          "prompt": "Nếu một trích dẫn độc lập cổ có phần kết giống B, điều gì hợp lý nhất?",
+          "options": [
+            "Giả thuyết phần kết của B có nguồn gốc sớm được củng cố.",
+            "A chắc chắn là bản giả.",
+            "Mọi chi tiết của B đều cổ nhất.",
+            "Không cần đối chiếu thêm nguồn."
+          ],
+          "answer": 0,
+          "explanation": "Trích dẫn hỗ trợ niên đại của chi tiết cụ thể.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q26",
+          "type": "single",
+          "prompt": "Vì sao chưa thể chọn M chỉ dựa vào kết quả khô?",
+          "options": [
+            "M không có khả năng cách nhiệt.",
+            "Điều kiện sử dụng ẩm khác điều kiện cho kết quả tốt nhất của M.",
+            "M chưa từng được thử.",
+            "N chắc chắn rẻ nhất."
+          ],
+          "answer": 1,
+          "explanation": "Kết quả phụ thuộc độ ẩm.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q27",
+          "type": "single",
+          "prompt": "Thông tin bổ sung nào phù hợp nhất?",
+          "options": [
+            "Màu tường buồng đo.",
+            "Số chữ trên nhãn tấm.",
+            "Mức truyền nhiệt của các tấm ở độ ẩm của kho.",
+            "Tên người bán đầu tiên."
+          ],
+          "answer": 2,
+          "explanation": "Đo ở điều kiện sử dụng giúp so sánh trực tiếp.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q28",
+          "type": "single",
+          "prompt": "Điều kiện nào thay đổi thứ hạng tương đối của khả năng cách nhiệt?",
+          "options": [
+            "Tên vật liệu.",
+            "Màu buồng thử.",
+            "Đơn vị đo.",
+            "Độ ẩm."
+          ],
+          "answer": 3,
+          "explanation": "M tốt khi khô nhưng suy giảm khi ẩm.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q29",
+          "type": "single",
+          "prompt": "Nếu kho luôn khô, kết quả nào vẫn cần xem xét?",
+          "options": [
+            "Giá và độ bền của vật liệu.",
+            "Chỉ tên vật liệu.",
+            "Chỉ màu tấm.",
+            "Không cần thêm tiêu chí nào."
+          ],
+          "answer": 0,
+          "explanation": "Đoạn văn nêu giá và độ bền cũng quan trọng.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q30",
+          "type": "single",
+          "prompt": "Phát biểu nào vượt quá dữ liệu?",
+          "options": [
+            "N luôn cách nhiệt tốt hơn M trong mọi điều kiện.",
+            "M truyền ít nhiệt nhất khi khô.",
+            "N thay đổi ít hơn M khi ẩm.",
+            "Kho thường xuyên ẩm."
+          ],
+          "answer": 0,
+          "explanation": "Kết quả lúc khô đã cho thấy M có lợi thế.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q31",
+          "type": "single",
+          "prompt": "72% được tính trên nhóm nào?",
+          "options": [
+            "Mọi học sinh trong tỉnh.",
+            "600 người phản hồi.",
+            "Tất cả học sinh toàn trường.",
+            "Chỉ học sinh không dùng ứng dụng."
+          ],
+          "answer": 1,
+          "explanation": "Tỷ lệ được nêu trong số người phản hồi.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q32",
+          "type": "single",
+          "prompt": "Hạn chế chính là gì?",
+          "options": [
+            "Không thể tính tỷ lệ phần trăm.",
+            "Bảng hỏi chỉ có câu tự luận.",
+            "Mẫu có thể thiếu đại diện cho người ít dùng ứng dụng.",
+            "Không có ai phản hồi."
+          ],
+          "answer": 2,
+          "explanation": "Kênh gửi có thể tạo sai lệch chọn mẫu.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q33",
+          "type": "single",
+          "prompt": "Tỷ lệ 72% có thể bị lệch khi suy rộng vì sao?",
+          "options": [
+            "600 là số quá lớn để tính tỷ lệ.",
+            "Mọi học sinh đều trả lời.",
+            "Không thể đặt câu hỏi về đọc sách.",
+            "Người ít dùng ứng dụng có thể ít được khảo sát."
+          ],
+          "answer": 3,
+          "explanation": "Kênh thu thập có thể bỏ sót một nhóm.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q34",
+          "type": "single",
+          "prompt": "Cách cải thiện mẫu nào phù hợp nhất?",
+          "options": [
+            "Mời ngẫu nhiên học sinh qua nhiều kênh, kể cả ngoài ứng dụng.",
+            "Chỉ hỏi người dùng ứng dụng thường xuyên hơn.",
+            "Bỏ các phản hồi không thích đọc.",
+            "Giữ nguyên mẫu và tăng số chữ báo cáo."
+          ],
+          "answer": 0,
+          "explanation": "Mở rộng kênh giúp tăng độ bao phủ.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q35",
+          "type": "single",
+          "prompt": "Có thể khẳng định bao nhiêu người trong mẫu nói đã đọc sách?",
+          "options": [
+            "168 người.",
+            "432 người.",
+            "72 người.",
+            "600 người."
+          ],
+          "answer": 1,
+          "explanation": "600 × 0,72 = 432.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q36",
+          "type": "single",
+          "prompt": "Nhận định nào đúng?",
+          "options": [
+            "Trung bình tăng 3 phút.",
+            "Giờ cao điểm giảm 2 phút.",
+            "Trung bình toàn ngày giảm nhưng giờ cao điểm tăng.",
+            "Mọi khung giờ đều giảm."
+          ],
+          "answer": 2,
+          "explanation": "So sánh riêng hai mức được nêu.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q37",
+          "type": "single",
+          "prompt": "Tác giả muốn nhấn mạnh điều gì?",
+          "options": [
+            "Chỉ cần đo một ngày là đủ.",
+            "Không nên dùng số liệu.",
+            "Lịch cố định luôn tốt hơn.",
+            "Một số trung bình có thể che khuất khác biệt giữa các nhóm."
+          ],
+          "answer": 3,
+          "explanation": "Sự khác biệt giờ cao điểm minh họa giới hạn của trung bình.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q38",
+          "type": "single",
+          "prompt": "Mức giảm thời gian chờ trung bình là bao nhiêu?",
+          "options": [
+            "3 phút.",
+            "2 phút.",
+            "9 phút.",
+            "15 phút."
+          ],
+          "answer": 0,
+          "explanation": "12 − 9 = 3 phút.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q39",
+          "type": "single",
+          "prompt": "Nếu chỉ xét giờ cao điểm, thay đổi là gì?",
+          "options": [
+            "Tăng 9 phút.",
+            "Thời gian chờ tăng 2 phút.",
+            "Giảm 3 phút.",
+            "Không đổi."
+          ],
+          "answer": 1,
+          "explanation": "17 − 15 = 2 phút.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q40",
+          "type": "single",
+          "prompt": "Bảng dữ liệu bổ sung nào hữu ích nhất?",
+          "options": [
+            "Số trang lịch chạy.",
+            "Thời gian chờ và số khách theo từng khung giờ.",
+            "Màu sơn xe theo tuần.",
+            "Tên tất cả tài xế."
+          ],
+          "answer": 1,
+          "explanation": "Phân tách theo giờ và số khách giúp giải thích trung bình.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q41",
+          "type": "single",
+          "prompt": "Điểm gãy có thể liên quan đến điều gì?",
+          "options": [
+            "Việc trạm chưa từng đo nhiệt độ.",
+            "Chắc chắn chỉ do khí hậu toàn cầu.",
+            "Thay đổi vị trí cảm biến.",
+            "Số năm quan trắc quá ít để ghi số."
+          ],
+          "answer": 2,
+          "explanation": "Vị trí thay đổi có thể làm thay đổi phép đo.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q42",
+          "type": "single",
+          "prompt": "Đối chiếu trạm lân cận nhằm mục đích gì?",
+          "options": [
+            "Thay thế toàn bộ dữ liệu trạm A.",
+            "Khẳng định trước rằng mọi trạm giống nhau.",
+            "Tăng số năm đã qua.",
+            "Phân biệt biến động địa phương do phép đo với xu hướng rộng hơn."
+          ],
+          "answer": 3,
+          "explanation": "Chuỗi độc lập cung cấp căn cứ so sánh.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q43",
+          "type": "single",
+          "prompt": "Điểm gãy trong chuỗi xuất hiện cùng sự kiện nào?",
+          "options": [
+            "Trạm đổi vị trí cảm biến.",
+            "Trạm ngừng đo 30 năm.",
+            "Trạm lân cận đóng cửa.",
+            "Mọi trạm đổi thiết bị cùng lúc."
+          ],
+          "answer": 0,
+          "explanation": "Năm thứ 21 cảm biến chuyển vị trí.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q44",
+          "type": "single",
+          "prompt": "Nếu trạm lân cận không có điểm gãy tương tự, điều gì được củng cố?",
+          "options": [
+            "Không cần kiểm tra vị trí cảm biến.",
+            "Khả năng thay đổi phép đo ở trạm A góp phần tạo điểm gãy.",
+            "Khí hậu toàn cầu chắc chắn đổi đột ngột.",
+            "Mọi số đo của A đều sai."
+          ],
+          "answer": 1,
+          "explanation": "Khác biệt giữa trạm là căn cứ kiểm tra tác động cục bộ.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q45",
+          "type": "single",
+          "prompt": "Mục tiêu của kiểm tra chuỗi trước khi kết luận là gì?",
+          "options": [
+            "Tăng số năm đã quan sát.",
+            "Thay số liệu bằng dự đoán.",
+            "Tách thay đổi do cách đo khỏi xu hướng cần nghiên cứu.",
+            "Làm mọi nhiệt độ bằng nhau."
+          ],
+          "answer": 2,
+          "explanation": "Thay đổi điều kiện đo có thể tạo biến động giả.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q46",
+          "type": "single",
+          "prompt": "Điểm khác biệt giữa hai nhóm là gì?",
+          "options": [
+            "Việc có cần ghi chép hay không.",
+            "Danh tính bảo tàng.",
+            "Bức tranh có lớp màu bổ sung hay không.",
+            "Giá trị họ ưu tiên khi trình bày tác phẩm."
+          ],
+          "answer": 3,
+          "explanation": "Một nhóm ưu tiên lịch sử tiếp nhận, nhóm kia ưu tiên kỹ thuật ban đầu.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q47",
+          "type": "single",
+          "prompt": "Điểm đồng thuận được nêu là gì?",
+          "options": [
+            "Ghi chép trước can thiệp không thể đảo ngược.",
+            "Phải xóa toàn bộ lớp bổ sung.",
+            "Phải giữ mọi lớp màu.",
+            "Không cần nghiên cứu thêm."
+          ],
+          "answer": 0,
+          "explanation": "Câu cuối nêu rõ điểm đồng thuận.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q48",
+          "type": "single",
+          "prompt": "Giữ lớp màu bổ sung phục vụ mục tiêu nào?",
+          "options": [
+            "Chỉ xác định kích thước tranh.",
+            "Thể hiện lịch sử tiếp nhận tác phẩm.",
+            "Khẳng định lớp màu đầu không tồn tại.",
+            "Xóa mọi dấu vết thời gian."
+          ],
+          "answer": 1,
+          "explanation": "Nhóm thứ nhất coi lớp bổ sung là dấu vết lịch sử.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q49",
+          "type": "single",
+          "prompt": "Vì sao cần ghi chép trước can thiệp?",
+          "options": [
+            "Để khỏi cần xem tranh.",
+            "Để làm lớp màu tự biến mất.",
+            "Để lưu lại thông tin có thể mất khi can thiệp không đảo ngược.",
+            "Để chứng minh nhóm một luôn đúng."
+          ],
+          "answer": 2,
+          "explanation": "Ghi chép lưu giữ trạng thái trước thay đổi.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-q50",
+          "type": "single",
+          "prompt": "Cách trình bày nào có thể đáp ứng một phần cả hai ưu tiên?",
+          "options": [
+            "Giấu toàn bộ lịch sử tác phẩm.",
+            "Khẳng định chỉ có một lớp màu.",
+            "Trưng bày tư liệu về lớp bổ sung cùng thông tin kỹ thuật ban đầu.",
+            "Xóa không ghi chép."
+          ],
+          "answer": 2,
+          "explanation": "Tư liệu giúp người xem nhận biết cả lịch sử và kỹ thuật.",
+          "passageId": "hsa-t2uh-mo-phong-04-tinh-p10"
+        }
+      ],
+      "passages": [
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p1",
+          "title": "Mạng lưới chia sẻ sách",
+          "content": "Một ứng dụng kết nối người cho mượn sách với người đọc. Khi số người dùng tăng, số cặp có thể kết nối tăng nhanh, nhưng số lượt mượn thực tế còn phụ thuộc khoảng cách và độ tin cậy. Nhóm thiết kế thử tính năng tìm sách theo vị trí. Họ đo tỷ lệ yêu cầu được chấp nhận thay vì chỉ đếm số tài khoản mới."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p2",
+          "title": "Phân bổ ngân sách trường học",
+          "content": "Một trường có ngân sách cải tạo cố định. Phòng học thiếu ánh sáng vào buổi sáng, trong khi thư viện thiếu chỗ ngồi vào buổi chiều. Hội đồng đề xuất cải tạo từng khu vực theo mức độ sử dụng và chi phí trên mỗi lượt được hưởng lợi. Họ cũng lưu ý một phương án rẻ có thể không giải quyết được yêu cầu tối thiểu về an toàn."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p3",
+          "title": "Thư viện và không gian chung",
+          "content": "Thư viện huyện chuyển một phần kho sách sang phòng đọc mở. Lượt ghé thăm tăng, nhưng số sách mượn tại nhà giảm nhẹ. Người quản lý cho rằng việc chỉ đếm lượt mượn sẽ bỏ qua nhu cầu sử dụng bàn học. Tuy vậy, lượt ghé thăm cũng có thể tăng do thư viện kéo dài giờ mở cửa. Muốn đánh giá hiệu quả từng thay đổi, cần theo dõi mục đích đến và so sánh các khung giờ tương đương."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p4",
+          "title": "Bản đồ nhiệt đô thị",
+          "content": "Một nhóm đo nhiệt độ tại các điểm trên cùng tuyến phố. Các điểm có tán cây rộng thường mát hơn vào buổi trưa. Tuy nhiên, điểm đo dưới tán cây cũng nằm gần công viên, nơi có ít xe qua lại. Nhóm đề xuất đặt cảm biến ở các cặp điểm có mật độ giao thông tương đương và đo nhiều ngày trước khi ước lượng tác động riêng của bóng cây."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p5",
+          "title": "Lịch sử của một bản thảo",
+          "content": "Hai bản chép của cùng một truyện có nhiều đoạn giống nhau nhưng khác ở phần kết. Bản A có niên đại chép sớm hơn bản B. Nhà nghiên cứu lưu ý niên đại bản chép không nhất thiết là niên đại hình thành mọi chi tiết trong đó. Bản B có thể dựa trên một bản gốc cũ đã thất lạc. Vì thế, nhóm so sánh thêm dấu vết ngôn ngữ và các bản trích dẫn độc lập."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p6",
+          "title": "Thử nghiệm vật liệu",
+          "content": "Một xưởng thử ba loại tấm cách nhiệt trong cùng buồng đo. Tấm M truyền ít nhiệt nhất khi khô. Khi ẩm, khả năng cách nhiệt của M giảm rõ rệt; tấm N thay đổi ít hơn. Xưởng cần chọn vật liệu cho một kho thường xuyên ẩm, vì vậy kết quả lúc khô chỉ là một phần của quyết định. Giá và độ bền cũng cần được xét."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p7",
+          "title": "Khảo sát đọc sách",
+          "content": "Một trường gửi bảng hỏi qua ứng dụng học tập và nhận được 600 phản hồi. Trong số đó, 72% nói đã đọc sách ngoài chương trình trong tháng. Nhóm khảo sát lưu ý học sinh ít dùng ứng dụng có thể ít nhận bảng hỏi. Kết quả mô tả người trả lời, còn việc suy rộng cho toàn trường cần một mẫu bao phủ tốt hơn."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p8",
+          "title": "Vận tải và thời gian chờ",
+          "content": "Một tuyến xe đổi từ lịch chạy cố định sang điều chỉnh theo lượng khách. Thời gian chờ trung bình giảm từ 12 xuống 9 phút trong tuần khảo sát. Tuy nhiên, thời gian chờ ở giờ cao điểm tăng từ 15 lên 17 phút. Đơn vị vận hành cần xem cả phân bố theo giờ, vì trung bình toàn ngày có thể che khuất trải nghiệm của một nhóm khách."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p9",
+          "title": "Dữ liệu khí hậu địa phương",
+          "content": "Trạm A có chuỗi đo dài 30 năm. Năm thứ 21, trạm chuyển cảm biến từ sân bê tông sang bãi cỏ. Chuỗi nhiệt độ sau đó thấp hơn một ít. Để đánh giá xu hướng khí hậu, nhóm nghiên cứu cần kiểm tra ảnh hưởng của vị trí đo mới và đối chiếu trạm lân cận. Một điểm gãy trong chuỗi không tự nó chứng minh khí hậu thay đổi đột ngột."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-tinh-p10",
+          "title": "Tranh luận về phục chế",
+          "content": "Một bảo tàng cân nhắc phục chế bức tranh có lớp màu bổ sung từ thế kỷ trước. Nhóm thứ nhất muốn giữ lớp màu vì nó ghi lại lịch sử tiếp nhận tác phẩm. Nhóm thứ hai muốn làm rõ lớp màu ban đầu để người xem hiểu kỹ thuật của họa sĩ. Cả hai nhóm đồng ý cần ghi chép đầy đủ trước mọi can thiệp không thể đảo ngược."
+        }
+      ]
+    },
+    {
+      "id": "khoa",
+      "subject": "Tiếng Anh",
+      "duration": 60,
+      "questions": [
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q1",
+          "type": "single",
+          "prompt": "Why does the owner want a share rather than a count?",
+          "options": [
+            "The cups were all disposable.",
+            "The café was closed.",
+            "The total number of customers may have changed.",
+            "The discount was removed."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q2",
+          "type": "single",
+          "prompt": "How many more customers used the offer in week two?",
+          "options": [
+            "20",
+            "30",
+            "50",
+            "10"
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p1"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q3",
+          "type": "single",
+          "prompt": "There are fewer errors ___ we expected.",
+          "options": [
+            "than",
+            "then",
+            "that",
+            "as"
+          ],
+          "answer": 0,
+          "explanation": "Than introduces the comparison."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q4",
+          "type": "single",
+          "prompt": "What happened after the hours were extended?",
+          "options": [
+            "The station moved.",
+            "Evening visits increased.",
+            "The room closed in the afternoon.",
+            "Total visits doubled."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q5",
+          "type": "single",
+          "prompt": "What does the passage suggest about total visits?",
+          "options": [
+            "They doubled.",
+            "They were not counted.",
+            "They stayed nearly the same.",
+            "They fell to zero."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p2"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q6",
+          "type": "single",
+          "prompt": "I look forward to ___ the results.",
+          "options": [
+            "receive",
+            "received",
+            "receives",
+            "receiving"
+          ],
+          "answer": 3,
+          "explanation": "The expression look forward to is followed by a gerund."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q7",
+          "type": "single",
+          "prompt": "Which condition was kept the same?",
+          "options": [
+            "The amount of water.",
+            "The amount of sunlight.",
+            "The final height.",
+            "The season of the next study."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q8",
+          "type": "single",
+          "prompt": "Why might the students repeat the study?",
+          "options": [
+            "To prove sunlight never matters.",
+            "To see whether the result holds in another season.",
+            "To change the bean variety immediately.",
+            "To avoid measuring height."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p3"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q9",
+          "type": "single",
+          "prompt": "Neither the teacher nor the students ___ ready when the bell rang.",
+          "options": [
+            "is",
+            "be",
+            "were",
+            "was"
+          ],
+          "answer": 2,
+          "explanation": "The nearer subject “students” is plural, and the sentence is in the past."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q10",
+          "type": "single",
+          "prompt": "Why compare rainy mornings separately?",
+          "options": [
+            "Waiting time cannot be measured.",
+            "The bus was removed.",
+            "Weather differed between the months.",
+            "The route had no passengers."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q11",
+          "type": "single",
+          "prompt": "Which claim is supported?",
+          "options": [
+            "The extra bus alone caused the fall.",
+            "Every passenger waited less.",
+            "Rain stopped entirely.",
+            "Average waiting time fell in the following month."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p4"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q12",
+          "type": "single",
+          "prompt": "By the time we arrived, the lecture ___.",
+          "options": [
+            "had begun",
+            "has begun",
+            "begins",
+            "begin"
+          ],
+          "answer": 0,
+          "explanation": "The lecture began before another past event, so past perfect fits."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q13",
+          "type": "single",
+          "prompt": "What has the museum not measured?",
+          "options": [
+            "The date on the first label.",
+            "What visitors remembered later.",
+            "The material of the object.",
+            "Time spent at the exhibit."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q14",
+          "type": "single",
+          "prompt": "What can be concluded directly?",
+          "options": [
+            "The first label was inaccurate.",
+            "All visitors preferred the second label.",
+            "Readers of the second label spent longer at the exhibit.",
+            "They remembered every detail."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p5"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q15",
+          "type": "single",
+          "prompt": "If the temperature rises, the sensor ___ a signal.",
+          "options": [
+            "would sent",
+            "sending",
+            "has send",
+            "will send"
+          ],
+          "answer": 3,
+          "explanation": "The first conditional uses present simple after if and will in the result."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q16",
+          "type": "single",
+          "prompt": "Why does the owner want a share rather than a count?",
+          "options": [
+            "The total number of customers may have changed.",
+            "The discount was removed.",
+            "The cups were all disposable.",
+            "The café was closed."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q17",
+          "type": "single",
+          "prompt": "How many more customers used the offer in week two?",
+          "options": [
+            "50",
+            "10",
+            "20",
+            "30"
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p6"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q18",
+          "type": "single",
+          "prompt": "The report, ___ was published yesterday, contains three charts.",
+          "options": [
+            "where",
+            "what",
+            "which",
+            "who"
+          ],
+          "answer": 2,
+          "explanation": "Which introduces a non-restrictive clause referring to the report."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q19",
+          "type": "single",
+          "prompt": "What happened after the hours were extended?",
+          "options": [
+            "The room closed in the afternoon.",
+            "Total visits doubled.",
+            "The station moved.",
+            "Evening visits increased."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q20",
+          "type": "single",
+          "prompt": "What does the passage suggest about total visits?",
+          "options": [
+            "They fell to zero.",
+            "They doubled.",
+            "They were not counted.",
+            "They stayed nearly the same."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p7"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q21",
+          "type": "single",
+          "prompt": "The new method is ___ than the old one.",
+          "options": [
+            "more reliable",
+            "most reliable",
+            "reliably",
+            "reliability"
+          ],
+          "answer": 0,
+          "explanation": "The comparative adjective is more reliable."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q22",
+          "type": "single",
+          "prompt": "Which condition was kept the same?",
+          "options": [
+            "The season of the next study.",
+            "The amount of water.",
+            "The amount of sunlight.",
+            "The final height."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q23",
+          "type": "single",
+          "prompt": "Why might the students repeat the study?",
+          "options": [
+            "To avoid measuring height.",
+            "To prove sunlight never matters.",
+            "To see whether the result holds in another season.",
+            "To change the bean variety immediately."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p8"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q24",
+          "type": "single",
+          "prompt": "She is responsible ___ checking the measurements.",
+          "options": [
+            "at",
+            "on",
+            "to",
+            "for"
+          ],
+          "answer": 3,
+          "explanation": "The adjective responsible is followed by for."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q25",
+          "type": "single",
+          "prompt": "Why compare rainy mornings separately?",
+          "options": [
+            "Weather differed between the months.",
+            "The route had no passengers.",
+            "Waiting time cannot be measured.",
+            "The bus was removed."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q26",
+          "type": "single",
+          "prompt": "Which claim is supported?",
+          "options": [
+            "Rain stopped entirely.",
+            "Average waiting time fell in the following month.",
+            "The extra bus alone caused the fall.",
+            "Every passenger waited less."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p9"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q27",
+          "type": "single",
+          "prompt": "The samples ___ in a cool room yesterday.",
+          "options": [
+            "is storing",
+            "has stored",
+            "were stored",
+            "were store"
+          ],
+          "answer": 2,
+          "explanation": "Past passive uses were plus the past participle."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q28",
+          "type": "single",
+          "prompt": "What has the museum not measured?",
+          "options": [
+            "The material of the object.",
+            "Time spent at the exhibit.",
+            "The date on the first label.",
+            "What visitors remembered later."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q29",
+          "type": "single",
+          "prompt": "What can be concluded directly?",
+          "options": [
+            "Readers of the second label spent longer at the exhibit.",
+            "They remembered every detail.",
+            "The first label was inaccurate.",
+            "All visitors preferred the second label."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p10"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q30",
+          "type": "single",
+          "prompt": "Although the task was difficult, they completed it ___.",
+          "options": [
+            "successfully",
+            "success",
+            "successful",
+            "succeed"
+          ],
+          "answer": 0,
+          "explanation": "An adverb modifies completed."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q31",
+          "type": "single",
+          "prompt": "Why does the owner want a share rather than a count?",
+          "options": [
+            "The café was closed.",
+            "The total number of customers may have changed.",
+            "The discount was removed.",
+            "The cups were all disposable."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p11"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q32",
+          "type": "single",
+          "prompt": "How many more customers used the offer in week two?",
+          "options": [
+            "30",
+            "50",
+            "10",
+            "20"
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p11"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q33",
+          "type": "single",
+          "prompt": "There are fewer errors ___ we expected.",
+          "options": [
+            "then",
+            "that",
+            "as",
+            "than"
+          ],
+          "answer": 3,
+          "explanation": "Than introduces the comparison."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q34",
+          "type": "single",
+          "prompt": "What happened after the hours were extended?",
+          "options": [
+            "Evening visits increased.",
+            "The room closed in the afternoon.",
+            "Total visits doubled.",
+            "The station moved."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p12"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q35",
+          "type": "single",
+          "prompt": "What does the passage suggest about total visits?",
+          "options": [
+            "They were not counted.",
+            "They stayed nearly the same.",
+            "They fell to zero.",
+            "They doubled."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p12"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q36",
+          "type": "single",
+          "prompt": "I look forward to ___ the results.",
+          "options": [
+            "received",
+            "receives",
+            "receiving",
+            "receive"
+          ],
+          "answer": 2,
+          "explanation": "The expression look forward to is followed by a gerund."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q37",
+          "type": "single",
+          "prompt": "Which condition was kept the same?",
+          "options": [
+            "The amount of sunlight.",
+            "The final height.",
+            "The season of the next study.",
+            "The amount of water."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p13"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q38",
+          "type": "single",
+          "prompt": "Why might the students repeat the study?",
+          "options": [
+            "To see whether the result holds in another season.",
+            "To change the bean variety immediately.",
+            "To avoid measuring height.",
+            "To prove sunlight never matters."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p13"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q39",
+          "type": "single",
+          "prompt": "Neither the teacher nor the students ___ ready when the bell rang.",
+          "options": [
+            "be",
+            "were",
+            "was",
+            "is"
+          ],
+          "answer": 1,
+          "explanation": "The nearer subject “students” is plural, and the sentence is in the past."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q40",
+          "type": "single",
+          "prompt": "Why compare rainy mornings separately?",
+          "options": [
+            "The bus was removed.",
+            "Weather differed between the months.",
+            "The route had no passengers.",
+            "Waiting time cannot be measured."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p14"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q41",
+          "type": "single",
+          "prompt": "Which claim is supported?",
+          "options": [
+            "Every passenger waited less.",
+            "Rain stopped entirely.",
+            "Average waiting time fell in the following month.",
+            "The extra bus alone caused the fall."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p14"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q42",
+          "type": "single",
+          "prompt": "By the time we arrived, the lecture ___.",
+          "options": [
+            "has begun",
+            "begins",
+            "begin",
+            "had begun"
+          ],
+          "answer": 3,
+          "explanation": "The lecture began before another past event, so past perfect fits."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q43",
+          "type": "single",
+          "prompt": "What has the museum not measured?",
+          "options": [
+            "What visitors remembered later.",
+            "The material of the object.",
+            "Time spent at the exhibit.",
+            "The date on the first label."
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p15"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q44",
+          "type": "single",
+          "prompt": "What can be concluded directly?",
+          "options": [
+            "All visitors preferred the second label.",
+            "Readers of the second label spent longer at the exhibit.",
+            "They remembered every detail.",
+            "The first label was inaccurate."
+          ],
+          "answer": 1,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p15"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q45",
+          "type": "single",
+          "prompt": "If the temperature rises, the sensor ___ a signal.",
+          "options": [
+            "sending",
+            "has send",
+            "will send",
+            "would sent"
+          ],
+          "answer": 2,
+          "explanation": "The first conditional uses present simple after if and will in the result."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q46",
+          "type": "single",
+          "prompt": "Why does the owner want a share rather than a count?",
+          "options": [
+            "The discount was removed.",
+            "The cups were all disposable.",
+            "The café was closed.",
+            "The total number of customers may have changed."
+          ],
+          "answer": 3,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p16"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q47",
+          "type": "single",
+          "prompt": "How many more customers used the offer in week two?",
+          "options": [
+            "10",
+            "20",
+            "30",
+            "50"
+          ],
+          "answer": 0,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p16"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q48",
+          "type": "single",
+          "prompt": "The report, ___ was published yesterday, contains three charts.",
+          "options": [
+            "what",
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 1,
+          "explanation": "Which introduces a non-restrictive clause referring to the report."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q49",
+          "type": "single",
+          "prompt": "What happened after the hours were extended?",
+          "options": [
+            "Total visits doubled.",
+            "The station moved.",
+            "Evening visits increased.",
+            "The room closed in the afternoon."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p17"
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-q50",
+          "type": "single",
+          "prompt": "What does the passage suggest about total visits?",
+          "options": [
+            "They doubled.",
+            "They were not counted.",
+            "They stayed nearly the same.",
+            "They fell to zero."
+          ],
+          "answer": 2,
+          "explanation": "The answer follows from the passage.",
+          "passageId": "hsa-t2uh-mo-phong-04-anh-p17"
+        }
+      ],
+      "passages": [
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p1",
+          "title": "Reusable containers",
+          "content": "A café offered a small discount to customers who brought reusable cups. In week one, 20 customers used the offer. In week two, 30 did. A local event brought extra visitors to the street in week two, so the owner wants to track the share of customers using the offer."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p2",
+          "title": "A reading room",
+          "content": "A town opened a reading room near the bus station. During its first month, most visitors came in the afternoon. The manager extended the evening hours in the second month. Evening visits rose, although the total number of visits changed little."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p3",
+          "title": "A garden study",
+          "content": "Students planted the same kind of bean in two garden beds. One bed received more sunlight, while both received equal amounts of water. After four weeks, the plants in the sunnier bed were taller. The students plan to repeat the study in another season."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p4",
+          "title": "A bus route",
+          "content": "A bus route carried more passengers on rainy mornings than on dry mornings. The operator added one bus on rainy mornings. In the following month, average waiting time fell, but the month also had fewer rainy days. The operator will compare rainy mornings separately."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p5",
+          "title": "Museum labels",
+          "content": "A museum tested two labels for the same exhibit. One label described the material and date. The other also explained how the object was used. Visitors who read the second label spent longer at the exhibit. The museum has not yet tested what they remembered later."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p6",
+          "title": "Reusable containers",
+          "content": "A café offered a small discount to customers who brought reusable cups. In week one, 20 customers used the offer. In week two, 30 did. A local event brought extra visitors to the street in week two, so the owner wants to track the share of customers using the offer."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p7",
+          "title": "A reading room",
+          "content": "A town opened a reading room near the bus station. During its first month, most visitors came in the afternoon. The manager extended the evening hours in the second month. Evening visits rose, although the total number of visits changed little."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p8",
+          "title": "A garden study",
+          "content": "Students planted the same kind of bean in two garden beds. One bed received more sunlight, while both received equal amounts of water. After four weeks, the plants in the sunnier bed were taller. The students plan to repeat the study in another season."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p9",
+          "title": "A bus route",
+          "content": "A bus route carried more passengers on rainy mornings than on dry mornings. The operator added one bus on rainy mornings. In the following month, average waiting time fell, but the month also had fewer rainy days. The operator will compare rainy mornings separately."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p10",
+          "title": "Museum labels",
+          "content": "A museum tested two labels for the same exhibit. One label described the material and date. The other also explained how the object was used. Visitors who read the second label spent longer at the exhibit. The museum has not yet tested what they remembered later."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p11",
+          "title": "Reusable containers",
+          "content": "A café offered a small discount to customers who brought reusable cups. In week one, 20 customers used the offer. In week two, 30 did. A local event brought extra visitors to the street in week two, so the owner wants to track the share of customers using the offer."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p12",
+          "title": "A reading room",
+          "content": "A town opened a reading room near the bus station. During its first month, most visitors came in the afternoon. The manager extended the evening hours in the second month. Evening visits rose, although the total number of visits changed little."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p13",
+          "title": "A garden study",
+          "content": "Students planted the same kind of bean in two garden beds. One bed received more sunlight, while both received equal amounts of water. After four weeks, the plants in the sunnier bed were taller. The students plan to repeat the study in another season."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p14",
+          "title": "A bus route",
+          "content": "A bus route carried more passengers on rainy mornings than on dry mornings. The operator added one bus on rainy mornings. In the following month, average waiting time fell, but the month also had fewer rainy days. The operator will compare rainy mornings separately."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p15",
+          "title": "Museum labels",
+          "content": "A museum tested two labels for the same exhibit. One label described the material and date. The other also explained how the object was used. Visitors who read the second label spent longer at the exhibit. The museum has not yet tested what they remembered later."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p16",
+          "title": "Reusable containers",
+          "content": "A café offered a small discount to customers who brought reusable cups. In week one, 20 customers used the offer. In week two, 30 did. A local event brought extra visitors to the street in week two, so the owner wants to track the share of customers using the offer."
+        },
+        {
+          "id": "hsa-t2uh-mo-phong-04-anh-p17",
+          "title": "A reading room",
+          "content": "A town opened a reading room near the bus station. During its first month, most visitors came in the afternoon. The manager extended the evening hours in the second month. Evening visits rose, although the total number of visits changed little."
+        }
+      ]
+    }
+  ]
+}

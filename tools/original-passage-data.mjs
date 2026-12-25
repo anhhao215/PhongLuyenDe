@@ -1,0 +1,44 @@
+// Original passages and questions. Each question is [prompt, correct, distractors, explanation].
+export const reading = [
+  ['Thư viện và không gian chung', 'Thư viện huyện chuyển một phần kho sách sang phòng đọc mở. Lượt ghé thăm tăng, nhưng số sách mượn tại nhà giảm nhẹ. Người quản lý cho rằng việc chỉ đếm lượt mượn sẽ bỏ qua nhu cầu sử dụng bàn học. Tuy vậy, lượt ghé thăm cũng có thể tăng do thư viện kéo dài giờ mở cửa. Muốn đánh giá hiệu quả từng thay đổi, cần theo dõi mục đích đến và so sánh các khung giờ tương đương.', [
+    ['Luận điểm chính là gì?', 'Cần nhiều chỉ số và phép so sánh để đánh giá thay đổi của thư viện.', ['Phòng đọc mở luôn làm giảm hiệu quả.', 'Số lượt mượn phản ánh mọi nhu cầu.', 'Giờ mở cửa không ảnh hưởng đến lượt ghé.'], 'Đoạn văn nêu giới hạn của từng chỉ số và đề xuất cách đánh giá.'],
+    ['Vì sao lượt ghé tăng chưa chứng minh phòng đọc mở là nguyên nhân?', 'Giờ mở cửa cũng thay đổi.', ['Số lượt ghé không tăng.', 'Thư viện không có phòng đọc.', 'Số sách mượn tăng mạnh.'], 'Hai thay đổi cùng xảy ra nên chưa tách được tác động.'],
+    ['Dữ liệu nào hữu ích nhất để kiểm tra nhu cầu bàn học?', 'Mục đích đến và thời lượng dùng bàn.', ['Màu bìa sách mới.', 'Tên người quản lý.', 'Số trang của sách.'], 'Mục đích và thời lượng đo trực tiếp việc sử dụng bàn.']
+  ]],
+  ['Bản đồ nhiệt đô thị', 'Một nhóm đo nhiệt độ tại các điểm trên cùng tuyến phố. Các điểm có tán cây rộng thường mát hơn vào buổi trưa. Tuy nhiên, điểm đo dưới tán cây cũng nằm gần công viên, nơi có ít xe qua lại. Nhóm đề xuất đặt cảm biến ở các cặp điểm có mật độ giao thông tương đương và đo nhiều ngày trước khi ước lượng tác động riêng của bóng cây.', [
+    ['Kết quả hiện tại cho phép nói điều gì?', 'Có mối liên hệ giữa tán cây và nhiệt độ đo được.', ['Tán cây chắc chắn là nguyên nhân duy nhất.', 'Giao thông không ảnh hưởng nhiệt độ.', 'Mọi điểm có cây đều mát hơn vào ban đêm.'], 'Quan sát cho thấy liên hệ, chưa đủ chứng minh nhân quả.'],
+    ['Vì sao cần ghép cặp theo mật độ giao thông?', 'Để giảm ảnh hưởng của một yếu tố gây nhiễu.', ['Để tăng số cây ngay lập tức.', 'Để thay thế mọi phép đo nhiệt độ.', 'Để chứng minh cảm biến luôn đúng.'], 'Ghép cặp giúp so sánh trong điều kiện giao thông tương tự.']
+  ]],
+  ['Lịch sử của một bản thảo', 'Hai bản chép của cùng một truyện có nhiều đoạn giống nhau nhưng khác ở phần kết. Bản A có niên đại chép sớm hơn bản B. Nhà nghiên cứu lưu ý niên đại bản chép không nhất thiết là niên đại hình thành mọi chi tiết trong đó. Bản B có thể dựa trên một bản gốc cũ đã thất lạc. Vì thế, nhóm so sánh thêm dấu vết ngôn ngữ và các bản trích dẫn độc lập.', [
+    ['Điều gì chưa thể kết luận chỉ từ niên đại?', 'Phần kết của A chắc chắn cổ hơn phần kết của B.', ['A được chép trước B.', 'Hai bản có phần kết khác nhau.', 'Hai bản có nhiều đoạn giống nhau.'], 'Bản chép muộn có thể giữ chi tiết từ nguồn cũ.'],
+    ['Vai trò của trích dẫn độc lập là gì?', 'Cung cấp thêm căn cứ đối chiếu lịch sử văn bản.', ['Chứng minh mọi bản chép đều sai.', 'Thay thế hoàn toàn việc đọc bản chép.', 'Xác định màu mực của A.'], 'Nguồn độc lập có thể giúp xác định chi tiết đã xuất hiện khi nào.']
+  ]],
+  ['Thử nghiệm vật liệu', 'Một xưởng thử ba loại tấm cách nhiệt trong cùng buồng đo. Tấm M truyền ít nhiệt nhất khi khô. Khi ẩm, khả năng cách nhiệt của M giảm rõ rệt; tấm N thay đổi ít hơn. Xưởng cần chọn vật liệu cho một kho thường xuyên ẩm, vì vậy kết quả lúc khô chỉ là một phần của quyết định. Giá và độ bền cũng cần được xét.', [
+    ['Vì sao chưa thể chọn M chỉ dựa vào kết quả khô?', 'Điều kiện sử dụng ẩm khác điều kiện cho kết quả tốt nhất của M.', ['M chưa từng được thử.', 'N chắc chắn rẻ nhất.', 'M không có khả năng cách nhiệt.'], 'Kết quả phụ thuộc độ ẩm.'],
+    ['Thông tin bổ sung nào phù hợp nhất?', 'Mức truyền nhiệt của các tấm ở độ ẩm của kho.', ['Tên người bán đầu tiên.', 'Màu tường buồng đo.', 'Số chữ trên nhãn tấm.'], 'Đo ở điều kiện sử dụng giúp so sánh trực tiếp.']
+  ]],
+  ['Khảo sát đọc sách', 'Một trường gửi bảng hỏi qua ứng dụng học tập và nhận được 600 phản hồi. Trong số đó, 72% nói đã đọc sách ngoài chương trình trong tháng. Nhóm khảo sát lưu ý học sinh ít dùng ứng dụng có thể ít nhận bảng hỏi. Kết quả mô tả người trả lời, còn việc suy rộng cho toàn trường cần một mẫu bao phủ tốt hơn.', [
+    ['72% được tính trên nhóm nào?', '600 người phản hồi.', ['Tất cả học sinh toàn trường.', 'Chỉ học sinh không dùng ứng dụng.', 'Mọi học sinh trong tỉnh.'], 'Tỷ lệ được nêu trong số người phản hồi.'],
+    ['Hạn chế chính là gì?', 'Mẫu có thể thiếu đại diện cho người ít dùng ứng dụng.', ['Không có ai phản hồi.', 'Không thể tính tỷ lệ phần trăm.', 'Bảng hỏi chỉ có câu tự luận.'], 'Kênh gửi có thể tạo sai lệch chọn mẫu.']
+  ]],
+  ['Vận tải và thời gian chờ', 'Một tuyến xe đổi từ lịch chạy cố định sang điều chỉnh theo lượng khách. Thời gian chờ trung bình giảm từ 12 xuống 9 phút trong tuần khảo sát. Tuy nhiên, thời gian chờ ở giờ cao điểm tăng từ 15 lên 17 phút. Đơn vị vận hành cần xem cả phân bố theo giờ, vì trung bình toàn ngày có thể che khuất trải nghiệm của một nhóm khách.', [
+    ['Nhận định nào đúng?', 'Trung bình toàn ngày giảm nhưng giờ cao điểm tăng.', ['Mọi khung giờ đều giảm.', 'Trung bình tăng 3 phút.', 'Giờ cao điểm giảm 2 phút.'], 'So sánh riêng hai mức được nêu.'],
+    ['Tác giả muốn nhấn mạnh điều gì?', 'Một số trung bình có thể che khuất khác biệt giữa các nhóm.', ['Chỉ cần đo một ngày là đủ.', 'Không nên dùng số liệu.', 'Lịch cố định luôn tốt hơn.'], 'Sự khác biệt giờ cao điểm minh họa giới hạn của trung bình.']
+  ]],
+  ['Dữ liệu khí hậu địa phương', 'Trạm A có chuỗi đo dài 30 năm. Năm thứ 21, trạm chuyển cảm biến từ sân bê tông sang bãi cỏ. Chuỗi nhiệt độ sau đó thấp hơn một ít. Để đánh giá xu hướng khí hậu, nhóm nghiên cứu cần kiểm tra ảnh hưởng của vị trí đo mới và đối chiếu trạm lân cận. Một điểm gãy trong chuỗi không tự nó chứng minh khí hậu thay đổi đột ngột.', [
+    ['Điểm gãy có thể liên quan đến điều gì?', 'Thay đổi vị trí cảm biến.', ['Số năm quan trắc quá ít để ghi số.', 'Việc trạm chưa từng đo nhiệt độ.', 'Chắc chắn chỉ do khí hậu toàn cầu.'], 'Vị trí thay đổi có thể làm thay đổi phép đo.'],
+    ['Đối chiếu trạm lân cận nhằm mục đích gì?', 'Phân biệt biến động địa phương do phép đo với xu hướng rộng hơn.', ['Thay thế toàn bộ dữ liệu trạm A.', 'Khẳng định trước rằng mọi trạm giống nhau.', 'Tăng số năm đã qua.'], 'Chuỗi độc lập cung cấp căn cứ so sánh.']
+  ]],
+  ['Tranh luận về phục chế', 'Một bảo tàng cân nhắc phục chế bức tranh có lớp màu bổ sung từ thế kỷ trước. Nhóm thứ nhất muốn giữ lớp màu vì nó ghi lại lịch sử tiếp nhận tác phẩm. Nhóm thứ hai muốn làm rõ lớp màu ban đầu để người xem hiểu kỹ thuật của họa sĩ. Cả hai nhóm đồng ý cần ghi chép đầy đủ trước mọi can thiệp không thể đảo ngược.', [
+    ['Điểm khác biệt giữa hai nhóm là gì?', 'Giá trị họ ưu tiên khi trình bày tác phẩm.', ['Việc có cần ghi chép hay không.', 'Danh tính bảo tàng.', 'Bức tranh có lớp màu bổ sung hay không.'], 'Một nhóm ưu tiên lịch sử tiếp nhận, nhóm kia ưu tiên kỹ thuật ban đầu.'],
+    ['Điểm đồng thuận được nêu là gì?', 'Ghi chép trước can thiệp không thể đảo ngược.', ['Phải xóa toàn bộ lớp bổ sung.', 'Phải giữ mọi lớp màu.', 'Không cần nghiên cứu thêm.'], 'Câu cuối nêu rõ điểm đồng thuận.']
+  ]],
+  ['Mạng lưới chia sẻ sách', 'Một ứng dụng kết nối người cho mượn sách với người đọc. Khi số người dùng tăng, số cặp có thể kết nối tăng nhanh, nhưng số lượt mượn thực tế còn phụ thuộc khoảng cách và độ tin cậy. Nhóm thiết kế thử tính năng tìm sách theo vị trí. Họ đo tỷ lệ yêu cầu được chấp nhận thay vì chỉ đếm số tài khoản mới.', [
+    ['Vì sao số tài khoản chưa phản ánh hiệu quả kết nối?', 'Khả năng kết nối chưa bảo đảm có lượt mượn thực tế.', ['Tài khoản không thể đếm được.', 'Số cặp luôn bằng số lượt mượn.', 'Ứng dụng không có người dùng.'], 'Khoảng cách và độ tin cậy ảnh hưởng giao dịch.'],
+    ['Chỉ số nào được nhóm chọn?', 'Tỷ lệ yêu cầu được chấp nhận.', ['Màu giao diện.', 'Số chữ trong tên ứng dụng.', 'Số lượt mở trang đăng ký.'], 'Đo tỷ lệ chấp nhận phản ánh kết quả kết nối.']
+  ]],
+  ['Phân bổ ngân sách trường học', 'Một trường có ngân sách cải tạo cố định. Phòng học thiếu ánh sáng vào buổi sáng, trong khi thư viện thiếu chỗ ngồi vào buổi chiều. Hội đồng đề xuất cải tạo từng khu vực theo mức độ sử dụng và chi phí trên mỗi lượt được hưởng lợi. Họ cũng lưu ý một phương án rẻ có thể không giải quyết được yêu cầu tối thiểu về an toàn.', [
+    ['Tiêu chí nào được đề xuất?', 'Mức sử dụng và chi phí trên lượt hưởng lợi.', ['Chỉ chọn khu vực lớn nhất.', 'Chỉ chọn phương án rẻ nhất.', 'Chỉ xét số phòng hiện có.'], 'Hội đồng nêu hai tiêu chí so sánh.'],
+    ['Vì sao chi phí thấp chưa đủ để lựa chọn?', 'Phương án có thể không đạt yêu cầu an toàn tối thiểu.', ['Ngân sách không giới hạn.', 'Chi phí không thể tính.', 'Mọi phương án đều không an toàn.'], 'Yêu cầu an toàn là điều kiện cần xem xét.']
+  ]]
+];

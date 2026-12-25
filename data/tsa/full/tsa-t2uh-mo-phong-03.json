@@ -1,0 +1,1337 @@
+{
+  "id": "tsa-t2uh-mo-phong-03",
+  "title": "TSA · Mô phỏng T2UH số 03",
+  "exam": "TSA",
+  "mode": "full",
+  "duration": 150,
+  "level": "Mô phỏng",
+  "description": "Đề tự biên soạn, gồm ba phần. Có đáp án và giải thích; chưa được thẩm định độ khó chính thức.",
+  "sections": [
+    {
+      "id": "toan",
+      "subject": "Tư duy toán học",
+      "duration": 60,
+      "questions": [
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q1",
+          "type": "short",
+          "prompt": "Một dãy có số hạng đầu 5, công sai 7. Tính tổng 6 số hạng đầu.",
+          "answer": "135",
+          "tolerance": 0.001,
+          "explanation": "Tổng bằng 6 × (2 × 5 + 5 × 7)/2 = 135."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q2",
+          "type": "single",
+          "prompt": "Một hình chữ nhật có chiều rộng 6 và chiều dài gấp 3 lần chiều rộng. Cắt bỏ một phần có diện tích 3. Diện tích còn lại bằng",
+          "options": [
+            "109",
+            "105",
+            "108",
+            "111"
+          ],
+          "answer": 1,
+          "explanation": "Diện tích ban đầu là 6 × 18; trừ 3 được 105."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q3",
+          "type": "short",
+          "prompt": "Hai máy làm riêng một lô hàng lần lượt trong 56 giờ và 42 giờ. Nếu cùng làm với năng suất riêng không đổi, thời gian hoàn thành là bao nhiêu giờ? Làm tròn 4 chữ số thập phân.",
+          "answer": "24",
+          "tolerance": 0.001,
+          "explanation": "Cộng năng suất \\(\\frac{1}{56}+\\frac{1}{42}\\) rồi lấy nghịch đảo."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q4",
+          "type": "short",
+          "prompt": "Hộp có 2 bi đỏ, 5 bi xanh và 2 bi vàng. Rút hai bi không hoàn lại. Xác suất đỏ trước, xanh sau là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.1389",
+          "tolerance": 0.001,
+          "explanation": "Nhân xác suất hai lần: \\(\\frac{2}{9}\\cdot\\frac{5}{8}\\)."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q5",
+          "type": "single",
+          "prompt": "Cho cấp số cộng có số hạng thứ 2 bằng 3, số hạng thứ 4 bằng 10. Số hạng thứ 3 bằng",
+          "options": [
+            "6.5",
+            "7.5",
+            "8.5",
+            "5.5"
+          ],
+          "answer": 0,
+          "explanation": "Số hạng giữa bằng trung bình cộng của hai số hạng kề: (3 + 10)/2 = 6.5."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q6",
+          "type": "short",
+          "prompt": "Một sản phẩm giá 4 triệu đồng, giảm 7% rồi tăng 8% trên giá đã giảm. Giá cuối (triệu đồng) bằng bao nhiêu?",
+          "answer": "4.0176",
+          "tolerance": 0.001,
+          "explanation": "Giá cuối là 4 × 0,93 × 1,08 = 4,0176."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q7",
+          "type": "single",
+          "prompt": "Hàm số \\(f(x)=x^2-10x+29\\) trên đoạn \\([1;9]\\) có giá trị nhỏ nhất bằng",
+          "options": [
+            "5",
+            "3",
+            "4",
+            "24"
+          ],
+          "answer": 2,
+          "explanation": "Viết \\(f(x)=(x-5)^2+4\\). Đỉnh nằm trong đoạn nên giá trị nhỏ nhất là 4."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q8",
+          "type": "short",
+          "prompt": "Tính tích phân \\(\\int_0^{9} 6x^2\\,dx\\). Làm tròn 4 chữ số thập phân.",
+          "answer": "1458",
+          "tolerance": 0.001,
+          "explanation": "Nguyên hàm là \\(6x^3/3\\). Thay cận được 1458."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q9",
+          "type": "single",
+          "prompt": "Trong không gian Oxyz, cho \\(A(7;6;3)\\). Bình phương khoảng cách từ O đến A bằng",
+          "options": [
+            "94",
+            "95",
+            "256",
+            "93"
+          ],
+          "answer": 0,
+          "explanation": "Bình phương khoảng cách là tổng bình phương các tọa độ: 94."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q10",
+          "type": "short",
+          "prompt": "Một cấp số cộng có số hạng đầu 2, công sai 2. Số hạng thứ 3 là bao nhiêu?",
+          "answer": "6",
+          "tolerance": 0.001,
+          "explanation": "Dùng \\(u_n=u_1+(n-1)d\\), được 6."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q11",
+          "type": "single",
+          "prompt": "Cho \\(\\log_2 x=3\\) và \\(\\log_2 y=8\\). Giá trị \\(\\log_2(xy)\\) bằng",
+          "options": [
+            "24",
+            "11",
+            "12",
+            "13"
+          ],
+          "answer": 1,
+          "explanation": "Tính chất logarit của tích cho 3 + 8 = 11."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q12",
+          "type": "short",
+          "prompt": "Một hộp chữ nhật có các kích thước 4, 5, 5 cm. Tính thể tích theo cm³.",
+          "answer": "100",
+          "tolerance": 0.001,
+          "explanation": "Thể tích bằng tích ba kích thước: 4 × 5 × 5 = 100."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q13",
+          "type": "single",
+          "prompt": "Trong Oxyz, cho \\(A(4;0;0)\\) và \\(B(0;8;0)\\). Mặt phẳng qua A, B và điểm \\(C(0;0;5)\\) có phương trình nào?",
+          "options": [
+            "\\(40x+20y+32z=159\\)",
+            "\\(40x+20y+32z=161\\)",
+            "\\(x=4\\)",
+            "\\(40x+20y+32z=160\\)"
+          ],
+          "answer": 3,
+          "explanation": "Dùng dạng đoạn chắn x/a + y/b + z/c = 1 rồi nhân với abc."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q14",
+          "type": "single",
+          "prompt": "Cho hai số dương u, v có tổng 13 và tích 42. Giá trị \\(u^2+v^2\\) bằng",
+          "options": [
+            "85",
+            "169",
+            "84",
+            "42"
+          ],
+          "answer": 0,
+          "explanation": "Dùng \\(u^2+v^2=(u+v)^2-2uv\\), được 85."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q15",
+          "type": "short",
+          "prompt": "Trong nhóm 11 người có 7 người biết tiếng Pháp. Chọn ngẫu nhiên 2 người không hoàn lại. Có bao nhiêu cặp mà cả hai biết tiếng Pháp?",
+          "answer": "21",
+          "tolerance": 0.001,
+          "explanation": "Chọn 2 trong 7 người: \\(\\binom{7}{2}=21\\)."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q16",
+          "type": "short",
+          "prompt": "Mỗi lần thử độc lập có xác suất thành công 5/9. Thử hai lần. Xác suất có ít nhất một lần thành công là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.8025",
+          "tolerance": 0.001,
+          "explanation": "Lấy 1 trừ xác suất cả hai thất bại, được 0,8025."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q17",
+          "type": "short",
+          "prompt": "Hai nhóm có lần lượt 3 và 6 sản phẩm tốt. Một nhóm thứ ba có 6 sản phẩm lỗi. Chọn ngẫu nhiên 2 sản phẩm không hoàn lại từ tất cả. Xác suất cả hai tốt là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.3429",
+          "tolerance": 0.001,
+          "explanation": "Có 9 sản phẩm tốt trong 15. Xác suất là \\(\\frac{9}{15}\\cdot\\frac{8}{14}\\)."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q18",
+          "type": "single",
+          "prompt": "Trong Oxyz, mặt phẳng \\(x+y+z=9\\) đi qua điểm nào sau đây?",
+          "options": [
+            "(4;3;2)",
+            "(5;3;2)",
+            "(4;4;2)",
+            "(4;3;3)"
+          ],
+          "answer": 0,
+          "explanation": "Tổng tọa độ điểm đúng là 9."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q19",
+          "type": "short",
+          "prompt": "Một lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông 6 và 6 cm, chiều cao 2 cm. Thể tích bằng bao nhiêu cm³?",
+          "answer": "36",
+          "tolerance": 0.001,
+          "explanation": "Diện tích đáy bằng 18 cm², nhân chiều cao được 36 cm³."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q20",
+          "type": "single",
+          "prompt": "Cho \\(\\log_2 x=6\\) và \\(\\log_2 y=5\\). Giá trị \\(\\log_2(2^{8}xy)\\) bằng",
+          "options": [
+            "38",
+            "19",
+            "18",
+            "20"
+          ],
+          "answer": 1,
+          "explanation": "Logarit của tích bằng tổng các logarit, nên kết quả là 19."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q21",
+          "type": "short",
+          "prompt": "Một hàm số có đạo hàm \\(f'(x)=7x+4\\) và \\(f(0)=0\\). Tính \\(f(10)\\).",
+          "answer": "390",
+          "tolerance": 0.001,
+          "explanation": "Lấy nguyên hàm: \\(f(x)=7x^2/2+4x\\). Thay x = 10 được 390."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q22",
+          "type": "short",
+          "prompt": "Một khoản tiền 2 triệu đồng tăng 8% mỗi năm theo lãi kép. Sau 3 năm có bao nhiêu triệu đồng? Làm tròn 4 chữ số thập phân.",
+          "answer": "2.5194",
+          "tolerance": 0.001,
+          "explanation": "Nhân 2 với \\((1+8/100)^{3}\\) được 2,5194."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q23",
+          "type": "short",
+          "prompt": "Doanh thu (triệu đồng) là \\(R(x)=-3x^2+24x\\) với \\(0\\le x\\le 8\\). Doanh thu lớn nhất là bao nhiêu?",
+          "answer": "48",
+          "tolerance": 0.001,
+          "explanation": "Hoàn thành bình phương: \\(R(x)=-3(x-4)^2+48\\). Giá trị lớn nhất đạt tại x = 4."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q24",
+          "type": "single",
+          "prompt": "Cho hai số dương u, v có tổng 13 và tích 36. Giá trị \\(u^2+v^2\\) bằng",
+          "options": [
+            "36",
+            "97",
+            "169",
+            "72"
+          ],
+          "answer": 1,
+          "explanation": "Dùng \\(u^2+v^2=(u+v)^2-2uv\\), được 97."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q25",
+          "type": "short",
+          "prompt": "Một khu vườn hình chữ nhật có chu vi 8 m. Hàng rào chạy đủ bốn cạnh. Diện tích lớn nhất có thể đạt là bao nhiêu m²?",
+          "answer": "4",
+          "tolerance": 0.001,
+          "explanation": "Gọi cạnh x và b − x. Diện tích x(b − x) = b²/4 − (x − b/2)², lớn nhất bằng 4."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q26",
+          "type": "short",
+          "prompt": "Một vật chuyển động có vận tốc \\(v(t)=6t^2\\) m/s với t tính bằng giây. Tính quãng đường từ t = 0 đến t = 3 giây, làm tròn 4 chữ số thập phân.",
+          "answer": "54",
+          "tolerance": 0.001,
+          "explanation": "Vận tốc không âm. Tích phân vận tốc từ 0 đến 3 là 54 m."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q27",
+          "type": "short",
+          "prompt": "Hai nhóm có lần lượt 7 và 8 sản phẩm tốt. Một nhóm thứ ba có 8 sản phẩm lỗi. Chọn ngẫu nhiên 2 sản phẩm không hoàn lại từ tất cả. Xác suất cả hai tốt là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.415",
+          "tolerance": 0.001,
+          "explanation": "Có 15 sản phẩm tốt trong 23. Xác suất là \\(\\frac{15}{23}\\cdot\\frac{14}{22}\\)."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q28",
+          "type": "short",
+          "prompt": "Một hộp có 4 bi đỏ, 6 bi xanh, 5 bi vàng. Rút hai bi không hoàn lại. Xác suất cả hai đỏ là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.0571",
+          "tolerance": 0.001,
+          "explanation": "Nhân xác suất lần một và lần hai: \\(\\frac{4}{15}\\cdot\\frac{3}{14}\\) ≈ 0,0571."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q29",
+          "type": "short",
+          "prompt": "Một cấp số nhân có số hạng đầu 3, công bội 2. Tính tổng 10 số hạng đầu.",
+          "answer": "3069",
+          "tolerance": 0.001,
+          "explanation": "Tổng bằng 3(2^10 − 1) = 3069."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q30",
+          "type": "single",
+          "prompt": "Cho \\(\\log_2 x=4\\) và \\(\\log_2 y=7\\). Giá trị \\(\\log_2(2^{3}xy)\\) bằng",
+          "options": [
+            "15",
+            "31",
+            "14",
+            "13"
+          ],
+          "answer": 2,
+          "explanation": "Logarit của tích bằng tổng các logarit, nên kết quả là 14."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q31",
+          "type": "short",
+          "prompt": "Cho \\(f'(x)=5x^2+6\\) và \\(f(0)=0\\). Tính \\(f(8)\\). Làm tròn 4 chữ số thập phân.",
+          "answer": "901.3333",
+          "tolerance": 0.001,
+          "explanation": "Lấy nguyên hàm được \\(f(x)=\\frac{5x^3}{3}+6x\\). Thay x = 8 được 901,3333."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q32",
+          "type": "short",
+          "prompt": "Một hộp chữ nhật có ba kích thước 6, 9, 2 cm. Cắt hộp thành các khối lập phương cạnh 1 cm. Có bao nhiêu khối?",
+          "answer": "108",
+          "tolerance": 0.001,
+          "explanation": "Số khối bằng thể tích 6 × 9 × 2 = 108."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q33",
+          "type": "short",
+          "prompt": "Doanh thu (triệu đồng) là \\(R(x)=-7x^2+84x\\) với \\(0\\le x\\le 12\\). Doanh thu lớn nhất là bao nhiêu?",
+          "answer": "252",
+          "tolerance": 0.001,
+          "explanation": "Hoàn thành bình phương: \\(R(x)=-7(x-6)^2+252\\). Giá trị lớn nhất đạt tại x = 6."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q34",
+          "type": "single",
+          "prompt": "Một cấp số cộng có \\(u_1=6\\) và \\(u_3=14\\). Giá trị \\(u_3\\) bằng",
+          "options": [
+            "10",
+            "22",
+            "14",
+            "18"
+          ],
+          "answer": 2,
+          "explanation": "Công sai bằng 4; số hạng thứ 3 bằng 14."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q35",
+          "type": "short",
+          "prompt": "Trong nhóm 11 người có 3 người biết tiếng Pháp. Chọn ngẫu nhiên 2 người không hoàn lại. Có bao nhiêu cặp mà cả hai biết tiếng Pháp?",
+          "answer": "3",
+          "tolerance": 0.001,
+          "explanation": "Chọn 2 trong 3 người: \\(\\binom{3}{2}=3\\)."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q36",
+          "type": "short",
+          "prompt": "Một vật chuyển động có vận tốc \\(v(t)=4t^2\\) m/s với t tính bằng giây. Tính quãng đường từ t = 0 đến t = 5 giây, làm tròn 4 chữ số thập phân.",
+          "answer": "166.6667",
+          "tolerance": 0.001,
+          "explanation": "Vận tốc không âm. Tích phân vận tốc từ 0 đến 5 là 166,6667 m."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q37",
+          "type": "single",
+          "prompt": "Trong Oxyz, cho \\(A(2;0;0)\\) và \\(B(0;6;0)\\). Mặt phẳng qua A, B và điểm \\(C(0;0;3)\\) có phương trình nào?",
+          "options": [
+            "\\(x=2\\)",
+            "\\(18x+6y+12z=36\\)",
+            "\\(18x+6y+12z=35\\)",
+            "\\(18x+6y+12z=37\\)"
+          ],
+          "answer": 1,
+          "explanation": "Dùng dạng đoạn chắn x/a + y/b + z/c = 1 rồi nhân với abc."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q38",
+          "type": "single",
+          "prompt": "Trong Oxyz, mặt phẳng \\(x+y+z=19\\) đi qua điểm nào sau đây?",
+          "options": [
+            "(6;8;6)",
+            "(6;7;7)",
+            "(6;7;6)",
+            "(7;7;6)"
+          ],
+          "answer": 2,
+          "explanation": "Tổng tọa độ điểm đúng là 19."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q39",
+          "type": "short",
+          "prompt": "Một cấp số nhân có số hạng đầu 7, công bội 2. Tính tổng 4 số hạng đầu.",
+          "answer": "105",
+          "tolerance": 0.001,
+          "explanation": "Tổng bằng 7(2^4 − 1) = 105."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-toan-q40",
+          "type": "short",
+          "prompt": "Mỗi lần thử độc lập có xác suất thành công 3/11. Thử hai lần. Xác suất có ít nhất một lần thành công là bao nhiêu? Làm tròn 4 chữ số thập phân.",
+          "answer": "0.4711",
+          "tolerance": 0.001,
+          "explanation": "Lấy 1 trừ xác suất cả hai thất bại, được 0,4711."
+        }
+      ],
+      "passages": []
+    },
+    {
+      "id": "doc",
+      "subject": "Tư duy đọc hiểu",
+      "duration": 30,
+      "questions": [
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q1",
+          "type": "single",
+          "prompt": "Điểm gãy có thể liên quan đến điều gì?",
+          "options": [
+            "Thay đổi vị trí cảm biến.",
+            "Số năm quan trắc quá ít để ghi số.",
+            "Việc trạm chưa từng đo nhiệt độ.",
+            "Chắc chắn chỉ do khí hậu toàn cầu."
+          ],
+          "answer": 0,
+          "explanation": "Vị trí thay đổi có thể làm thay đổi phép đo.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q2",
+          "type": "single",
+          "prompt": "Đối chiếu trạm lân cận nhằm mục đích gì?",
+          "options": [
+            "Tăng số năm đã qua.",
+            "Phân biệt biến động địa phương do phép đo với xu hướng rộng hơn.",
+            "Thay thế toàn bộ dữ liệu trạm A.",
+            "Khẳng định trước rằng mọi trạm giống nhau."
+          ],
+          "answer": 1,
+          "explanation": "Chuỗi độc lập cung cấp căn cứ so sánh.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q3",
+          "type": "single",
+          "prompt": "Điểm gãy trong chuỗi xuất hiện cùng sự kiện nào?",
+          "options": [
+            "Trạm lân cận đóng cửa.",
+            "Mọi trạm đổi thiết bị cùng lúc.",
+            "Trạm đổi vị trí cảm biến.",
+            "Trạm ngừng đo 30 năm."
+          ],
+          "answer": 2,
+          "explanation": "Năm thứ 21 cảm biến chuyển vị trí.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q4",
+          "type": "single",
+          "prompt": "Nếu trạm lân cận không có điểm gãy tương tự, điều gì được củng cố?",
+          "options": [
+            "Khí hậu toàn cầu chắc chắn đổi đột ngột.",
+            "Mọi số đo của A đều sai.",
+            "Không cần kiểm tra vị trí cảm biến.",
+            "Khả năng thay đổi phép đo ở trạm A góp phần tạo điểm gãy."
+          ],
+          "answer": 3,
+          "explanation": "Khác biệt giữa trạm là căn cứ kiểm tra tác động cục bộ.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q5",
+          "type": "single",
+          "prompt": "Mục tiêu của kiểm tra chuỗi trước khi kết luận là gì?",
+          "options": [
+            "Tách thay đổi do cách đo khỏi xu hướng cần nghiên cứu.",
+            "Làm mọi nhiệt độ bằng nhau.",
+            "Tăng số năm đã quan sát.",
+            "Thay số liệu bằng dự đoán."
+          ],
+          "answer": 0,
+          "explanation": "Thay đổi điều kiện đo có thể tạo biến động giả.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q6",
+          "type": "single",
+          "prompt": "Điểm khác biệt giữa hai nhóm là gì?",
+          "options": [
+            "Bức tranh có lớp màu bổ sung hay không.",
+            "Giá trị họ ưu tiên khi trình bày tác phẩm.",
+            "Việc có cần ghi chép hay không.",
+            "Danh tính bảo tàng."
+          ],
+          "answer": 1,
+          "explanation": "Một nhóm ưu tiên lịch sử tiếp nhận, nhóm kia ưu tiên kỹ thuật ban đầu.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q7",
+          "type": "single",
+          "prompt": "Điểm đồng thuận được nêu là gì?",
+          "options": [
+            "Phải giữ mọi lớp màu.",
+            "Không cần nghiên cứu thêm.",
+            "Ghi chép trước can thiệp không thể đảo ngược.",
+            "Phải xóa toàn bộ lớp bổ sung."
+          ],
+          "answer": 2,
+          "explanation": "Câu cuối nêu rõ điểm đồng thuận.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q8",
+          "type": "single",
+          "prompt": "Giữ lớp màu bổ sung phục vụ mục tiêu nào?",
+          "options": [
+            "Khẳng định lớp màu đầu không tồn tại.",
+            "Xóa mọi dấu vết thời gian.",
+            "Chỉ xác định kích thước tranh.",
+            "Thể hiện lịch sử tiếp nhận tác phẩm."
+          ],
+          "answer": 3,
+          "explanation": "Nhóm thứ nhất coi lớp bổ sung là dấu vết lịch sử.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q9",
+          "type": "single",
+          "prompt": "Vì sao cần ghi chép trước can thiệp?",
+          "options": [
+            "Để lưu lại thông tin có thể mất khi can thiệp không đảo ngược.",
+            "Để chứng minh nhóm một luôn đúng.",
+            "Để khỏi cần xem tranh.",
+            "Để làm lớp màu tự biến mất."
+          ],
+          "answer": 0,
+          "explanation": "Ghi chép lưu giữ trạng thái trước thay đổi.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q10",
+          "type": "single",
+          "prompt": "Cách trình bày nào có thể đáp ứng một phần cả hai ưu tiên?",
+          "options": [
+            "Trưng bày tư liệu về lớp bổ sung cùng thông tin kỹ thuật ban đầu.",
+            "Xóa không ghi chép.",
+            "Giấu toàn bộ lịch sử tác phẩm.",
+            "Khẳng định chỉ có một lớp màu."
+          ],
+          "answer": 0,
+          "explanation": "Tư liệu giúp người xem nhận biết cả lịch sử và kỹ thuật.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q11",
+          "type": "single",
+          "prompt": "Vì sao số tài khoản chưa phản ánh hiệu quả kết nối?",
+          "options": [
+            "Ứng dụng không có người dùng.",
+            "Khả năng kết nối chưa bảo đảm có lượt mượn thực tế.",
+            "Tài khoản không thể đếm được.",
+            "Số cặp luôn bằng số lượt mượn."
+          ],
+          "answer": 1,
+          "explanation": "Khoảng cách và độ tin cậy ảnh hưởng giao dịch.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q12",
+          "type": "single",
+          "prompt": "Chỉ số nào được nhóm chọn?",
+          "options": [
+            "Số chữ trong tên ứng dụng.",
+            "Số lượt mở trang đăng ký.",
+            "Tỷ lệ yêu cầu được chấp nhận.",
+            "Màu giao diện."
+          ],
+          "answer": 2,
+          "explanation": "Đo tỷ lệ chấp nhận phản ánh kết quả kết nối.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q13",
+          "type": "single",
+          "prompt": "Số cặp tiềm năng tăng có bảo đảm số lượt mượn tăng tương ứng không?",
+          "options": [
+            "Có, hai số luôn bằng nhau.",
+            "Có, vì vị trí không quan trọng.",
+            "Không, vì không có người dùng.",
+            "Không, còn phụ thuộc khoảng cách và độ tin cậy."
+          ],
+          "answer": 3,
+          "explanation": "Kết nối tiềm năng khác với giao dịch thực tế.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q14",
+          "type": "single",
+          "prompt": "Tính năng mới nhắm trực tiếp vào yếu tố nào?",
+          "options": [
+            "Khoảng cách giữa người dùng và sách.",
+            "Số chữ trong tên ứng dụng.",
+            "Giá giấy in sách.",
+            "Màu nền trang đăng nhập."
+          ],
+          "answer": 0,
+          "explanation": "Tìm theo vị trí giúp xét khoảng cách.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q15",
+          "type": "single",
+          "prompt": "Nếu số tài khoản tăng nhưng tỷ lệ chấp nhận giảm, kết luận nào thận trọng?",
+          "options": [
+            "Số tài khoản thực tế giảm.",
+            "Tăng tài khoản chưa đủ chứng minh hiệu quả kết nối tăng.",
+            "Tính năng chắc chắn thành công.",
+            "Mọi yêu cầu đều bị từ chối."
+          ],
+          "answer": 1,
+          "explanation": "Hai chỉ số có thể biến động khác chiều.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q16",
+          "type": "single",
+          "prompt": "Tiêu chí nào được đề xuất?",
+          "options": [
+            "Chỉ chọn phương án rẻ nhất.",
+            "Chỉ xét số phòng hiện có.",
+            "Mức sử dụng và chi phí trên lượt hưởng lợi.",
+            "Chỉ chọn khu vực lớn nhất."
+          ],
+          "answer": 2,
+          "explanation": "Hội đồng nêu hai tiêu chí so sánh.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q17",
+          "type": "single",
+          "prompt": "Vì sao chi phí thấp chưa đủ để lựa chọn?",
+          "options": [
+            "Ngân sách không giới hạn.",
+            "Chi phí không thể tính.",
+            "Mọi phương án đều không an toàn.",
+            "Phương án có thể không đạt yêu cầu an toàn tối thiểu."
+          ],
+          "answer": 3,
+          "explanation": "Yêu cầu an toàn là điều kiện cần xem xét.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q18",
+          "type": "single",
+          "prompt": "Vì sao phương án rẻ nhất có thể bị loại?",
+          "options": [
+            "Có thể không đạt ngưỡng an toàn tối thiểu.",
+            "Chi phí thấp luôn gây hại.",
+            "Ngân sách là vô hạn.",
+            "Không thể so sánh chi phí."
+          ],
+          "answer": 0,
+          "explanation": "An toàn tối thiểu là điều kiện cần.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q19",
+          "type": "single",
+          "prompt": "Nếu hai phương án đều an toàn, chỉ số nào hỗ trợ so sánh theo đề xuất?",
+          "options": [
+            "Chỉ tổng diện tích trường.",
+            "Chi phí trên mỗi lượt hưởng lợi.",
+            "Số chữ trong hồ sơ.",
+            "Tên người lập dự toán."
+          ],
+          "answer": 1,
+          "explanation": "Hội đồng đề xuất xét chi phí trên lượt hưởng lợi.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-q20",
+          "type": "single",
+          "prompt": "Phương án nào phù hợp nhất với cách phân bổ được nêu?",
+          "options": [
+            "Bỏ qua lượng người sử dụng.",
+            "Xét riêng nhu cầu theo thời điểm của từng khu vực.",
+            "Chia đều bất kể nhu cầu.",
+            "Chỉ cải tạo thư viện vào buổi sáng."
+          ],
+          "answer": 1,
+          "explanation": "Nhu cầu phòng học và thư viện khác nhau theo thời gian.",
+          "passageId": "tsa-t2uh-mo-phong-03-doc-p4"
+        }
+      ],
+      "passages": [
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-p1",
+          "title": "Dữ liệu khí hậu địa phương",
+          "content": "Trạm A có chuỗi đo dài 30 năm. Năm thứ 21, trạm chuyển cảm biến từ sân bê tông sang bãi cỏ. Chuỗi nhiệt độ sau đó thấp hơn một ít. Để đánh giá xu hướng khí hậu, nhóm nghiên cứu cần kiểm tra ảnh hưởng của vị trí đo mới và đối chiếu trạm lân cận. Một điểm gãy trong chuỗi không tự nó chứng minh khí hậu thay đổi đột ngột."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-p2",
+          "title": "Tranh luận về phục chế",
+          "content": "Một bảo tàng cân nhắc phục chế bức tranh có lớp màu bổ sung từ thế kỷ trước. Nhóm thứ nhất muốn giữ lớp màu vì nó ghi lại lịch sử tiếp nhận tác phẩm. Nhóm thứ hai muốn làm rõ lớp màu ban đầu để người xem hiểu kỹ thuật của họa sĩ. Cả hai nhóm đồng ý cần ghi chép đầy đủ trước mọi can thiệp không thể đảo ngược."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-p3",
+          "title": "Mạng lưới chia sẻ sách",
+          "content": "Một ứng dụng kết nối người cho mượn sách với người đọc. Khi số người dùng tăng, số cặp có thể kết nối tăng nhanh, nhưng số lượt mượn thực tế còn phụ thuộc khoảng cách và độ tin cậy. Nhóm thiết kế thử tính năng tìm sách theo vị trí. Họ đo tỷ lệ yêu cầu được chấp nhận thay vì chỉ đếm số tài khoản mới."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-doc-p4",
+          "title": "Phân bổ ngân sách trường học",
+          "content": "Một trường có ngân sách cải tạo cố định. Phòng học thiếu ánh sáng vào buổi sáng, trong khi thư viện thiếu chỗ ngồi vào buổi chiều. Hội đồng đề xuất cải tạo từng khu vực theo mức độ sử dụng và chi phí trên mỗi lượt được hưởng lợi. Họ cũng lưu ý một phương án rẻ có thể không giải quyết được yêu cầu tối thiểu về an toàn."
+        }
+      ]
+    },
+    {
+      "id": "khoa",
+      "subject": "Tư duy khoa học",
+      "duration": 60,
+      "questions": [
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q1",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Khối lượng riêng của A lớn hơn B 1 g/cm³.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu."
+          ],
+          "answer": 1,
+          "explanation": "A có 120/40 = 3, B có 150/75 = 2 g/cm³.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q2",
+          "type": "single",
+          "prompt": "Khối lượng riêng của mẫu A là bao nhiêu?",
+          "options": [
+            "4 g/cm³",
+            "6 g/cm³",
+            "3 g/cm³",
+            "2 g/cm³"
+          ],
+          "answer": 2,
+          "explanation": "120/40 = 3 g/cm³.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q3",
+          "type": "single",
+          "prompt": "Khối lượng riêng của mẫu B là bao nhiêu?",
+          "options": [
+            "1 g/cm³",
+            "3 g/cm³",
+            "5 g/cm³",
+            "2 g/cm³"
+          ],
+          "answer": 3,
+          "explanation": "150/75 = 2 g/cm³.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q4",
+          "type": "single",
+          "prompt": "Một khối cùng vật liệu A có thể tích 10 cm³ có khối lượng bao nhiêu?",
+          "options": [
+            "30 g",
+            "10 g",
+            "20 g",
+            "40 g"
+          ],
+          "answer": 0,
+          "explanation": "Khối lượng bằng khối lượng riêng nhân thể tích.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p1"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q5",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Hai đèn tiêu thụ cùng 60 Wh.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu."
+          ],
+          "answer": 1,
+          "explanation": "Năng lượng bằng công suất nhân thời gian.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q6",
+          "type": "single",
+          "prompt": "Đèn thứ nhất tiêu thụ bao nhiêu năng lượng?",
+          "options": [
+            "36 Wh",
+            "120 Wh",
+            "60 Wh",
+            "12 Wh"
+          ],
+          "answer": 2,
+          "explanation": "12 × 5 = 60 Wh.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q7",
+          "type": "single",
+          "prompt": "Đèn thứ hai tiêu thụ bao nhiêu năng lượng?",
+          "options": [
+            "20 Wh",
+            "40 Wh",
+            "80 Wh",
+            "60 Wh"
+          ],
+          "answer": 3,
+          "explanation": "20 × 3 = 60 Wh.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q8",
+          "type": "single",
+          "prompt": "Tỷ số công suất đèn thứ hai so với thứ nhất là bao nhiêu?",
+          "options": [
+            "5/3",
+            "3/5",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "20/12 = 5/3.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p2"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q9",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Lượng mưa trung bình mỗi ngày là 12 mm.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu."
+          ],
+          "answer": 1,
+          "explanation": "Tổng 36 mm chia 3 ngày.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q10",
+          "type": "single",
+          "prompt": "Tổng lượng mưa ba ngày là bao nhiêu?",
+          "options": [
+            "30 mm",
+            "36 mm",
+            "12 mm",
+            "18 mm"
+          ],
+          "answer": 1,
+          "explanation": "12 + 18 + 6 = 36 mm.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q11",
+          "type": "single",
+          "prompt": "Ngày thứ hai nhiều hơn ngày thứ ba bao nhiêu?",
+          "options": [
+            "18 mm",
+            "24 mm",
+            "12 mm",
+            "6 mm"
+          ],
+          "answer": 2,
+          "explanation": "18 − 6 = 12 mm.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q12",
+          "type": "single",
+          "prompt": "Ngày nào có lượng mưa bằng trung bình?",
+          "options": [
+            "Ngày thứ hai",
+            "Ngày thứ ba",
+            "Không ngày nào",
+            "Ngày thứ nhất"
+          ],
+          "answer": 3,
+          "explanation": "Trung bình là 12 mm.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p3"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q13",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Áp suất của A gấp 5/3 áp suất của B.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế."
+          ],
+          "answer": 0,
+          "explanation": "A có 5 N/cm², B có 3 N/cm².",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q14",
+          "type": "single",
+          "prompt": "Áp suất của A là bao nhiêu?",
+          "options": [
+            "20 N/cm²",
+            "5 N/cm²",
+            "3 N/cm²",
+            "4 N/cm²"
+          ],
+          "answer": 1,
+          "explanation": "100/20 = 5.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q15",
+          "type": "single",
+          "prompt": "Áp suất của B là bao nhiêu?",
+          "options": [
+            "5 N/cm²",
+            "6 N/cm²",
+            "3 N/cm²",
+            "2 N/cm²"
+          ],
+          "answer": 2,
+          "explanation": "120/40 = 3.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q16",
+          "type": "single",
+          "prompt": "Nếu diện tích của A tăng gấp đôi, lực giữ nguyên, áp suất bằng bao nhiêu?",
+          "options": [
+            "5 N/cm²",
+            "10 N/cm²",
+            "3 N/cm²",
+            "2,5 N/cm²"
+          ],
+          "answer": 3,
+          "explanation": "100/40 = 2,5.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p4"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q17",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Tốc độ tăng nhiệt độ trung bình của A và B bằng nhau.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế."
+          ],
+          "answer": 0,
+          "explanation": "Cả hai tăng 5°C mỗi phút.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p5"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q18",
+          "type": "single",
+          "prompt": "Nhiệt độ tăng của cốc B là bao nhiêu?",
+          "options": [
+            "50°C",
+            "30°C",
+            "20°C",
+            "40°C"
+          ],
+          "answer": 1,
+          "explanation": "Lấy 50 − 20 = 30°C.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p5"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q19",
+          "type": "single",
+          "prompt": "Nếu tốc độ giữ nguyên, cốc A đạt 45°C sau bao lâu tính từ lúc đầu?",
+          "options": [
+            "6 phút",
+            "8 phút",
+            "5 phút",
+            "4 phút"
+          ],
+          "answer": 2,
+          "explanation": "Cốc A tăng 5°C/phút, cần 25/5 = 5 phút.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p5"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q20",
+          "type": "single",
+          "prompt": "Để so sánh nhiệt lượng hấp thụ, ngoài nhiệt độ cần biết gì nếu hai cốc chứa chất lỏng khác nhau?",
+          "options": [
+            "Thứ tự đo",
+            "Tên người đo",
+            "Nhiệt dung riêng của mỗi chất lỏng",
+            "Màu nhãn cốc"
+          ],
+          "answer": 2,
+          "explanation": "Nhiệt lượng phụ thuộc khối lượng, nhiệt dung riêng và độ tăng nhiệt độ.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p5"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q21",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Trong ba mức đã thử, 25°C có tỷ lệ nảy mầm cao nhất."
+          ],
+          "answer": 3,
+          "explanation": "34/40 = 85%, cao hơn 70% và 75%.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p6"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q22",
+          "type": "single",
+          "prompt": "Tỷ lệ nảy mầm ở 20°C là bao nhiêu?",
+          "options": [
+            "70%",
+            "75%",
+            "80%",
+            "85%"
+          ],
+          "answer": 0,
+          "explanation": "28/40 = 70%.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p6"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q23",
+          "type": "single",
+          "prompt": "Chênh lệch tỷ lệ nảy mầm giữa 25°C và 30°C là bao nhiêu?",
+          "options": [
+            "20 điểm phần trăm",
+            "10 điểm phần trăm",
+            "5 điểm phần trăm",
+            "15 điểm phần trăm"
+          ],
+          "answer": 1,
+          "explanation": "85% − 75% = 10 điểm phần trăm.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p6"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q24",
+          "type": "single",
+          "prompt": "Để kiểm tra liệu 25°C có thực sự tốt hơn, nên làm gì?",
+          "options": [
+            "Thay giống hạt ở mọi khay",
+            "Bỏ ghi chép nhiệt độ",
+            "Lặp lại thí nghiệm với nhiều khay ở mỗi mức",
+            "Chỉ quan sát lại khay 25°C"
+          ],
+          "answer": 2,
+          "explanation": "Lặp lại giúp đánh giá biến động giữa các khay.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p6"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q25",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Tỉ số U/I bằng 20 Ω ở cả ba phép đo."
+          ],
+          "answer": 3,
+          "explanation": "2/0,1 = 4/0,2 = 6/0,3 = 20.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p7"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q26",
+          "type": "single",
+          "prompt": "Khi U = 6 V, cường độ dòng điện đo được là bao nhiêu?",
+          "options": [
+            "0,3 A",
+            "0,2 A",
+            "0,4 A",
+            "3 A"
+          ],
+          "answer": 0,
+          "explanation": "Đọc trực tiếp phép đo thứ ba.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p7"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q27",
+          "type": "single",
+          "prompt": "Nếu điện trở giữ nguyên, dòng điện ở 8 V dự kiến là bao nhiêu?",
+          "options": [
+            "4 A",
+            "0,4 A",
+            "0,2 A",
+            "0,6 A"
+          ],
+          "answer": 1,
+          "explanation": "Theo mô hình U/I = 20 Ω, I = 8/20.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p7"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q28",
+          "type": "single",
+          "prompt": "Vì sao cần giữ nhiệt độ ổn định?",
+          "options": [
+            "Để dòng điện không tồn tại",
+            "Vì đơn vị vôn thay đổi",
+            "Điện trở có thể thay đổi theo nhiệt độ",
+            "Để điện áp luôn bằng 0"
+          ],
+          "answer": 2,
+          "explanation": "Nhiệt độ có thể làm thay đổi điện trở của vật liệu.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p7"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q29",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện.",
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Ở 60°C, 200 g nước hòa tan tối đa 90 g X."
+          ],
+          "answer": 3,
+          "explanation": "Nhân lượng hòa tan ở 100 g nước với 2.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p8"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q30",
+          "type": "single",
+          "prompt": "Ở 40°C, 100 g nước hòa tan tối đa bao nhiêu X?",
+          "options": [
+            "20 g",
+            "40 g",
+            "45 g",
+            "30 g"
+          ],
+          "answer": 3,
+          "explanation": "Giá trị được nêu trực tiếp cho 40°C.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p8"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q31",
+          "type": "single",
+          "prompt": "Ở 20°C, để hòa tan tối đa 40 g X cần ít nhất bao nhiêu nước?",
+          "options": [
+            "200 g",
+            "100 g",
+            "150 g",
+            "400 g"
+          ],
+          "answer": 0,
+          "explanation": "20 g X cần 100 g nước, nên 40 g cần 200 g nước.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p8"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q32",
+          "type": "single",
+          "prompt": "Làm nguội dung dịch bão hòa ở 60°C chứa 45 g X và 100 g nước xuống 20°C, lượng X kết tinh là bao nhiêu?",
+          "options": [
+            "45 g",
+            "25 g",
+            "20 g",
+            "30 g"
+          ],
+          "answer": 1,
+          "explanation": "Ở 20°C chỉ còn 20 g tan, nên 45 − 20 = 25 g.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p8"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q33",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Vận tốc trung bình trong hai giờ là 50 km/h.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện."
+          ],
+          "answer": 2,
+          "explanation": "Tổng quãng đường 100 km chia 2 giờ.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p9"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q34",
+          "type": "single",
+          "prompt": "Tổng quãng đường xe đi là bao nhiêu?",
+          "options": [
+            "50 km",
+            "80 km",
+            "120 km",
+            "100 km"
+          ],
+          "answer": 3,
+          "explanation": "60 + 40 = 100 km.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p9"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q35",
+          "type": "single",
+          "prompt": "Tỷ số vận tốc giờ đầu so với giờ sau là bao nhiêu?",
+          "options": [
+            "1,5",
+            "0,5",
+            "1",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "60/40 = 1,5.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p9"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q36",
+          "type": "single",
+          "prompt": "Nếu giờ thứ ba xe đi 50 km, vận tốc trung bình cả ba giờ là bao nhiêu?",
+          "options": [
+            "60 km/h",
+            "50 km/h",
+            "40 km/h",
+            "55 km/h"
+          ],
+          "answer": 1,
+          "explanation": "(60 + 40 + 50)/3 = 50 km/h.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p9"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q37",
+          "type": "single",
+          "prompt": "Kết luận nào phù hợp với dữ kiện và giả thiết?",
+          "options": [
+            "Không thể so sánh các phép đo đã nêu.",
+            "Kết quả chứng minh mọi yếu tố khác đều không ảnh hưởng trong thực tế.",
+            "Tăng ánh sáng từ mức hai lên ba chỉ làm số bọt tăng 1 trong khoảng đo.",
+            "Dữ liệu đủ để khẳng định kết quả đúng trong mọi điều kiện."
+          ],
+          "answer": 2,
+          "explanation": "Lấy 16 − 15 = 1; số bọt chỉ là chỉ báo gián tiếp.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p10"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q38",
+          "type": "single",
+          "prompt": "Ở mức ánh sáng thứ nhất, trung bình mỗi phút có bao nhiêu bọt?",
+          "options": [
+            "0,5",
+            "1,5",
+            "8",
+            "0,8"
+          ],
+          "answer": 3,
+          "explanation": "8/10 = 0,8 bọt/phút.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p10"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q39",
+          "type": "single",
+          "prompt": "Từ mức một lên mức hai, số bọt tăng bao nhiêu?",
+          "options": [
+            "7",
+            "1",
+            "8",
+            "15"
+          ],
+          "answer": 0,
+          "explanation": "15 − 8 = 7.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p10"
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-q40",
+          "type": "single",
+          "prompt": "Để đo trực tiếp tốc độ tạo oxy, nên bổ sung phép đo nào?",
+          "options": [
+            "Thể tích hoặc lượng oxy thu được theo thời gian",
+            "Màu chậu cây",
+            "Chiều dài bàn thí nghiệm",
+            "Số trang báo cáo"
+          ],
+          "answer": 0,
+          "explanation": "Đếm bọt là chỉ báo, kích thước bọt có thể khác nhau.",
+          "passageId": "tsa-t2uh-mo-phong-03-khoa-p10"
+        }
+      ],
+      "passages": [
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p1",
+          "title": "Mật độ vật liệu",
+          "content": "Mẫu A có khối lượng 120 g và thể tích 40 cm³. Mẫu B có khối lượng 150 g và thể tích 75 cm³. Cả hai được đo trong cùng điều kiện."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p2",
+          "title": "Năng lượng điện",
+          "content": "Một đèn có công suất 12 W hoạt động liên tục 5 giờ. Một đèn khác có công suất 20 W hoạt động 3 giờ. Giả sử công suất không đổi và bỏ qua hao phí ngoài đèn."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p3",
+          "title": "Mưa theo ngày",
+          "content": "Trạm ghi lượng mưa trong ba ngày liên tiếp là 12 mm, 18 mm và 6 mm. Diện tích hứng mưa không đổi. Số liệu là tổng lượng mưa của từng ngày."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p4",
+          "title": "Lực và diện tích",
+          "content": "Hai vật đặt trên mặt phẳng ngang. Vật A tác dụng lực ép 100 N trên diện tích 20 cm², vật B tác dụng lực ép 120 N trên diện tích 40 cm². Áp suất bằng lực chia diện tích tiếp xúc."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p5",
+          "title": "Nhiệt và thời gian",
+          "content": "Một nhóm đun hai cốc nước cùng khối lượng. Cốc A tăng từ 20°C lên 40°C trong 4 phút, cốc B tăng từ 20°C lên 50°C trong 6 phút. Giả sử nhiệt độ tăng đều trong khoảng đo."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p6",
+          "title": "Hạt nảy mầm",
+          "content": "Ba khay có mỗi khay 40 hạt cùng giống. Sau 5 ngày, khay ở 20°C nảy 28 hạt, ở 25°C nảy 34 hạt, ở 30°C nảy 30 hạt. Lượng nước và ánh sáng được giữ như nhau."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p7",
+          "title": "Dòng điện",
+          "content": "Một điện trở được đo ở ba mức điện áp. Khi U lần lượt là 2 V, 4 V, 6 V, dòng điện là 0,1 A, 0,2 A, 0,3 A. Nhiệt độ được giữ ổn định."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p8",
+          "title": "Độ tan",
+          "content": "Ở ba nhiệt độ 20°C, 40°C, 60°C, lượng chất X tối đa hòa tan trong 100 g nước lần lượt là 20 g, 30 g, 45 g. Dung dịch được giữ ở nhiệt độ tương ứng đến cân bằng."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p9",
+          "title": "Vận tốc xe",
+          "content": "Một xe đi 60 km trong giờ đầu và 40 km trong giờ tiếp theo. Xe không dừng giữa hai giờ. Nhóm học sinh ghi lại quãng đường bằng đồng hồ đo hành trình."
+        },
+        {
+          "id": "tsa-t2uh-mo-phong-03-khoa-p10",
+          "title": "Quang hợp",
+          "content": "Một nhóm đặt ba cây thủy sinh cùng giống ở ba mức ánh sáng. Trong 10 phút, số bọt khí quan sát lần lượt là 8, 15 và 16. Nhiệt độ và lượng CO₂ hòa tan được giữ ổn định."
+        }
+      ]
+    }
+  ]
+}

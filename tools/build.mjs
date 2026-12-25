@@ -6,7 +6,7 @@ const root = resolve(fileURLToPath(new URL('../', import.meta.url)));
 const output = resolve(root, 'dist');
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
-for (const file of ['index.html', 'app.js', 'styles.css', 'refresh.css', 'mathjax-config.js', 'studio.js', 'studio.css', 'admin.html', 'admin.js', 'editor-ui.js', 'account.html', 'account.js', 'cloud.js', 'cloud-config.js', 'Logo.png']) {
+for (const file of ['index.html', 'app.js', 'practice.js', 'styles.css', 'refresh.css', 'mathjax-config.js', 'studio.js', 'studio.css', 'admin.html', 'admin.js', 'editor-ui.js', 'account.html', 'account.js', 'cloud.js', 'cloud-config.js', 'Logo.png']) {
   await copyFile(resolve(root, file), resolve(output, file));
 }
 await cp(resolve(root, 'data'), resolve(output, 'data'), { recursive: true });

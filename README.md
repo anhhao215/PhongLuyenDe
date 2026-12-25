@@ -1,5 +1,7 @@
 # Phòng luyện đề T2UH
 
+Trên Windows, mở `Mo-ung-dung-tai-de.cmd` để thêm JSON và đồng bộ GitHub. Xem [hướng dẫn ứng dụng](docs/EXAM-UPLOADER.md).
+
 Hướng dẫn triển khai GitHub và Vercel nằm trong [docs/DEPLOY-GITHUB-VERCEL.md](docs/DEPLOY-GITHUB-VERCEL.md).
 
 Giao diện quản lý đề và tài khoản có hướng dẫn cấu hình trong [docs/SETUP-ACCOUNTS.md](docs/SETUP-ACCOUNTS.md). Sau khi tạo project Supabase, chạy schema và điền thông tin project để bật đăng ký, đăng nhập và xuất bản đề.
@@ -65,3 +67,13 @@ vercel.json                Cấu hình deploy website tĩnh
 - **Toán THPT:** 34 lệnh hỏi/90 phút theo cấu trúc từ năm 2025; chọn đáp án, đúng/sai và trả lời ngắn.
 
 Nguồn tham khảo: [TSA – ĐHBK Hà Nội](https://ts.hust.edu.vn/vi/tin-tuc/gioi-thieu-ve-ky-thi-danh-gia-tu-duy-tsa), [HSA 2026 – ĐHQG Hà Nội](https://www.hsa.edu.vn/huong-dan/dang-thuc-bai-thi), [Toán THPT – Cục Quản lý chất lượng, Bộ GD&ĐT](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html).
+# Bộ đề mô phỏng T2UH
+
+Ngân hàng có 5 đề TSA và 5 đề HSA tự biên soạn. Mỗi đề có ba phần, đáp án và lời giải. Có thể mở đề đầy đủ hoặc từng phần trong Ngân hàng đề. HSA số 02 và 04 dùng nhánh Tiếng Anh, các đề còn lại dùng nhánh Khoa học.
+
+Các đề là bài luyện mô phỏng, chưa được đơn vị tổ chức thẩm định độ khó. Một số dạng và ngữ liệu được dùng lại giữa các đề. Hệ thống hiện tính tỷ lệ câu đúng và dùng một đồng hồ cho đề đầy đủ.
+
+Mục Ngân hàng đề còn có liên kết đến các đề Toán THPT trên ToanMath. Các liên kết mở trang nguồn. Nội dung đề bên ngoài chưa được nhập vào hệ thống chấm điểm. Chỉ nhập và công bố nội dung khi có quyền sử dụng.
+
+Chạy `npm run check:data` để kiểm tra dữ liệu và `npm run build` để tạo bản triển khai. Các tệp JSON đã được tạo sẵn trong `data/tsa/full` và `data/hsa/full`. Mã tạo đề nằm trong `tools/generate-original-exams.mjs`. Chạy lại mã sẽ ghi đè các đề mô phỏng cùng tên.
+

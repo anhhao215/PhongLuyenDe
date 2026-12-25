@@ -12,7 +12,7 @@ for (const path of manifest.examFiles || []) {
 const issues = [];
 const allowedExams = new Set(['TSA', 'HSA', 'THPTQG']);
 const allowedModes = new Set(['full', 'section', 'practice']);
-const allowedTypes = new Set(['single', 'multiple', 'order', 'truefalse', 'short', 'fill', 'multipart']);
+const allowedTypes = new Set(['single', 'multiple', 'order', 'truefalse', 'short', 'fill', 'multipart', 'essay']);
 const ids = new Set();
 
 function validateTexDelimiters(value, at) {
@@ -58,7 +58,7 @@ function validateQuestions(owner, questions, passages, globalQuestionIds) {
     if (q.type === 'truefalse' && (!Array.isArray(q.statements) || !q.statements.length || q.statements.some(s => !s.text || typeof s.answer !== 'boolean'))) issues.push(`${at}: statements cần có text và answer true/false.`);
     if (q.type === 'multipart' && (!Array.isArray(q.parts) || !q.parts.length || q.parts.some(p => p.answer === undefined || p.answer === ''))) issues.push(`${at}: multipart cần có parts và đáp án cho từng ý.`);
     if (q.type === 'order' && (!Array.isArray(q.items) || !Array.isArray(q.answer) || q.answer.length !== q.items.length || new Set(q.answer).size !== q.items.length || q.answer.some(x => !Number.isInteger(x) || x < 0 || x >= q.items.length))) issues.push(`${at}: answer cần chứa thứ tự hợp lệ của toàn bộ items.`);
-    if ((q.type === 'short' || q.type === 'fill') && (q.answer === undefined || q.answer === '')) issues.push(`${at}: thiếu đáp án.`);
+    if (['short', 'fill', 'essay'].includes(q.type) && (q.answer === undefined || q.answer === '')) issues.push(`${at}: thiếu đáp án.`);
     if (!q.explanation) issues.push(`${at}: nên bổ sung lời giải để người học đối chiếu.`);
   }
 }
